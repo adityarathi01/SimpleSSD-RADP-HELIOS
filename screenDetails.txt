@@ -1,0 +1,4 @@
+mcg-> runing /home/waqar/Downloads/MSR_SimpleSSD/MSR1/WorkloadsForPaper/EDGC/TickCorrectTask/Edge8Panes/
+greedy -> /home/waqar/Downloads/MSR_SimpleSSD/MSR1/WorkloadsForPaper/EDGC/TickCorrectTask/Greedy8Planes/
+mcg2 -> /home/waqar/Downloads/MSR_SimpleSSD/MSR1/WorkloadsForPaper/EDGC/TickCorrectTask/Edge16Panes/
+cachedGreedy -> /home/waqar/Downloads/MSR_SimpleSSD/MSR1/WorkloadsForPaper/EDGC/TickCorrectTask/Greedy16Planes/

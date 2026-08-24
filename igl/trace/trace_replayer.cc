@@ -16,9 +16,9 @@
  * You should have received a copy of the GNU General Public License
  * along with SimpleSSD.  If not, see <http://www.gnu.org/licenses/>.
  */
-
 #include "igl/trace/trace_replayer.hh"
-
+#include <fstream>
+#include "simplessd/icl/global_point.hh"
 #include "simplessd/sim/trace.hh"
 #include "simplessd/util/algorithm.hh"
 
@@ -39,23 +39,28 @@ TraceReplayer::TraceReplayer(Engine &e, BIL::BlockIOEntry &b,
   // Check file
   auto filename = c.readString(CONFIG_TRACE, TRACE_FILE);
   file.open(filename);
-
+  externalFileName=filename;
+  cout <<"ExternalFileNmae :" << externalFileName;
+std::cout << "TraceFile: " << filename << std::endl;
   if (!file.is_open()) {
     SimpleSSD::panic("Failed to open trace file %s!", filename.c_str());
   }
 
   file.seekg(0, std::ios::end);
   fileSize = file.tellg();
-  file.seekg(0, std::ios::beg);
-
+  file.seekg(0, std::ios::beg);;
+  //printf("Trace player initialized\n");
   // Create regex
   try {
-    regex = std::regex(c.readString(CONFIG_TRACE, TRACE_LINE_REGEX));
+    regex = std::regex(c.readString(CONFIG_TRACE, TRACE_LINE_REGEX));//pass regex to the string
   }
   catch (std::regex_error &e) {
     SimpleSSD::panic("Invalid regular expression!");
   }
 
+  
+
+//exit();
   // Fill flags
   mode = (TIMING_MODE)c.readUint(CONFIG_TRACE, TRACE_TIMING_MODE);
   submissionLatency = c.readUint(CONFIG_GLOBAL, GLOBAL_SUBMISSION_LATENCY);
@@ -81,13 +86,12 @@ TraceReplayer::TraceReplayer(Engine &e, BIL::BlockIOEntry &b,
       (uint32_t)c.readUint(CONFIG_TRACE, TRACE_GROUP_NANO_SEC);
   groupID[ID_TIME_PS] =
       (uint32_t)c.readUint(CONFIG_TRACE, TRACE_GROUP_PICO_SEC);
-  useHex = c.readBoolean(CONFIG_TRACE, TRACE_USE_HEX);
-
+  useHex = c.readBoolean(CONFIG_TRACE, TRACE_USE_HEX);  
   if (groupID[ID_OPERATION] == 0) {
     SimpleSSD::panic("Operation group ID cannot be 0");
   }
 
-  if (groupID[ID_LBA_OFFSET] > 0) {
+  if (groupID[ID_LBA_OFFSET] > 0) {//using lba offset
     useLBAOffset = true;
   }
   if (groupID[ID_LBA_LENGTH] > 0) {
@@ -127,10 +131,15 @@ TraceReplayer::TraceReplayer(Engine &e, BIL::BlockIOEntry &b,
   completionEvent = [this](uint64_t id) { iocallback(id); };
 
   submitEvent = engine.allocateEvent([this](uint64_t) { submitIO(); });
+  
+  
 }
 
 TraceReplayer::~TraceReplayer() {
   file.close();
+      
+
+  
 }
 
 void TraceReplayer::init(uint64_t bytesize, uint32_t bs) {
@@ -140,12 +149,23 @@ void TraceReplayer::init(uint64_t bytesize, uint32_t bs) {
   if ((useLBALength || useLBAOffset) && lbaSize < bs) {
     SimpleSSD::warn("LBA size of trace file is smaller than SSD's LBA size");
   }
+  if((evictionPolicyNumber==1) ||optimalReplacementPolicyUSed)
+  {
+      readOptMapFromFile();
+  }
+readOptMapFromFile();
+if(optimalBypassing)
+{
+  readUniqueAddressOptMapFromFile();
+}
+readUniqueAddressOptMapFromFile();
 }
 
 void TraceReplayer::begin() {
   initTime = engine.getCurrentTick();
 
   parseLine();
+//printf("this code is called how many times\n");
 
   if (mode == MODE_STRICT) {
     firstTick = linedata.tick;
@@ -164,9 +184,341 @@ void TraceReplayer::begin() {
   }
 }
 
+void TraceReplayer::readOptMapFromFile()
+{
+   std::string filename = externalFileName;
+    size_t lastSlash = filename.find_last_of("/\\");
+    if (lastSlash != std::string::npos) {
+        filename = filename.substr(lastSlash + 1); // Extract filename
+    }
+
+    std::string fullFilePath = outputPath;
+    if (cachedGC) {
+        fullFilePath += "cached_Eviction_newOnly_" + filename;
+    } else {
+        fullFilePath += "" + filename;
+    }
+    std::cout<<"REad file from"<<fullFilePath<<endl;
+     std::ifstream inputFile(fullFilePath);
+        std::string line;
+
+        if (inputFile.is_open()) {
+            while (std::getline(inputFile, line)) {
+                std::istringstream iss(line);
+         std::string token;
+        std::vector<std::string> tokens;
+
+        // Split the line based on commas
+        while (std::getline(iss, token, ',')) {
+            tokens.push_back(token);
+        }
+
+        if (tokens.size() < 2) {
+            continue; // Skip lines with insufficient data
+        }
+
+        uint64_t key = std::stoull(tokens[0]);
+        size_t vectorSize = std::stoul(tokens[1]);
+//std::cout<<"Key "<<key<<" Size "<< vectorSize<<",";
+        std::vector<long long> elements;
+        for (size_t i = 2; i < tokens.size(); ++i) {
+            elements.push_back(std::stoull(tokens[i]));
+            //std::cout<<std::stoull(tokens[i])<<",";
+        }
+        //std::cout<<endl;
+        // Populate the map with the key and ValueVectorPair
+        optimalMap[key] = {vectorSize, elements};
+    }
+
+            inputFile.close();
+            std::cout << "OptMap loaded from file WithSize " << filename << optimalMap.size()<<std::endl;  // f
+            /*for(auto key:optimalMap)
+            {
+              std::cout<<key.first<<","<<key.second.size<<",";
+              for(int k :key.second.elements)
+              {
+                std::cout<<k<<", ";
+              }
+              std::cout<<endl;
+
+            }*/
+            //std::exit(0);
+        } else {
+            std::cerr << "Unable to open file for reading." << filename<<std::endl;
+        }
+    }
+
+    void TraceReplayer::readUniqueAddressOptMapFromFile()
+    {
+       std::string filename = externalFileName;
+        size_t lastSlash = filename.find_last_of("/\\");
+        if (lastSlash != std::string::npos) {
+            filename = filename.substr(lastSlash + 1); // Extract filename
+        }
+        uint64_t elementWithBoundofHits = 0;
+        uint64_t AllElementAccess = 0;
+        std::string fullFilePath = UniqueAddressinputPath;;
+        if (cachedGC) {
+            fullFilePath += "cached_Eviction_newOnly_" + filename;
+        } else {
+            fullFilePath += "" + filename;
+        }
+        //std::cout<<"REad file from"<<fullFilePath<<endl;
+         std::ifstream inputFile(fullFilePath);
+            std::string line;
+    
+            if (inputFile.is_open()) {
+                while (std::getline(inputFile, line)) {
+                    std::istringstream iss(line);
+             std::string token;
+            std::vector<std::string> tokens;
+    
+            // Split the line based on commas
+            while (std::getline(iss, token, ',')) {
+                tokens.push_back(token);
+            }
+    
+            if (tokens.size() < 2) {
+                continue; // Skip lines with insufficient data
+            }
+    
+            uint64_t key = std::stoull(tokens[0]);
+            size_t vectorSize = std::stoul(tokens[1]);
+            // if (vectorSize == 1)
+            // {
+            //   AllElementAccess++;
+            // }
+    //std::cout<<"Key "<<key<<" Size "<< vectorSize<<",";
+            std::vector<long long> elements;
+            for (size_t i = 2; i < tokens.size(); ++i) {
+             //AllElementAccess++;
+                elements.push_back(std::stoull(tokens[i]));
+                //updateReuseDistance(std::stoull(tokens[i]));
+               // long long reuseDist =(std::stoull(tokens[i]));
+                //std::cout<<std::stoull(tokens[i])<<",";
+                //elementWithBoundofHits++;
+                AllElementAccess++;
+
+    // Check if reuse distance falls within 128
+    // if (reuseDist > 0 && reuseDist <= 128) {  
+    //     elementWithBoundofHits++;
+    // }
+            }
+           
+            // for (size_t i = 0; i + 1 < elements.size(); ++i) {  // Ensuring i+1 is within bounds
+            //   AllElementAccess++;
+            //     if (elements[i + 1] - elements[i] <= 128) {
+                    
+            //         elementWithBoundofHits++;
+            //        // cout<<" Key "<<key<<" "<<elements[i + 1]<<" "<<elements[i]<<"\n";
+            //     }
+            // }
+            //std::cout<<endl;
+            // Populate the map with the key and ValueVectorPair
+            inputOptimalMapForUniqueAddress[key] = {vectorSize, elements};
+          
+            
+        }
+    
+                inputFile.close();
+                std::cout << "OptMap loaded from file WithSize " << filename << inputOptimalMapForUniqueAddress.size()<<" All Elements "<<AllElementAccess<<" WithInBound "<<elementWithBoundofHits<<::endl;
+                computeReuseAndDead();
+                /*for(auto key:optimalMap)
+                {
+                  std::cout<<key.first<<","<<key.second.size<<",";
+                  for(int k :key.second.elements)
+                  {
+                    std::cout<<k<<", ";
+                  }
+                  std::cout<<endl;
+    
+                }*/
+                //
+                // computerCDF();
+                //std::exit(0);
+            } else {
+                std::cerr << "Unable to open file for reading." << filename<<std::endl;
+            }
+        }
+        void TraceReplayer::computeReuseAndDead() {
+          uint64_t totalDeadPages = 0;
+uint64_t totalAccessesWithReuseDistGT128 = 0;
+uint64_t Allpages =0;
+uint64_t totalAccesses =0;
+uint64_t firstEntries =0;
+for (const auto& entry : inputOptimalMapForUniqueAddress) {
+    const auto& value = entry.second;
+    const auto& accesses = value.elements;
+
+    if (value.size == 1) {
+        totalDeadPages++;
+        totalAccesses++;
+    } else {
+        for (size_t i = 0; i  < accesses.size(); ++i) {
+          totalAccesses++;
+            //long long reuseDist = accesses[i + 1] - accesses[i];
+            long long reuseDist =  accesses[i];
+            if(reuseDist == -1)
+            {
+              firstEntries++;
+            }
+            if (reuseDist < 128) {
+                totalAccessesWithReuseDistGT128++;
+            }
+        }
+    }
+    Allpages++;
+}
+std::cout << "AllAddress: "<< Allpages<< " Allaccesses "<<totalAccesses << std::endl;
+std::cout << "Total dead pages (accessed only once): " << totalDeadPages << std::endl;
+std::cout << "Total accesses with reuse distance > 128: " 
+          << totalAccessesWithReuseDistGT128 <<" FistEntries "<<firstEntries<< std::endl;
+        }
+        void TraceReplayer::computerCDF() {
+          long long totalReusedAccesses = 0;
+          std::map<uint64_t, long long> reuseBins;  // Stores reuse distance bins
+            uint32_t totalEntries = 0;
+            uint32_t oneTimeReuse = 0;
+          // Predefined bins
+          std::vector<long long> binRanges = {
+              10, 100, 200, 500,1000, 10000, 20000, 50000, 100000, INT_MAX};
+        
+          // Collect reuse distances into bins (ignore -1)
+          for (const auto &entry : ReuseDistanceMap) {
+            totalEntries++;
+            std::cout<<" Key "<<entry.first<<" Value "<<entry.second<<"\n";
+            totalReusedAccesses += entry.second;
+            if (entry.first != 0) {  // Exclude first-time accesses
+              //totalReusedAccesses += entry.second;
+              for (long long bin : binRanges) {
+                if (entry.first <= bin) {
+                  reuseBins[bin] += entry.second;
+                  break;
+                }
+              }
+            }
+            else{
+              oneTimeReuse++;
+            }
+          }
+        
+          // Compute and print CDF
+          long long cumulativeSum = 0;
+          printf("AllRequests %u All %lld oneTime %u\n",totalEntries,totalReusedAccesses,oneTimeReuse);
+          std::cout << "\n=== Cumulative Distribution Function (CDF) ===\n";
+          for (int bin : binRanges) {
+            cumulativeSum += reuseBins[bin];
+            double cdf = (double)cumulativeSum / totalReusedAccesses;
+            std::cout << "Reuse Distance ≤ " << bin << " -> CDF: " << cdf << std::endl;
+          }
+        }
+  void TraceReplayer::updateReuseDistance(long long distance) {
+          if (distance < 1) {
+            ReuseDistanceMap[0]++;
+          }
+          else if ( distance >= 1 &&  distance < 10) {
+            ReuseDistanceMap[10]++;
+          }
+        
+          else if ( distance >= 50 &&  distance < 100) {
+            ReuseDistanceMap[100]++;
+          }
+          else if ( distance >= 100 &&  distance < 200) {
+            ReuseDistanceMap[200]++;
+          }
+          else if ( distance >= 200 &&  distance < 500) {
+            ReuseDistanceMap[500]++;
+          }
+          else if ( distance >= 500 &&  distance < 1000) {
+            ReuseDistanceMap[1000]++;
+          }
+          else if ( distance >= 1000 &&  distance <= 10000) {
+            ReuseDistanceMap[10000]++;
+          }
+          else if ( distance >= 10000 &&  distance < 20000) {
+            ReuseDistanceMap[20000]++;
+          }
+          else if ( distance >= 20000 &&  distance < 50000) {
+            ReuseDistanceMap[50000]++;
+          }
+          else {  // For more than 1000
+            ReuseDistanceMap[100000]++;
+          }
+        }
+void TraceReplayer::hashmapToFile()// it is used to write the oracle data to file
+{
+      std::string filename = externalFileName;
+    size_t lastSlash = filename.find_last_of("/\\");
+    if (lastSlash != std::string::npos) {
+        filename = filename.substr(lastSlash + 1); // Extract filename
+    }
+
+    std::string fullFilePath = UniqueAddressinputPath ;
+    if (cachedGC) {
+      if(moveSelectedPagesToCache)
+      {
+        fullFilePath += "SPM_" + filename;
+      }
+      else
+      {
+        fullFilePath += "Victim_" + filename;
+      }
+    } else {
+        fullFilePath += "" + filename;
+    }
+
+    std::ofstream outputFile(fullFilePath);
+    if (!outputFile.is_open()) {
+        std::cerr << "Failed to open file for writing: " << fullFilePath << std::endl;
+        return;
+    }
+    
+    //************************************************* optimal******************************
+     //for(auto key:CacheAccessMap)
+     for(auto key:optimalMapForUniqueAccess)
+    {
+      outputFile << key.first << ","<< key.second.size << ", ";
+      for (int element : key.second.elements) {
+            outputFile << element << ",";
+        }
+        outputFile << std::endl;
+    }
+
+    outputFile.close();
+
+
+    
+}
 void TraceReplayer::printStats(std::ostream &out) {
   uint64_t tick = engine.getCurrentTick();
 
+  //printf("Dirty Entries: %ld\n",dirtyStatusCounter);
+  //printf("totalPagesMovedFromBlockToCache %lu\n",totalPagesMovedFromBlockToCache);
+   ConfigReader c; // Initialize the configuration object
+    auto filename = c.readString(CONFIG_TRACE, TRACE_FILE);
+  printf("\nTotal ICL Count %ld\n",iclCount);
+  printf("DirtyPage.Updates %lu\n",totalDirtyStatusUpdate);
+  printf("Total.Evictions %lu\n",totalEvictions);
+  printf("Total.DirtyEvictions %lu\n",totalDirtyEvictions);
+  printf("TotalTimesEvictionCalled %lu\n",totalTimesEvictionCalled);
+  printf("TotalCleanEvictions1 %lu\n",TotalCleanEvicitons1);
+  printf("TotalCleanEvictions2 %lu\n",TotalCleanEvicitons2);
+
+  if(cachedGC)
+  {
+      printf("PagesCopied.to.Cache.From.Block %lu\n",totalPagesMovedFromBlockToCache);
+  }
+  else
+  {
+      printf("PagesCopied.from.VictumBlock.freeBlock %lu\n",totalPagesMovedFromBlockToBlock);
+
+  }
+
+
+//hashmapToFile();
+ 
+  
+     // printf("Value of tick inTP %lu\n",tick);
   out << "*** Statistics of Trace Replayer ***" << std::endl;
   out << "Tick: " << tick << std::endl;
   out << "Time (ps): " << firstTick - initTime << " - " << tick << " ("
@@ -177,6 +529,7 @@ void TraceReplayer::printStats(std::ostream &out) {
   out << "I/O (counts): " << io_count << " (Read: " << read_count
       << ", Write: " << write_count << ")" << std::endl;
   out << "*** End of statistics ***" << std::endl;
+  
 
   bioEntry.printStats(out);
 }
@@ -253,7 +606,21 @@ uint64_t TraceReplayer::mergeTime(std::smatch &match) {
 
 BIL::BIO_TYPE TraceReplayer::getType(std::string type) {
   io_count++;
+  //myIoCount++;
+//printf("IO count %ld and old IO coont %lu\n",IoCount,io_count);
 
+//if( iclRequests > 1500000)
+
+//if(gcCounter > 1)
+if( iclRequests > SimlationIORequests)
+{
+  
+  printf("Dirty Entries: %ld\n",dirtyStatusCounter);
+  printf("totalPagesMovedFromBlockToCache %lu\n",totalPagesMovedFromBlockToCache);
+  printf("Total ICL Count %ld\n",iclCount);
+  reserveTermination=true;
+  
+}
   switch (type[0]) {
     case 'r':
     case 'R':
@@ -279,8 +646,16 @@ BIL::BIO_TYPE TraceReplayer::getType(std::string type) {
 }
 
 void TraceReplayer::parseLine() {
+  //printf("Inside tracer_player parse line function\n");
   std::string line;
   std::smatch match;
+ //printf("Value of erase_counter####################### %ld\n",eraser);
+/*if(eraser >= 300)
+{
+   //printf("Value of erase_counter %ld\n",erase_counter);
+
+           reserveTermination = true;;
+}*/
 
   // Read line
   while (true) {
@@ -291,8 +666,12 @@ void TraceReplayer::parseLine() {
 
       eof = file.eof();
       std::getline(file, line);
+      //printf("erase counter is %ld\n",erase_counter);
+       
     }
+    //bool matcher=std::regex_match(line,match,regex);
 
+//printf("###########Value of boolena is %d\n",matcher);
     if (eof) {
       reserveTermination = true;
 
@@ -306,16 +685,21 @@ void TraceReplayer::parseLine() {
     if (std::regex_match(line, match, regex)) {
       break;
     }
+    //if(tracker==10)
+    //tracker
+   
   }
 
   // Get time
   linedata.tick = mergeTime(match);
-
+ 
   // Fill BIO
-  if (useLBAOffset) {
-    linedata.offset = strtoul(match[groupID[ID_LBA_OFFSET]].str().c_str(),
-                              nullptr, useHex ? 16 : 10) *
-                      lbaSize;
+ 
+  if (useLBAOffset) { // i have changed the code...
+  
+  linedata.offset = strtoul(match[groupID[ID_LBA_OFFSET]].str().c_str(), nullptr , useHex ? 16 : 10);
+
+                      
   }
   else {
     linedata.offset = strtoul(match[groupID[ID_BYTE_OFFSET]].str().c_str(),
@@ -324,8 +708,10 @@ void TraceReplayer::parseLine() {
 
   if (useLBALength) {
     linedata.length = strtoul(match[groupID[ID_LBA_LENGTH]].str().c_str(),
-                              nullptr, useHex ? 16 : 10) *
-                      lbaSize;
+                             nullptr, useHex ? 16 : 10);// change is done
+  //linedata.length = strtoul(match[groupID[ID_LBA_LENGTH]].str().c_str(),
+                             // nullptr, useHex ? 16 : 10) *
+                      //lbaSize;
   }
   else {
     linedata.length = strtoul(match[groupID[ID_BYTE_LENGTH]].str().c_str(),
@@ -334,25 +720,32 @@ void TraceReplayer::parseLine() {
 
   // This function increases I/O count
   linedata.type = getType(match[groupID[ID_OPERATION]].str());
+ 
 }
 
 void TraceReplayer::submitIO() {
   BIL::BIO bio;
-
+  //printf("Inside trace player submit IO\n");
   if (linedata.type == BIL::BIO_NUM) {
     SimpleSSD::panic("Unexpected request type.");
   }
+  
 
   bio.callback = completionEvent;
   bio.id = io_count;
   bio.type = linedata.type;
   bio.offset = linedata.offset;
   bio.length = linedata.length;
-
+  
+//std::cout <<"Id:"<< bio.id <<" TYPe: "<<bio.type<<" Offset: "<<bio.offset <<" length: "<<bio.length<<" Tick: "<<linedata.tick<<std::endl;
+//printf("Thi is inside the submitter\n");
+//printf("Timer %lu\n",linedata.tick);
   bioEntry.submitIO(bio);
+//std::cout <<"Id:"<< bio.id <<bio.type<<bio.offset <<bio.offset<<std::endl;
 
   io_depth++;
-
+ // printf("IoSubmiteed IODepty %lu\n",io_depth);
+ ioQueueDepth++;
   if ((max_io != 0 && io_count >= max_io)) {
     reserveTermination = true;
 
@@ -360,6 +753,7 @@ void TraceReplayer::submitIO() {
   }
 
   parseLine();
+//printf("Valu of IODepth is %lu\n",ioQueueDepth);
 
   if (reserveTermination) {
     return;
@@ -377,9 +771,10 @@ void TraceReplayer::submitIO() {
   }
 }
 
-void TraceReplayer::iocallback(uint64_t) {
+void TraceReplayer::iocallback(uint64_t) {// this function is called after the completion of each IO request
+  //printf("Inside callback in trace player value of IO depth is %lu\n",io_depth);
   io_depth--;
-
+ioQueueDepth--;
   if (reserveTermination) {
     // Everything is done
     if (io_depth == 0) {
@@ -394,6 +789,7 @@ void TraceReplayer::iocallback(uint64_t) {
 
     rescheduleSubmit(submissionLatency + completionLatency);
   }
+  //printf("Callback IODepth %lu \n",io_depth);
 }
 
 void TraceReplayer::rescheduleSubmit(uint64_t breakTime) {

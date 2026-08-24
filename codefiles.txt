@@ -1,0 +1,59 @@
+//******************************************************************
+
+ compareFunction = [](Line *a, Line *b) -> Line * {
+    // If both lines are null, return null
+    if (!a && !b) {
+        return nullptr;
+    }
+
+    // If only one line is null, return the non-null line
+    if (!a) return b;
+    if (!b) return a;
+
+    // Get the current access sequences from the optimal map
+    uint64_t farthestAccessA = 0;
+    uint64_t farthestAccessB = 0;
+
+    // Check if 'a' is in the optimal map and has valid future accesses
+    if (optimalMap.find(a->tag) != optimalMap.end()) {
+        auto &valuePairA = optimalMap[a->tag];
+
+        // If size is 1, return 'a' as a dead entry
+        if (valuePairA.size == 1) {
+            return a;
+        }
+
+        if (valuePairA.size > 1 && !valuePairA.elements.empty()) {
+            farthestAccessA = valuePairA.elements.front();  // Get the farthest future access of 'a'
+        }
+    }
+
+    // Check if 'b' is in the optimal map and has valid future accesses
+    if (optimalMap.find(b->tag) != optimalMap.end()) {
+        auto &valuePairB = optimalMap[b->tag];
+
+        // If size is 1, return 'b' as a dead entry
+        if (valuePairB.size == 1) {
+            return b;
+        }
+
+        if (valuePairB.size > 1 && !valuePairB.elements.empty()) {
+            farthestAccessB = valuePairB.elements.front();  // Get the farthest future access of 'b'
+        }
+    }
+
+    // Compare based on farthest future access sequence
+    if (farthestAccessA > farthestAccessB) {
+        // Remove the front (farthest) sequence of 'a' after comparison
+        optimalMap[a->tag].elements.erase(optimalMap[a->tag].elements.begin());
+        return a;  // 'a' has the farther access, so select 'a'
+    } else {
+        // Remove the front (farthest) sequence of 'b' after comparison
+        if (!optimalMap[b->tag].elements.empty()) {
+            optimalMap[b->tag].elements.erase(optimalMap[b->tag].elements.begin());
+        }
+        return b;  // 'b' has the farther access, so select 'b'
+    }
+};
+
+//************************************************************8

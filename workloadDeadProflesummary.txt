@@ -1,0 +1,216 @@
+
+--- Region-wise Profile for hm_0.txt ---
+Total Address Accesses: 8872768
+Total Regions         : 85
+  Fully Dead Regions  : 3
+  Fully Live Regions  : 35
+  Mixed Regions       : 47
+  Avg. Dead Ratio     : 0.212
+CSV saved as: region_profile_hm_0.txt.csv
+
+--- Region-wise Profile for 2016021615-LUN0.csv.txt ---
+Total Address Accesses: 3676659
+Total Regions         : 820
+  Fully Dead Regions  : 316
+  Fully Live Regions  : 0
+  Mixed Regions       : 504
+  Avg. Dead Ratio     : 0.841
+CSV saved as: region_profile_2016021615-LUN0.csv.txt.csv
+
+--- Region-wise Profile for prn_1.txt ---
+Total Address Accesses: 10000002
+Total Regions         : 819
+  Fully Dead Regions  : 30
+  Fully Live Regions  : 107
+  Mixed Regions       : 682
+  Avg. Dead Ratio     : 0.370
+CSV saved as: region_profile_prn_1.txt.csv
+
+--- Region-wise Profile for 2016021713-LUN0.csv.txt ---
+Total Address Accesses: 10000062
+Total Regions         : 820
+  Fully Dead Regions  : 244
+  Fully Live Regions  : 3
+  Mixed Regions       : 573
+  Avg. Dead Ratio     : 0.808
+CSV saved as: region_profile_2016021713-LUN0.csv.txt.csv
+
+--- Region-wise Profile for usr_2.txt ---
+Total Address Accesses: 10000025
+Total Regions         : 771
+  Fully Dead Regions  : 194
+  Fully Live Regions  : 277
+  Mixed Regions       : 300
+  Avg. Dead Ratio     : 0.462
+CSV saved as: region_profile_usr_2.txt.csv
+
+--- Region-wise Profile for 2016021709-LUN2.csv.txt ---
+Total Address Accesses: 10000034
+Total Regions         : 820
+  Fully Dead Regions  : 122
+  Fully Live Regions  : 9
+  Mixed Regions       : 689
+  Avg. Dead Ratio     : 0.753
+CSV saved as: region_profile_2016021709-LUN2.csv.txt.csv
+
+--- Region-wise Profile for 2016021710-LUN2.csv.txt ---
+Total Address Accesses: 10000048
+Total Regions         : 820
+  Fully Dead Regions  : 156
+  Fully Live Regions  : 2
+  Mixed Regions       : 662
+  Avg. Dead Ratio     : 0.796
+CSV saved as: region_profile_2016021710-LUN2.csv.txt.csv
+
+--- Region-wise Profile for web_0.txt ---
+Total Address Accesses: 7761828
+Total Regions         : 65
+  Fully Dead Regions  : 13
+  Fully Live Regions  : 7
+  Mixed Regions       : 45
+  Avg. Dead Ratio     : 0.637
+CSV saved as: region_profile_web_0.txt.csv
+
+--- Region-wise Profile for 2016021709-LUN1.csv.txt ---
+Total Address Accesses: 10000049
+Total Regions         : 820
+  Fully Dead Regions  : 123
+  Fully Live Regions  : 12
+  Mixed Regions       : 685
+  Avg. Dead Ratio     : 0.734
+CSV saved as: region_profile_2016021709-LUN1.csv.txt.csv
+
+--- Region-wise Profile for usr_0.txt ---
+Total Address Accesses: 10000002
+Total Regions         : 63
+  Fully Dead Regions  : 6
+  Fully Live Regions  : 13
+  Mixed Regions       : 44
+  Avg. Dead Ratio     : 0.379
+CSV saved as: region_profile_usr_0.txt.csv
+
+--- Region-wise Profile for prxy_1.txt ---
+Total Address Accesses: 10000003
+Total Regions         : 336
+  Fully Dead Regions  : 78
+  Fully Live Regions  : 221
+  Mixed Regions       : 37
+  Avg. Dead Ratio     : 0.301
+CSV saved as: region_profile_prxy_1.txt.csv
+
+--- Region-wise Profile for prn_0.txt ---
+Total Address Accesses: 10000027
+Total Regions         : 100
+  Fully Dead Regions  : 27
+  Fully Live Regions  : 16
+  Mixed Regions       : 57
+  Avg. Dead Ratio     : 0.583
+CSV saved as: region_profile_prn_0.txt.csv
+
+--- Region-wise Profile for src1_2.txt ---
+Total Address Accesses: 10000021
+Total Regions         : 31
+  Fully Dead Regions  : 0
+  Fully Live Regions  : 25
+  Mixed Regions       : 6
+  Avg. Dead Ratio     : 0.069
+CSV saved as: region_profile_src1_2.txt.csv
+
+--- Region-wise Profile for usr_1.txt ---
+Total Address Accesses: 10000023
+Total Regions         : 812
+  Fully Dead Regions  : 527
+  Fully Live Regions  : 27
+  Mixed Regions       : 258
+  Avg. Dead Ratio     : 0.857
+CSV saved as: region_profile_usr_1.txt.csv
+
+--- Region-wise Profile for proj_2.txt ---
+Total Address Accesses: 10000019
+Total Regions         : 608
+  Fully Dead Regions  : 535
+  Fully Live Regions  : 15
+  Mixed Regions       : 58
+  Avg. Dead Ratio     : 0.937
+CSV saved as: region_profile_proj_2.txt.csv
+
+--- Region-wise Profile for src2_1.txt ---
+Total Address Accesses: 9753773
+Total Regions         : 450
+  Fully Dead Regions  : 41
+  Fully Live Regions  : 359
+  Mixed Regions       : 50
+  Avg. Dead Ratio     : 0.145
+CSV saved as: region_profile_src2_1.txt.csv
+
+--- Region-wise Profile for prxy_0.txt ---
+Total Address Accesses: 10000028
+Total Regions         : 108
+  Fully Dead Regions  : 0
+  Fully Live Regions  : 48
+  Mixed Regions       : 60
+  Avg. Dead Ratio     : 0.170
+CSV saved as: region_profile_prxy_0.txt.csv
+
+--- Region-wise Profile for proj_0.txt ---
+Total Address Accesses: 10000006
+Total Regions         : 65
+  Fully Dead Regions  : 3
+  Fully Live Regions  : 11
+  Mixed Regions       : 51
+  Avg. Dead Ratio     : 0.342
+CSV saved as: region_profile_proj_0.txt.csv
+
+--- Region-wise Profile for src1_0.txt ---
+Total Address Accesses: 10000019
+Total Regions         : 390
+  Fully Dead Regions  : 368
+  Fully Live Regions  : 6
+  Mixed Regions       : 16
+  Avg. Dead Ratio     : 0.964
+CSV saved as: region_profile_src1_0.txt.csv
+
+--- Region-wise Profile for 2016021715-LUN0.csv.txt ---
+Total Address Accesses: 5974493
+Total Regions         : 820
+  Fully Dead Regions  : 299
+  Fully Live Regions  : 4
+  Mixed Regions       : 517
+  Avg. Dead Ratio     : 0.842
+CSV saved as: region_profile_2016021715-LUN0.csv.txt.csv
+
+--- Region-wise Profile for proj_1.txt ---
+Total Address Accesses: 10000022
+Total Regions         : 773
+  Fully Dead Regions  : 492
+  Fully Live Regions  : 18
+  Mixed Regions       : 263
+  Avg. Dead Ratio     : 0.865
+CSV saved as: region_profile_proj_1.txt.csv
+
+--- Region-wise Profile for stg_0.txt ---
+Total Address Accesses: 6072131
+Total Regions         : 57
+  Fully Dead Regions  : 46
+  Fully Live Regions  : 0
+  Mixed Regions       : 11
+  Avg. Dead Ratio     : 0.911
+CSV saved as: region_profile_stg_0.txt.csv
+
+--- Region-wise Profile for 2016021709-LUN6.csv.txt ---
+Total Address Accesses: 10000010
+Total Regions         : 820
+  Fully Dead Regions  : 180
+  Fully Live Regions  : 11
+  Mixed Regions       : 629
+  Avg. Dead Ratio     : 0.742
+CSV saved as: region_profile_2016021709-LUN6.csv.txt.csv
+
+--- Region-wise Profile for ts_0.txt ---
+Total Address Accesses: 4181323
+Total Regions         : 89
+  Fully Dead Regions  : 9
+  Fully Live Regions  : 5
+  Mixed Regions       : 75
+  Avg. Dead Ratio     : 0.418
+CSV saved as: region_profile_ts_0.txt.csv

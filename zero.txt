@@ -1,0 +1,108 @@
+      evictFunction = [this](uint32_t setIdx, uint64_t &tick) -> uint32_t {
+        uint32_t wayIdx = 0;
+        uint64_t farthestAccess = 0;
+
+        for (uint32_t i = 0; i < waySize; i++) {
+          tick += getCacheLatency() * 8;
+          auto currentLPA = cacheData[setIdx][i].tag;
+
+          if (optimalMap.find(currentLPA) != optimalMap.end()) {
+            auto &valuePair = optimalMap[currentLPA];
+
+            // If size is 1, this is a dead entry, evict it immediately
+            if (valuePair.size == 1) {
+              return i;
+            }
+
+            // For entries with size > 1, find the farthest access sequence
+            if (!valuePair.elements.empty()) {
+              uint64_t currentAccess =
+                  valuePair.elements
+                      .front();  // Get the first (earliest) access sequence
+              if (currentAccess > farthestAccess) {
+                farthestAccess = currentAccess;
+                wayIdx = i;
+              }
+            }
+          }
+        }
+
+        // If size is greater than 1, after selecting the farthest access,
+        // remove it from the vector
+        auto &selectedValuePair = optimalMap[cacheData[setIdx][wayIdx].tag];
+        if (selectedValuePair.size > 1 && !selectedValuePair.elements.empty()) {
+          // Remove the front (farthest) access sequence after selection
+          selectedValuePair.elements.erase(selectedValuePair.elements.begin());
+        }
+
+        return wayIdx;  // Return the cache line with the farthest future access
+      };
+ compareFunction = [](Line *a, Line *b) -> Line * {
+    //std::cout << "Comparing two lines:\n";
+
+    if (!a && !b) {
+        //std::cout << "Both lines are null.\n";
+        return nullptr;
+    }
+
+    if (!a) {
+       // std::cout << "Line 'a' is null, selecting 'b'. Tag: " << (b ? b->tag : -1) << "\n";
+        return b;
+    }
+    if (!b) {
+       // std::cout << "Line 'b' is null, selecting 'a'. Tag: " << (a ? a->tag : -1) << "\n";
+        return a;
+    }
+
+    uint64_t farthestAccessA = 0;
+    uint64_t farthestAccessB = 0;
+
+    // Process line 'a'
+    if (optimalMap.find(a->tag) != optimalMap.end()) {
+        auto &valuePairA = optimalMap[a->tag];
+
+      //  std::cout << "Processing 'a' (Tag: " << a->tag << ").\n";
+
+        if (valuePairA.size == 1) {
+           // std::cout << "'a' is a dead entry. Evicting it immediately.\n";
+            return a;
+        }
+
+        if (!valuePairA.elements.empty()) {
+            farthestAccessA = valuePairA.elements.front();
+            //std::cout << "Farthest "  << a->tag <<  " 'a': "<< farthestAccessA << "\n";
+        }
+    } 
+
+    // Process line 'b'
+    if (optimalMap.find(b->tag) != optimalMap.end()) {
+        auto &valuePairB = optimalMap[b->tag];
+
+       // std::cout << "Processing 'b' (Tag: " << b->tag << ").\n";
+
+        if (valuePairB.size == 1) {
+           // std::cout << "'b' is a dead entry. Evicting it immediately.\n";
+            return b;
+        }
+
+        if (!valuePairB.elements.empty()) {
+            farthestAccessB = valuePairB.elements.front();
+           //std::cout << "Farthest  "  << b->tag <<  " 'b': "  << farthestAccessB << "\n";
+        }
+    } 
+
+    // Compare farthest future accesses
+    if (farthestAccessA > farthestAccessB) {
+       // std::cout << "'a' has farther access. Selecting " <<a->tag<<".\n";
+        if (!optimalMap[a->tag].elements.empty()) {
+            optimalMap[a->tag].elements.erase(optimalMap[a->tag].elements.begin());
+        }
+        return a;
+    } else {
+       // std::cout << "'b' has farther access. Selecting " <<a->tag<<".\n";
+        if (!optimalMap[b->tag].elements.empty()) {
+            optimalMap[b->tag].elements.erase(optimalMap[b->tag].elements.begin());
+        }
+        return b;
+    }
+};

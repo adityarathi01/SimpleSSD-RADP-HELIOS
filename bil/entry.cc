@@ -121,7 +121,7 @@ void BlockIOEntry::printStats(std::ostream &out) {
   double digit = log10(avgLatency);
 
   out << "*** Statistics of Block I/O Entry ***" << std::endl;
-
+  printf("Overall Latency %lu \n",sumLatency);
   if (digit < 6.0) {
     out << "Latency (ps): min=" << std::to_string(minLatency)
         << ", max=" << std::to_string(maxLatency)

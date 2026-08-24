@@ -1,0 +1,177 @@
+SimpleSSD Standalone v2.0
+0: PAL: Channel |   Way   |   Die   |  Plane  |  Block  |   Page  
+0: PAL:       8 |       4 |       2 |       2 |     512 |     512
+0: PAL: Multi-plane mode disabled
+0: PAL: Superblock multiplier
+0: PAL: Page size 4096 -> Super Page Size 4096
+0: PAL: Total block count 65536 -> Super Block Count 65536
+0: PAL::PALOLD: NAND timing:
+0: PAL::PALOLD: Operation |     LSB    |     CSB    |     MSB    |    DMA 0   |    DMA 
+0: PAL::PALOLD:    READ   |   40000000 |          0 |   65000000 |      16689 |    9765625
+0: PAL::PALOLD:    WRITE  |  500000000 |          0 | 1300000000 |    9782314 |       2384
+0: PAL::PALOLD:    ERASE  |                           3500000000 |      11920 |       2384
+0: FTL: Total physical blocks 65536
+0: FTL: Total logical blocks 49152
+0: FTL: Logical page size 4096
+0: FTL::PageMapping: Initialization started
+0: FTL::PageMapping: Total logical pages: 25165824
+0: FTL::PageMapping: Total logical pages to fill: 0 (0.00 %)
+0: FTL::PageMapping: Total invalidated pages to create: 0 (0.00 %)
+0: FTL::PageMapping: Filling finished. Page status:
+0: FTL::PageMapping:   Total valid physical pages: 0 (0.00 %, target: 0, error: 0)
+0: FTL::PageMapping:   Total invalid physical pages: 0 (0.00 %, target: 0, error: 0)
+0: FTL::PageMapping: Initialization finished
+Inside ICL the logical page size is the 4096
+0: ICL::GenericCache: CREATE  | Set size 16384 | Way size 8 | Line size 4096 | Capacity 536870912
+0: ICL::GenericCache: CREATE  | line count in super page 1 | line count in max I/O 128
+Trace player initialized
+********** Begin of simulation **********
+0: info: SIL::None::Driver: Total SSD capacity: 103079215104 bytes
+0: info: SIL::None::Driver: Logical Page Size: 4096 bytes
+Inside trace player submit IO
+1492500: HIL: READ  | REQ       1 | LCA 0 + 4 | BYTE 129 + 14560
+READ function in the generic cache REad function
+1492500: ICL::GenericCache: READ  | REQ       1-1    | LCA 0 | SIZE 3967
+1492500: ICL::GenericCache: ----- | Begin eviction
+1492500: ICL::GenericCache: ----- | End eviction | 1494420 - 1494420 (0)
+1492500: FTL: READ  | LPN 0
+1492500: FTL::PageMapping: READ  | LPN 0 | 1494420 - 1494420 (0)
+1492500: ICL::GenericCache: READ  | Cache miss at (0, 0) | 1494420 - 2194420 (700000)
+READ function in the generic cache REad function
+1492500: ICL::GenericCache: READ  | REQ       1-2    | LCA 1 | SIZE 4096
+1492500: ICL::GenericCache: ----- | Begin eviction
+1492500: ICL::GenericCache: ----- | End eviction | 1494420 - 1494420 (0)
+1492500: FTL: READ  | LPN 1
+1492500: FTL::PageMapping: READ  | LPN 1 | 1494420 - 1494420 (0)
+1492500: ICL::GenericCache: READ  | Cache miss at (1, 0) | 1494420 - 2894420 (1400000)
+READ function in the generic cache REad function
+1492500: ICL::GenericCache: READ  | REQ       1-3    | LCA 2 | SIZE 4096
+1492500: ICL::GenericCache: ----- | Begin eviction
+1492500: ICL::GenericCache: ----- | End eviction | 1494420 - 1494420 (0)
+1492500: FTL: READ  | LPN 2
+1492500: FTL::PageMapping: READ  | LPN 2 | 1494420 - 1494420 (0)
+1492500: ICL::GenericCache: READ  | Cache miss at (2, 0) | 1494420 - 3594420 (2100000)
+READ function in the generic cache REad function
+1492500: ICL::GenericCache: READ  | REQ       1-4    | LCA 3 | SIZE 2401
+1492500: ICL::GenericCache: ----- | Begin eviction
+1492500: ICL::GenericCache: ----- | End eviction | 1494420 - 1494420 (0)
+1492500: FTL: READ  | LPN 3
+1492500: FTL::PageMapping: READ  | LPN 3 | 1494420 - 1494420 (0)
+1492500: ICL::GenericCache: READ  | Cache miss at (3, 0) | 1494420 - 4294420 (2800000)
+1492500: ICL: READ  | LCA 0 + 4 | 1492500 - 6721920 (5229420)
+Inside callback in trace player value of IO depth is 1
+Inside trace player submit IO
+18566920: HIL: READ  | REQ       2 | LCA 0 + 1 | BYTE 123 + 800
+READ function in the generic cache REad function
+18566920: ICL::GenericCache: READ  | REQ       2-1    | LCA 0 | SIZE 800
+18566920: ICL::GenericCache: READ  | Cache hit at (0, 0) | 18566920 - 19267000 (700080)
+18566920: ICL: READ  | LCA 0 + 1 | 18566920 - 21694500 (3127580)
+Inside callback in trace player value of IO depth is 1
+Periodic log printout @ tick 22047000
+read.request_count                      	2.000000            	Read request count
+read.bytes                              	15360.000000        	Read data size in byte
+read.busy                               	9062000.000000      	Device busy time when read
+write.request_count                     	0.000000            	Write request count
+write.bytes                             	0.000000            	Write data size in byte
+write.busy                              	0.000000            	Device busy time when write
+request_count                           	2.000000            	Total request count
+bytes                                   	15360.000000        	Total data size in byte
+busy                                    	9062000.000000      	Total device busy time
+icl.generic_cache.read.request_count    	5.000000            	Read request count
+icl.generic_cache.read.from_cache       	1.000000            	Read requests that served from cache
+icl.generic_cache.write.request_count   	0.000000            	Write request count
+icl.generic_cache.write.to_cache        	0.000000            	Write requests that served to cache
+dram.energy                             	629049.623356       	Total energy comsumed by embedded DRAM (pJ)
+dram.power                              	33.769944           	Total power comsumed by embedded DRAM (mW)
+dram.read.request_count                 	1.000000            	Read request count
+dram.read.bytes                         	800.000000          	Read data size in byte
+dram.write.request_count                	4.000000            	Write request count
+dram.write.bytes                        	16384.000000        	Write data size in byte
+dram.request_count                      	5.000000            	Total request count
+dram.bytes                              	17184.000000        	Total data size in byte
+ftl.page_mapping.gc.count               	0.000000            	Total GC count
+ftl.page_mapping.gc.reclaimed_blocks    	0.000000            	Total reclaimed blocks in GC
+ftl.page_mapping.gc.superpage_copies    	0.000000            	Total copied valid superpages during GC
+ftl.page_mapping.gc.page_copies         	0.000000            	Total copied valid pages during GC
+ftl.page_mapping.wear_leveling          	-1.000000           	Wear-leveling factor
+pal.energy.read                         	0.000000            	Consumed energy by NAND read operation (uJ)
+pal.energy.program                      	0.000000            	Consumed energy by NAND program operation (uJ)
+pal.energy.erase                        	0.000000            	Consumed energy by NAND erase operation (uJ)
+pal.energy.total                        	0.000000            	Total consumed energy by NAND (uJ)
+pal.power                               	0.000000            	Average power consumed by NAND (uW)
+pal.read.count                          	0.000000            	Total read operation count
+pal.program.count                       	0.000000            	Total program operation count
+pal.erase.count                         	0.000000            	Total erase operation count
+pal.read.bytes                          	0.000000            	Total read operation bytes
+pal.program.bytes                       	0.000000            	Total program operation bytes
+pal.erase.bytes                         	0.000000            	Total erase operation bytes
+pal.read.time.dma0.wait                 	0.000000            	Average dma0 wait time of read
+pal.read.time.dma0                      	0.000000            	Average dma0 time of read
+pal.read.time.mem                       	0.000000            	Average memory operation time of read
+pal.read.time.dma1.wait                 	0.000000            	Average dma1 wait time of read
+pal.read.time.dma1                      	0.000000            	Average dma1 time of read
+pal.read.time.total                     	0.000000            	Average time of read
+pal.program.time.dma0.wait              	0.000000            	Average dma0 wait time of program
+pal.program.time.dma0                   	0.000000            	Average dma0 time of program
+pal.program.time.mem                    	0.000000            	Average memory operation time of program
+pal.program.time.dma1.wait              	0.000000            	Average dma1 wait time of program
+pal.program.time.dma1                   	0.000000            	Average dma1 time of program
+pal.program.time.total                  	0.000000            	Average time of program
+pal.erase.time.dma0.wait                	0.000000            	Average dma0 wait time of erase
+pal.erase.time.dma0                     	0.000000            	Average dma0 time of erase
+pal.erase.time.mem                      	0.000000            	Average memory operation time of erase
+pal.erase.time.dma1.wait                	0.000000            	Average dma1 wait time of erase
+pal.erase.time.dma1                     	0.000000            	Average dma1 time of erase
+pal.erase.time.total                    	0.000000            	Average time of erase
+pal.channel.time.active                 	0.000000            	Average active time of all channels
+pal.die.time.active                     	0.000000            	Average active time of all dies
+cpu.hil0.busy                           	2985000.000000      	CPU for HIL core 0 busy ticks
+cpu.hil0.insts.branch                   	122.000000          	CPU for HIL core 0 executed branch instructions
+cpu.hil0.insts.load                     	624.000000          	CPU for HIL core 0 executed load instructions
+cpu.hil0.insts.store                    	204.000000          	CPU for HIL core 0 executed store instructions
+cpu.hil0.insts.arithmetic               	240.000000          	CPU for HIL core 0 executed arithmetic instructions
+cpu.hil0.insts.fp                       	0.000000            	CPU for HIL core 0 executed floating point instructions
+cpu.hil0.insts.others                   	4.000000            	CPU for HIL core 0 executed other instructions
+cpu.icl0.busy                           	12842500.000000     	CPU for ICL core 0 busy ticks
+cpu.icl0.insts.branch                   	466.000000          	CPU for ICL core 0 executed branch instructions
+cpu.icl0.insts.load                     	2836.000000         	CPU for ICL core 0 executed load instructions
+cpu.icl0.insts.store                    	354.000000          	CPU for ICL core 0 executed store instructions
+cpu.icl0.insts.arithmetic               	1474.000000         	CPU for ICL core 0 executed arithmetic instructions
+cpu.icl0.insts.fp                       	0.000000            	CPU for ICL core 0 executed floating point instructions
+cpu.icl0.insts.others                   	7.000000            	CPU for ICL core 0 executed other instructions
+cpu.ftl0.busy                           	1190000.000000      	CPU for FTL core 0 busy ticks
+cpu.ftl0.insts.branch                   	52.000000           	CPU for FTL core 0 executed branch instructions
+cpu.ftl0.insts.load                     	240.000000          	CPU for FTL core 0 executed store instructions
+cpu.ftl0.insts.store                    	52.000000           	CPU for FTL core 0 executed load instructions
+cpu.ftl0.insts.arithmetic               	124.000000          	CPU for FTL core 0 executed arithmetic instructions
+cpu.ftl0.insts.fp                       	0.000000            	CPU for FTL core 0 executed floating point instructions
+cpu.ftl0.insts.others                   	8.000000            	CPU for FTL core 0 executed other instructions
+End of log @ tick 22047000
+[2K                                                           22047000: CPU: Begin CPU power calculation
+22047000: CPU: Core:
+22047000: CPU:   Area: 7.330424 mm^2
+22047000: CPU:   Peak Dynamic: 1.138582 W
+22047000: CPU:   Subthreshold Leakage: 0.659711 W
+22047000: CPU:   Gate Leakage: 0.124166 W
+22047000: CPU:   Runtime Dynamic: 0.046258 W
+22047000: CPU: L2:
+22047000: CPU:   Area: 7.336225 mm^2
+22047000: CPU:   Peak Dynamic: 0.172975 W
+22047000: CPU:   Subthreshold Leakage: 0.245227 W
+22047000: CPU:   Gate Leakage: 0.011251 W
+22047000: CPU:   Runtime Dynamic: 0.000608 W
+*** Statistics of Trace Replayer ***
+Tick: 22047000
+Time (ps): 0 - 22047000 (22047000)
+I/O (bytes): 0 (0.000000 B/s)
+I/O (counts): 2 (Read: 2, Write: 0)
+*** End of statistics ***
+*** Statistics of Block I/O Entry ***
+Latency (ns): min=4972.580000, max=7074.420000, avg=6023.500000, stdev=193357.128322
+*** End of statistics ***
+*** Statistics of Event Engine ***
+Simulation Tick (ps): 22047000
+Host time duration (sec): 15.827691
+Event handled: 6 (0.379082 ops)
+*** End of statistics ***
+End of simulation @ tick 22047000

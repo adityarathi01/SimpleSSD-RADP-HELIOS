@@ -103,10 +103,15 @@ class TraceReplayer : public IOGenerator {
 
   SimpleSSD::Event submitEvent;
   SimpleSSD::EventFunction completionEvent;
-
+  std::unordered_map<long long int, uint32_t> ReuseDistanceMap;
   void submitIO();
   void iocallback(uint64_t);
-
+  void hashmapToFile();
+  void readOptMapFromFile();
+  void readUniqueAddressOptMapFromFile();
+  void updateReuseDistance(long long);
+  void computerCDF();
+  void computeReuseAndDead();
  public:
   TraceReplayer(Engine &, BIL::BlockIOEntry &, std::function<void()> &,
                 ConfigReader &);

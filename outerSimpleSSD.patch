@@ -1,0 +1,1222 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 9339719..457a788 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -72,6 +72,9 @@ endif ()
+ 
+ set(CMAKE_CXX_STANDARD 11)
+ set(CMAKE_CXX_STANDARD_REQUIRED ON)
++# set(CMAKE_CXX_STANDARD 17)
++# set(CMAKE_CXX_STANDARD_REQUIRED ON)
++# set(CMAKE_CXX_EXTENSIONS OFF)
+ 
+ # Specify source files
+ set(SRC_BIL
+diff --git a/bil/entry.cc b/bil/entry.cc
+index 45816f1..219b5fc 100644
+--- a/bil/entry.cc
++++ b/bil/entry.cc
+@@ -121,7 +121,7 @@ void BlockIOEntry::printStats(std::ostream &out) {
+   double digit = log10(avgLatency);
+ 
+   out << "*** Statistics of Block I/O Entry ***" << std::endl;
+-
++  printf("Overall Latency %lu \n",sumLatency);
+   if (digit < 6.0) {
+     out << "Latency (ps): min=" << std::to_string(minLatency)
+         << ", max=" << std::to_string(maxLatency)
+diff --git a/config/sample.cfg b/config/sample.cfg
+index ae2076d..003ac0f 100644
+--- a/config/sample.cfg
++++ b/config/sample.cfg
+@@ -33,13 +33,13 @@
+ # Possible values:
+ #  0: Request generator mode (all configs in [trace] will be ignored)
+ #  1: Trace replayer mode (all configs in [generator] will be ignored)
+-Mode = 0
++Mode = 1
+ 
+ ## Statistic log period
+ # Print statistic log periodically
+ # 0 means no log printout
+ # Unit: ms (millisecond) in simulation time (not real time)
+-LogPeriod = 10
++LogPeriod = 0
+ 
+ ## Log file
+ # Set output path of statistic log and debug log
+@@ -48,12 +48,12 @@ LogPeriod = 10
+ #  STDOUT: Standard Output
+ #  STDERR: Standard Error
+ LogFile = STDOUT
+-DebugLogFile = STDERR
++DebugLogFile = 
+ 
+ ## I/O Log file
+ # Set output path of latency log
+ # <empty value> means no log printout
+-LatencyLogFile =
++LatencyLogFile = 
+ 
+ ## Progress printout
+ # If both logs are printed to file (not screen)
+@@ -164,17 +164,24 @@ runtime = 10s
+ [trace]
+ 
+ ## Trace file
+-File = ./test.txt
+-
++File = /home/waqar/Downloads/MSR_SimpleSSD/MSR1/TracesForDeadOnArrival/AllDoATraces/DataSetForTraining/usr_1.txt
++# /home/waqar/Documents/GCStats
++# /home/waqar/SimpleSSD-Standalone/benchmark_gc/ReadIOFile.txt
++#/home/waqar/Downloads/MSR_SimpleSSD/MSR1/TracesCachedGC/prxy_1.txt /home/waqar/Downloads/MSR_SimpleSSD/MSR1/WriteIntensiveTraces/hmTestTrace/hm_0.txt
++#/home/waqar/SimpleSSD-Standalone/benchmark_gc/small_try.txt
++#/home/waqar/Downloads/MSR_SimpleSSD/MSR1/WriteIntensiveTraces/web_0.txt
++#/home/waqar/SimpleSSD-Standalone/benchmark_gc/small_try1.txt
++#/home/waqar/Downloads/MSR_SimpleSSD/MSR1/WriteIntensiveTraces/largeIOTrace/web_0.txt
++#File = ./music_web_simple.txt
+ ## Timing option
+ # Possible values:
+ #  0: No timing constraint (Sync)
+ #     I/O will issued synchronously with BreakSyncIO wait time
+ #  1: No timing constraint (Async)
+-#     I/O will issued asynchronously with BreakAsyncIO wait time
++#     I/O will issued asynchronously with BreakAsyncIO wait t
+ #  2: Strict timing
+ #     I/O will issued asynchronously at exact time of trace
+-TimingMode = 0
++TimingMode = 1
+ 
+ ## Queue depth
+ # Maximum asynchronous I/O depth when using TimingMode = 1
+@@ -190,6 +197,7 @@ IOLimit = 0
+ # Unmatched line will be ignored
+ #  This example is for blkparse result
+ Regex = "\d+,\d+ +\d+ +\d+ +(\d+).(\d+) +\d+ +D +(\w+) +(\d+) \+ (\d+)"
++ 
+ 
+ ## Trace file regular expression group ID
+ # Mapping field and group ID of parsed trace file
+diff --git a/greedy.sh b/greedy.sh
+old mode 100644
+new mode 100755
+index 99055a3..3279913
+--- a/greedy.sh
++++ b/greedy.sh
+@@ -1,15 +1,16 @@
+ #!/bin/bash
+ 
+ # Set the name of the program executable
+-#program_name="your_program_name"
++#program_name="your_program_name" input_folder="/home/waqar/Documents/FinalTracesSyntheticWithupdatedLocality/"
+ #input_folder="/home/waqar/Documents/synthetic_traces_Size4KB12Kb/"
+-input_folder="/home/waqar/Downloads/MSR_SimpleSSD/MSR1/TracesForDeadOnArrival/AllDoATraces/"
+-input_folder2="/home/waqar/Downloads/MSR_SimpleSSD/MSR1/TracesForDeadOnArrival/largeSizeTraces/"
+-input_folder3="/home/waqar/Downloads/MSR_SimpleSSD/MSR1/mySystorTraces/"
+-#input_files=$(ls "$input_folder")
+-#input_files="web_0.txt"
++# input_folder3="/home/waqar/Downloads/MSR_SimpleSSD/MSR1/ReadIntensiveTraces/readIntensiveTracesForCache/" /home/waqar/Downloads/MSR_SimpleSSD/MSR1/ReadIntensiveTraces/tracesForDeadPages/
++#input_folder="/home/waqar/Downloads/MSR_SimpleSSD/MSR1/WriteIntensiveTraces/prnTrace/"
++input_folder2="/home/waqar/Downloads/MSR_SimpleSSD/MSR1/TracesForDeadOnArrival/AllDoATraces/DataSetForTraining/"
++# # input_folder4="/home/waqar/Documents/WorkloadsSyntheticWork3/"
++# #for folder in "$input_folder2" "$input_folder" "$input_folder3"; do
+ input_files=()
+-for folder in "$input_folder" "$input_folder2" "$input_folder3"; do
++
++for folder in "$input_folder" "$input_folder2" "$input_folder4"; do
+     if [ -d "$folder" ]; then
+         for file in "$folder"*; do
+             input_files+=("$file")
+@@ -18,49 +19,92 @@ for folder in "$input_folder" "$input_folder2" "$input_folder3"; do
+         echo "Warning: Folder $folder does not exist or is inaccessible."
+     fi
+ done
++# input_files2=(
++#   "/home/waqar/Downloads/MSR_SimpleSSD/MSR1/TracesForDeadOnArrival/AllDoATraces/hm_0.txt"
++#    "/home/waqar/Downloads/MSR_SimpleSSD/MSR1/TracesForDeadOnArrival/AllDoATraces/src1_2.txt"
++#     "/home/waqar/Downloads/MSR_SimpleSSD/MSR1/TracesForDeadOnArrival/AllDoATraces/proj_0.txt"
++#     "/home/waqar/Downloads/MSR_SimpleSSD/MSR1/TracesForDeadOnArrival/AllDoATraces/usr_0.txt"
++#     "/home/waqar/Downloads/MSR_SimpleSSD/MSR1/ReadIntensiveTraces/readIntensiveTracesForCache/ts_0.txt"
++#     "/home/waqar/Downloads/MSR_SimpleSSD/MSR1/ReadIntensiveTraces/readIntensiveTracesForCache/usr_2.txt"
++#   )
++  input_files2=(
++#   "/home/waqar/Downloads/MSR_SimpleSSD/MSR1/TracesForDeadOnArrival/AllDoATraces/DataSetForTraining/stg_0.txt"
++#   "/home/waqar/Downloads/MSR_SimpleSSD/MSR1/TracesForDeadOnArrival/AllDoATraces/DataSetForTraining/2016021615-LUN0.csv.txt"
++  #"/home/waqar/Downloads/MSR_SimpleSSD/MSR1/TracesForDeadOnArrival/AllDoATraces/hm_0.txt"
++  )
++input_files+=("${input_files2[@]}")
+ new_eviction_policy="0"
+ cacheEviction="2"
+-fill_ratio="0.93"
++fill_ratio="0.80"
+ invalid_ratio="0.0"
+-gc="0.03"
+-RamSize="67108864"
+-#/home/waqar/Downloads/EDGCJournal/EDGCStats/ShortTestGreedy/ "0.334"
+-# Outer loop for multiple runs with different RamSize values 134217728
++gc="0.35"
++RamSize="134217728"
++reuseDistance="1024"
++modifiedEvictionPolicy="5"
++CacheWaySize="128"
++#/home/waqar/Downloads/EDGCJournal/EDGCStats/ShortTestGreedy/ "0.334" 134217728
++# Outer loop for multiple runs with different RamSize values 134217728 /home/waqar/Downloads/readBypasingwork/MinWritesToFlash/Associativity/SynAssociativeity/
+ #reuseDistance="0"
+ #for reuseDistance in "500" ; do
+-for reuseDistance in "8192" "16384" "32768" "65536"  ; do
+-    output_folder="/home/waqar/Downloads/readBypasingwork/ReuseDistance/runForBypassPercentage/comparision3/readBypassingWithLRU_$reuseDistance/" #lastt buckt4 NoHotColdAcessCountAndEvictionCountConsecutive greedyTEst128GB
++#for CacheWaySize in "2" "4" "8" "16" "32" "64" "128" "256" "512" "1024" "2048" "4096" "8192" ; doConfInit15AllRegionBitsRun
++#for modifiedEvictionPolicy in "2" "6" "7" "8"  ; do
++#for regionOffset in "2" "4" "8" "16" "32" "64" "128" "256" "512" "1024" "2048" "4096" "8192" "16384" "32768" "65536"; do  intializationWithExtraeamsConfidenceis7
++# for regionEntries in 512 1024 2048 ; do
++#for regionOffset in  8 9 10 11 12 13 14 15 ; do 
++#for regionOffset in {0..15} ;
++for regionOffset in 1 ; do  
++    output_folder="/home/waqar/Downloads/readBypasingwork/ESL/motivation/RADPWithREplacment/RADPModified/" #lastt buckt4 NoHotColdAcessCountAndEvictionCountConsecutive greedyTEst128GB
+    # output_folder="$reuseDistance/"
+     mkdir -p "$output_folder"
+ 
+     # Loop through each input file  
+     for input_file in "${input_files[@]}"; do
+         # Extract the filename from the full path
++        echo $input_file
+         filename=$(basename "$input_file")
+         # Update the configuration file with the current input file name and RamSizewaqa
+         sed -i "s#^File = .*#File = $input_file#" config/sample.cfg
+         sed -i "351s@^EvictPolicy = .*@EvictPolicy = $new_eviction_policy@" simplessd/config/sample.cfg
+         sed -i "336s@^FillRatio = .*@FillRatio = $fill_ratio@" simplessd/config/sample.cfg
+         sed -i "341s@^InvalidPageRatio = .*@InvalidPageRatio = $invalid_ratio@" simplessd/config/sample.cfg
++        sed -i "387s@^CacheWaySize = .*@CacheWaySize = $CacheWaySize@" simplessd/config/sample.cfg
+         sed -i "358s@^GCThreshold = .*@GCThreshold = $gc@" simplessd/config/sample.cfg
+         sed -i "386s@^CacheSize = .*@CacheSize = $RamSize@" simplessd/config/sample.cfg
+         sed -i "422s@^EvictPolicy = .*@EvictPolicy = $cacheEviction@" simplessd/config/sample.cfg
+         sed -i '86s/\(bool useGhostCache *= *\)\(true\)/\1false/' simplessd/icl/global_point.cc
+         sed -i '85s/\(bool moveSelectedPagesToCache *= *\)\(true\)/\1false/' simplessd/icl/global_point.cc
+-        sed -i '119s/\(bool cacheBypassing *= *\)\(true\)/\1false/' simplessd/icl/global_point.cc
++        sed -i '119s/\(bool cacheBypassing *= *\)\(false\)/\1true/' simplessd/icl/global_point.cc
+         sed -i '123s/\(bool optimalReplacementPolicyUSed *= *\)\(true\)/\1false/' simplessd/icl/global_point.cc
+         sed -i '133s/\(bool useHotColdSaperation *= *\)\(true\)/\1false/' simplessd/icl/global_point.cc
+         sed -i "145s/\(long long reuseDistanceClassification *= *\)[^;]*/\1$reuseDistance/" simplessd/icl/global_point.cc
+-        sed -i '146s/\(bool updateEviction *= *\)\(true\)/\1false/' simplessd/icl/global_point.cc
++        sed -i "148s/\(uint32_t evictionPolicyNumber  *= *\)[^;]*/\1$modifiedEvictionPolicy/" simplessd/icl/global_point.cc
++        sed -i '146s/\(bool updateEviction *= *\)\(false\)/\1true/' simplessd/icl/global_point.cc
++        sed -i '152s/\(bool optimalBypassing *= *\)\(true\)/\1false/' simplessd/icl/global_point.cc
++        #sed -i "158/\(uint32_t regionOffSetSize  *= *\)[^;]*/\1$regionOffset/" simplessd/icl/global_point.cc
++        sed -i "158s/\(int\s\+regionOffSetSize\s*=\s*\)[^;]*/\1$regionOffset/" simplessd/icl/global_point.cc
++       #sed -i "366s/\(uint8_t\s\+confidenceCounter\s*=\s*\)[^;]*/\1$regionOffset/" simplessd/icl/generic_cache.hh
++
+         # Compile the program
+-        make
++        make -j12
+ 
+         # Run the program in the background with output redirected to the specific folder
+         ./simplessd-standalone ./config/sample.cfg ./simplessd/config/sample.cfg ./result > "$output_folder/$filename" &
+         # Wait for some time before starting the next run (you can adjust this time)
+         sleep 2
++        echo "Finished " $filename
+     done
+-
++    
+     # Wait for all background processes to finish
+     wait
++    
+ done
++#done
++echo "All simulations completed. Running Python script..."
++# echo "Running readbypassing.sh..."
++# ./readbypassing.sh
++echo "completed readbypassing.sh..."
++python3 averageAccuracy.py
++
++# echo "Python script execution completed."
++# 1876  python3 extendedCombinedDeadPageClassfier.py /home/waqar/Downloads/MSR_SimpleSSD/MSR1/ReadIntensiveTraces/tracesForDeadPages/*.{txt,csv.txt} extendedOutputFile.csv
++# 1877  python3 oneByOneFileTest.py extendedOutputFile.csv /home/waqar/Downloads/MSR_SimpleSSD/MSR1/TracesForDeadOnArrival/AllDoATraces/*.{txt,csv.txt} extendedTestResults.csv
+\ No newline at end of file
+diff --git a/igl/trace/trace_replayer.cc b/igl/trace/trace_replayer.cc
+index 93fb318..6e44074 100644
+--- a/igl/trace/trace_replayer.cc
++++ b/igl/trace/trace_replayer.cc
+@@ -16,9 +16,9 @@
+  * You should have received a copy of the GNU General Public License
+  * along with SimpleSSD.  If not, see <http://www.gnu.org/licenses/>.
+  */
+-
+ #include "igl/trace/trace_replayer.hh"
+-
++#include <fstream>
++#include "simplessd/icl/global_point.hh"
+ #include "simplessd/sim/trace.hh"
+ #include "simplessd/util/algorithm.hh"
+ 
+@@ -39,23 +39,28 @@ TraceReplayer::TraceReplayer(Engine &e, BIL::BlockIOEntry &b,
+   // Check file
+   auto filename = c.readString(CONFIG_TRACE, TRACE_FILE);
+   file.open(filename);
++  externalFileName=filename;
+ 
++std::cout << "TraceFile: " << filename << std::endl;
+   if (!file.is_open()) {
+     SimpleSSD::panic("Failed to open trace file %s!", filename.c_str());
+   }
+ 
+   file.seekg(0, std::ios::end);
+   fileSize = file.tellg();
+-  file.seekg(0, std::ios::beg);
+-
++  file.seekg(0, std::ios::beg);;
++  //printf("Trace player initialized\n");
+   // Create regex
+   try {
+-    regex = std::regex(c.readString(CONFIG_TRACE, TRACE_LINE_REGEX));
++    regex = std::regex(c.readString(CONFIG_TRACE, TRACE_LINE_REGEX));//pass regex to the string
+   }
+   catch (std::regex_error &e) {
+     SimpleSSD::panic("Invalid regular expression!");
+   }
+ 
++  
++
++//exit();
+   // Fill flags
+   mode = (TIMING_MODE)c.readUint(CONFIG_TRACE, TRACE_TIMING_MODE);
+   submissionLatency = c.readUint(CONFIG_GLOBAL, GLOBAL_SUBMISSION_LATENCY);
+@@ -81,13 +86,12 @@ TraceReplayer::TraceReplayer(Engine &e, BIL::BlockIOEntry &b,
+       (uint32_t)c.readUint(CONFIG_TRACE, TRACE_GROUP_NANO_SEC);
+   groupID[ID_TIME_PS] =
+       (uint32_t)c.readUint(CONFIG_TRACE, TRACE_GROUP_PICO_SEC);
+-  useHex = c.readBoolean(CONFIG_TRACE, TRACE_USE_HEX);
+-
++  useHex = c.readBoolean(CONFIG_TRACE, TRACE_USE_HEX);  
+   if (groupID[ID_OPERATION] == 0) {
+     SimpleSSD::panic("Operation group ID cannot be 0");
+   }
+ 
+-  if (groupID[ID_LBA_OFFSET] > 0) {
++  if (groupID[ID_LBA_OFFSET] > 0) {//using lba offset
+     useLBAOffset = true;
+   }
+   if (groupID[ID_LBA_LENGTH] > 0) {
+@@ -127,10 +131,15 @@ TraceReplayer::TraceReplayer(Engine &e, BIL::BlockIOEntry &b,
+   completionEvent = [this](uint64_t id) { iocallback(id); };
+ 
+   submitEvent = engine.allocateEvent([this](uint64_t) { submitIO(); });
++  
++  
+ }
+ 
+ TraceReplayer::~TraceReplayer() {
+   file.close();
++      
++
++  
+ }
+ 
+ void TraceReplayer::init(uint64_t bytesize, uint32_t bs) {
+@@ -140,12 +149,23 @@ void TraceReplayer::init(uint64_t bytesize, uint32_t bs) {
+   if ((useLBALength || useLBAOffset) && lbaSize < bs) {
+     SimpleSSD::warn("LBA size of trace file is smaller than SSD's LBA size");
+   }
++  if((evictionPolicyNumber==1) ||optimalReplacementPolicyUSed)
++  {
++      readOptMapFromFile();
++  }
++readOptMapFromFile();
++if(optimalBypassing)
++{
++  readUniqueAddressOptMapFromFile();
++}
++readUniqueAddressOptMapFromFile();
+ }
+ 
+ void TraceReplayer::begin() {
+   initTime = engine.getCurrentTick();
+ 
+   parseLine();
++//printf("this code is called how many times\n");
+ 
+   if (mode == MODE_STRICT) {
+     firstTick = linedata.tick;
+@@ -164,9 +184,341 @@ void TraceReplayer::begin() {
+   }
+ }
+ 
++void TraceReplayer::readOptMapFromFile()
++{
++   std::string filename = externalFileName;
++    size_t lastSlash = filename.find_last_of("/\\");
++    if (lastSlash != std::string::npos) {
++        filename = filename.substr(lastSlash + 1); // Extract filename
++    }
++
++    std::string fullFilePath = outputPath;
++    if (cachedGC) {
++        fullFilePath += "cached_Eviction_newOnly_" + filename;
++    } else {
++        fullFilePath += "" + filename;
++    }
++    std::cout<<"REad file from"<<fullFilePath<<endl;
++     std::ifstream inputFile(fullFilePath);
++        std::string line;
++
++        if (inputFile.is_open()) {
++            while (std::getline(inputFile, line)) {
++                std::istringstream iss(line);
++         std::string token;
++        std::vector<std::string> tokens;
++
++        // Split the line based on commas
++        while (std::getline(iss, token, ',')) {
++            tokens.push_back(token);
++        }
++
++        if (tokens.size() < 2) {
++            continue; // Skip lines with insufficient data
++        }
++
++        uint64_t key = std::stoull(tokens[0]);
++        size_t vectorSize = std::stoul(tokens[1]);
++//std::cout<<"Key "<<key<<" Size "<< vectorSize<<",";
++        std::vector<long long> elements;
++        for (size_t i = 2; i < tokens.size(); ++i) {
++            elements.push_back(std::stoull(tokens[i]));
++            //std::cout<<std::stoull(tokens[i])<<",";
++        }
++        //std::cout<<endl;
++        // Populate the map with the key and ValueVectorPair
++        optimalMap[key] = {vectorSize, elements};
++    }
++
++            inputFile.close();
++            std::cout << "OptMap loaded from file WithSize " << filename << optimalMap.size()<<std::endl;
++            /*for(auto key:optimalMap)
++            {
++              std::cout<<key.first<<","<<key.second.size<<",";
++              for(int k :key.second.elements)
++              {
++                std::cout<<k<<", ";
++              }
++              std::cout<<endl;
++
++            }*/
++            //std::exit(0);
++        } else {
++            std::cerr << "Unable to open file for reading." << filename<<std::endl;
++        }
++    }
++
++    void TraceReplayer::readUniqueAddressOptMapFromFile()
++    {
++       std::string filename = externalFileName;
++        size_t lastSlash = filename.find_last_of("/\\");
++        if (lastSlash != std::string::npos) {
++            filename = filename.substr(lastSlash + 1); // Extract filename
++        }
++        uint64_t elementWithBoundofHits = 0;
++        uint64_t AllElementAccess = 0;
++        std::string fullFilePath = UniqueAddressinputPath;;
++        if (cachedGC) {
++            fullFilePath += "cached_Eviction_newOnly_" + filename;
++        } else {
++            fullFilePath += "" + filename;
++        }
++        //std::cout<<"REad file from"<<fullFilePath<<endl;
++         std::ifstream inputFile(fullFilePath);
++            std::string line;
++    
++            if (inputFile.is_open()) {
++                while (std::getline(inputFile, line)) {
++                    std::istringstream iss(line);
++             std::string token;
++            std::vector<std::string> tokens;
++    
++            // Split the line based on commas
++            while (std::getline(iss, token, ',')) {
++                tokens.push_back(token);
++            }
++    
++            if (tokens.size() < 2) {
++                continue; // Skip lines with insufficient data
++            }
++    
++            uint64_t key = std::stoull(tokens[0]);
++            size_t vectorSize = std::stoul(tokens[1]);
++            // if (vectorSize == 1)
++            // {
++            //   AllElementAccess++;
++            // }
++    //std::cout<<"Key "<<key<<" Size "<< vectorSize<<",";
++            std::vector<long long> elements;
++            for (size_t i = 2; i < tokens.size(); ++i) {
++             //AllElementAccess++;
++                elements.push_back(std::stoull(tokens[i]));
++                //updateReuseDistance(std::stoull(tokens[i]));
++               // long long reuseDist =(std::stoull(tokens[i]));
++                //std::cout<<std::stoull(tokens[i])<<",";
++                //elementWithBoundofHits++;
++                AllElementAccess++;
++
++    // Check if reuse distance falls within 128
++    // if (reuseDist > 0 && reuseDist <= 128) {  
++    //     elementWithBoundofHits++;
++    // }
++            }
++           
++            // for (size_t i = 0; i + 1 < elements.size(); ++i) {  // Ensuring i+1 is within bounds
++            //   AllElementAccess++;
++            //     if (elements[i + 1] - elements[i] <= 128) {
++                    
++            //         elementWithBoundofHits++;
++            //        // cout<<" Key "<<key<<" "<<elements[i + 1]<<" "<<elements[i]<<"\n";
++            //     }
++            // }
++            //std::cout<<endl;
++            // Populate the map with the key and ValueVectorPair
++            inputOptimalMapForUniqueAddress[key] = {vectorSize, elements};
++          
++            
++        }
++    
++                inputFile.close();
++                std::cout << "OptMap loaded from file WithSize " << filename << inputOptimalMapForUniqueAddress.size()<<" All Elements "<<AllElementAccess<<" WithInBound "<<elementWithBoundofHits<<::endl;
++                computeReuseAndDead();
++                /*for(auto key:optimalMap)
++                {
++                  std::cout<<key.first<<","<<key.second.size<<",";
++                  for(int k :key.second.elements)
++                  {
++                    std::cout<<k<<", ";
++                  }
++                  std::cout<<endl;
++    
++                }*/
++                //
++                // computerCDF();
++                //std::exit(0);
++            } else {
++                std::cerr << "Unable to open file for reading." << filename<<std::endl;
++            }
++        }
++        void TraceReplayer::computeReuseAndDead() {
++          uint64_t totalDeadPages = 0;
++uint64_t totalAccessesWithReuseDistGT128 = 0;
++uint64_t Allpages =0;
++uint64_t totalAccesses =0;
++uint64_t firstEntries =0;
++for (const auto& entry : inputOptimalMapForUniqueAddress) {
++    const auto& value = entry.second;
++    const auto& accesses = value.elements;
++
++    if (value.size == 1) {
++        totalDeadPages++;
++        totalAccesses++;
++    } else {
++        for (size_t i = 0; i  < accesses.size(); ++i) {
++          totalAccesses++;
++            //long long reuseDist = accesses[i + 1] - accesses[i];
++            long long reuseDist =  accesses[i];
++            if(reuseDist == -1)
++            {
++              firstEntries++;
++            }
++            if (reuseDist < 128) {
++                totalAccessesWithReuseDistGT128++;
++            }
++        }
++    }
++    Allpages++;
++}
++std::cout << "AllAddress: "<< Allpages<< " Allaccesses "<<totalAccesses << std::endl;
++std::cout << "Total dead pages (accessed only once): " << totalDeadPages << std::endl;
++std::cout << "Total accesses with reuse distance > 128: " 
++          << totalAccessesWithReuseDistGT128 <<" FistEntries "<<firstEntries<< std::endl;
++        }
++        void TraceReplayer::computerCDF() {
++          long long totalReusedAccesses = 0;
++          std::map<uint64_t, long long> reuseBins;  // Stores reuse distance bins
++            uint32_t totalEntries = 0;
++            uint32_t oneTimeReuse = 0;
++          // Predefined bins
++          std::vector<long long> binRanges = {
++              10, 100, 200, 500,1000, 10000, 20000, 50000, 100000, INT_MAX};
++        
++          // Collect reuse distances into bins (ignore -1)
++          for (const auto &entry : ReuseDistanceMap) {
++            totalEntries++;
++            std::cout<<" Key "<<entry.first<<" Value "<<entry.second<<"\n";
++            totalReusedAccesses += entry.second;
++            if (entry.first != 0) {  // Exclude first-time accesses
++              //totalReusedAccesses += entry.second;
++              for (long long bin : binRanges) {
++                if (entry.first <= bin) {
++                  reuseBins[bin] += entry.second;
++                  break;
++                }
++              }
++            }
++            else{
++              oneTimeReuse++;
++            }
++          }
++        
++          // Compute and print CDF
++          long long cumulativeSum = 0;
++          printf("AllRequests %u All %lld oneTime %u\n",totalEntries,totalReusedAccesses,oneTimeReuse);
++          std::cout << "\n=== Cumulative Distribution Function (CDF) ===\n";
++          for (int bin : binRanges) {
++            cumulativeSum += reuseBins[bin];
++            double cdf = (double)cumulativeSum / totalReusedAccesses;
++            std::cout << "Reuse Distance ≤ " << bin << " -> CDF: " << cdf << std::endl;
++          }
++        }
++  void TraceReplayer::updateReuseDistance(long long distance) {
++          if (distance < 1) {
++            ReuseDistanceMap[0]++;
++          }
++          else if ( distance >= 1 &&  distance < 10) {
++            ReuseDistanceMap[10]++;
++          }
++        
++          else if ( distance >= 50 &&  distance < 100) {
++            ReuseDistanceMap[100]++;
++          }
++          else if ( distance >= 100 &&  distance < 200) {
++            ReuseDistanceMap[200]++;
++          }
++          else if ( distance >= 200 &&  distance < 500) {
++            ReuseDistanceMap[500]++;
++          }
++          else if ( distance >= 500 &&  distance < 1000) {
++            ReuseDistanceMap[1000]++;
++          }
++          else if ( distance >= 1000 &&  distance <= 10000) {
++            ReuseDistanceMap[10000]++;
++          }
++          else if ( distance >= 10000 &&  distance < 20000) {
++            ReuseDistanceMap[20000]++;
++          }
++          else if ( distance >= 20000 &&  distance < 50000) {
++            ReuseDistanceMap[50000]++;
++          }
++          else {  // For more than 1000
++            ReuseDistanceMap[100000]++;
++          }
++        }
++void TraceReplayer::hashmapToFile()
++{
++      std::string filename = externalFileName;
++    size_t lastSlash = filename.find_last_of("/\\");
++    if (lastSlash != std::string::npos) {
++        filename = filename.substr(lastSlash + 1); // Extract filename
++    }
++
++    std::string fullFilePath = UniqueAddressinputPath ;
++    if (cachedGC) {
++      if(moveSelectedPagesToCache)
++      {
++        fullFilePath += "SPM_" + filename;
++      }
++      else
++      {
++        fullFilePath += "Victim_" + filename;
++      }
++    } else {
++        fullFilePath += "" + filename;
++    }
++
++    std::ofstream outputFile(fullFilePath);
++    if (!outputFile.is_open()) {
++        std::cerr << "Failed to open file for writing: " << fullFilePath << std::endl;
++        return;
++    }
++    
++    //************************************************* optimal******************************
++     //for(auto key:CacheAccessMap)
++     for(auto key:optimalMapForUniqueAccess)
++    {
++      outputFile << key.first << ","<< key.second.size << ", ";
++      for (int element : key.second.elements) {
++            outputFile << element << ",";
++        }
++        outputFile << std::endl;
++    }
++
++    outputFile.close();
++
++
++    
++}
+ void TraceReplayer::printStats(std::ostream &out) {
+   uint64_t tick = engine.getCurrentTick();
+ 
++  //printf("Dirty Entries: %ld\n",dirtyStatusCounter);
++  //printf("totalPagesMovedFromBlockToCache %lu\n",totalPagesMovedFromBlockToCache);
++   ConfigReader c; // Initialize the configuration object
++    auto filename = c.readString(CONFIG_TRACE, TRACE_FILE);
++  printf("\nTotal ICL Count %ld\n",iclCount);
++  printf("DirtyPage.Updates %lu\n",totalDirtyStatusUpdate);
++  printf("Total.Evictions %lu\n",totalEvictions);
++  printf("Total.DirtyEvictions %lu\n",totalDirtyEvictions);
++  printf("TotalTimesEvictionCalled %lu\n",totalTimesEvictionCalled);
++  printf("TotalCleanEvictions1 %lu\n",TotalCleanEvicitons1);
++  printf("TotalCleanEvictions2 %lu\n",TotalCleanEvicitons2);
++
++  if(cachedGC)
++  {
++      printf("PagesCopied.to.Cache.From.Block %lu\n",totalPagesMovedFromBlockToCache);
++  }
++  else
++  {
++      printf("PagesCopied.from.VictumBlock.freeBlock %lu\n",totalPagesMovedFromBlockToBlock);
++
++  }
++
++
++//hashmapToFile();
++ 
++  
++     // printf("Value of tick inTP %lu\n",tick);
+   out << "*** Statistics of Trace Replayer ***" << std::endl;
+   out << "Tick: " << tick << std::endl;
+   out << "Time (ps): " << firstTick - initTime << " - " << tick << " ("
+@@ -177,6 +529,7 @@ void TraceReplayer::printStats(std::ostream &out) {
+   out << "I/O (counts): " << io_count << " (Read: " << read_count
+       << ", Write: " << write_count << ")" << std::endl;
+   out << "*** End of statistics ***" << std::endl;
++  
+ 
+   bioEntry.printStats(out);
+ }
+@@ -253,7 +606,21 @@ uint64_t TraceReplayer::mergeTime(std::smatch &match) {
+ 
+ BIL::BIO_TYPE TraceReplayer::getType(std::string type) {
+   io_count++;
+-
++  //myIoCount++;
++//printf("IO count %ld and old IO coont %lu\n",IoCount,io_count);
++
++//if( iclRequests > 1500000)
++
++//if(gcCounter > 1)
++if( iclRequests > SimlationIORequests)
++{
++  
++  printf("Dirty Entries: %ld\n",dirtyStatusCounter);
++  printf("totalPagesMovedFromBlockToCache %lu\n",totalPagesMovedFromBlockToCache);
++  printf("Total ICL Count %ld\n",iclCount);
++  reserveTermination=true;
++  
++}
+   switch (type[0]) {
+     case 'r':
+     case 'R':
+@@ -279,8 +646,16 @@ BIL::BIO_TYPE TraceReplayer::getType(std::string type) {
+ }
+ 
+ void TraceReplayer::parseLine() {
++  //printf("Inside tracer_player parse line function\n");
+   std::string line;
+   std::smatch match;
++ //printf("Value of erase_counter####################### %ld\n",eraser);
++/*if(eraser >= 300)
++{
++   //printf("Value of erase_counter %ld\n",erase_counter);
++
++           reserveTermination = true;;
++}*/
+ 
+   // Read line
+   while (true) {
+@@ -291,8 +666,12 @@ void TraceReplayer::parseLine() {
+ 
+       eof = file.eof();
+       std::getline(file, line);
++      //printf("erase counter is %ld\n",erase_counter);
++       
+     }
++    //bool matcher=std::regex_match(line,match,regex);
+ 
++//printf("###########Value of boolena is %d\n",matcher);
+     if (eof) {
+       reserveTermination = true;
+ 
+@@ -306,16 +685,21 @@ void TraceReplayer::parseLine() {
+     if (std::regex_match(line, match, regex)) {
+       break;
+     }
++    //if(tracker==10)
++    //tracker
++   
+   }
+ 
+   // Get time
+   linedata.tick = mergeTime(match);
+-
++ 
+   // Fill BIO
+-  if (useLBAOffset) {
+-    linedata.offset = strtoul(match[groupID[ID_LBA_OFFSET]].str().c_str(),
+-                              nullptr, useHex ? 16 : 10) *
+-                      lbaSize;
++ 
++  if (useLBAOffset) { // i have changed the code...
++  
++  linedata.offset = strtoul(match[groupID[ID_LBA_OFFSET]].str().c_str(), nullptr , useHex ? 16 : 10);
++
++                      
+   }
+   else {
+     linedata.offset = strtoul(match[groupID[ID_BYTE_OFFSET]].str().c_str(),
+@@ -324,8 +708,10 @@ void TraceReplayer::parseLine() {
+ 
+   if (useLBALength) {
+     linedata.length = strtoul(match[groupID[ID_LBA_LENGTH]].str().c_str(),
+-                              nullptr, useHex ? 16 : 10) *
+-                      lbaSize;
++                             nullptr, useHex ? 16 : 10);// change is done
++  //linedata.length = strtoul(match[groupID[ID_LBA_LENGTH]].str().c_str(),
++                             // nullptr, useHex ? 16 : 10) *
++                      //lbaSize;
+   }
+   else {
+     linedata.length = strtoul(match[groupID[ID_BYTE_LENGTH]].str().c_str(),
+@@ -334,25 +720,32 @@ void TraceReplayer::parseLine() {
+ 
+   // This function increases I/O count
+   linedata.type = getType(match[groupID[ID_OPERATION]].str());
++ 
+ }
+ 
+ void TraceReplayer::submitIO() {
+   BIL::BIO bio;
+-
++  //printf("Inside trace player submit IO\n");
+   if (linedata.type == BIL::BIO_NUM) {
+     SimpleSSD::panic("Unexpected request type.");
+   }
++  
+ 
+   bio.callback = completionEvent;
+   bio.id = io_count;
+   bio.type = linedata.type;
+   bio.offset = linedata.offset;
+   bio.length = linedata.length;
+-
++  
++//std::cout <<"Id:"<< bio.id <<" TYPe: "<<bio.type<<" Offset: "<<bio.offset <<" length: "<<bio.length<<" Tick: "<<linedata.tick<<std::endl;
++//printf("Thi is inside the submitter\n");
++//printf("Timer %lu\n",linedata.tick);
+   bioEntry.submitIO(bio);
++//std::cout <<"Id:"<< bio.id <<bio.type<<bio.offset <<bio.offset<<std::endl;
+ 
+   io_depth++;
+-
++ // printf("IoSubmiteed IODepty %lu\n",io_depth);
++ ioQueueDepth++;
+   if ((max_io != 0 && io_count >= max_io)) {
+     reserveTermination = true;
+ 
+@@ -360,6 +753,7 @@ void TraceReplayer::submitIO() {
+   }
+ 
+   parseLine();
++//printf("Valu of IODepth is %lu\n",ioQueueDepth);
+ 
+   if (reserveTermination) {
+     return;
+@@ -377,9 +771,10 @@ void TraceReplayer::submitIO() {
+   }
+ }
+ 
+-void TraceReplayer::iocallback(uint64_t) {
++void TraceReplayer::iocallback(uint64_t) {// this function is called after the completion of each IO request
++  //printf("Inside callback in trace player value of IO depth is %lu\n",io_depth);
+   io_depth--;
+-
++ioQueueDepth--;
+   if (reserveTermination) {
+     // Everything is done
+     if (io_depth == 0) {
+@@ -394,6 +789,7 @@ void TraceReplayer::iocallback(uint64_t) {
+ 
+     rescheduleSubmit(submissionLatency + completionLatency);
+   }
++  //printf("Callback IODepth %lu \n",io_depth);
+ }
+ 
+ void TraceReplayer::rescheduleSubmit(uint64_t breakTime) {
+diff --git a/igl/trace/trace_replayer.hh b/igl/trace/trace_replayer.hh
+index 10896d8..f611c27 100644
+--- a/igl/trace/trace_replayer.hh
++++ b/igl/trace/trace_replayer.hh
+@@ -103,10 +103,15 @@ class TraceReplayer : public IOGenerator {
+ 
+   SimpleSSD::Event submitEvent;
+   SimpleSSD::EventFunction completionEvent;
+-
++  std::unordered_map<long long int, uint32_t> ReuseDistanceMap;
+   void submitIO();
+   void iocallback(uint64_t);
+-
++  void hashmapToFile();
++  void readOptMapFromFile();
++  void readUniqueAddressOptMapFromFile();
++  void updateReuseDistance(long long);
++  void computerCDF();
++  void computeReuseAndDead();
+  public:
+   TraceReplayer(Engine &, BIL::BlockIOEntry &, std::function<void()> &,
+                 ConfigReader &);
+diff --git a/sil/none/none.cc b/sil/none/none.cc
+index 5396081..9e6746e 100644
+--- a/sil/none/none.cc
++++ b/sil/none/none.cc
+@@ -18,7 +18,7 @@
+  */
+ 
+ #include "sil/none/none.hh"
+-
++#include "simplessd/icl/global_point.hh"
+ #include "simplessd/util/algorithm.hh"
+ 
+ namespace SIL {
+@@ -31,7 +31,7 @@ Driver::Driver(Engine &e, SimpleSSD::ConfigReader &conf)
+ }
+ 
+ Driver::~Driver() {
+-  delete pHIL;
++  delete pHIL;;
+ }
+ 
+ void Driver::init(std::function<void()> &func) {
+@@ -42,13 +42,13 @@ void Driver::init(std::function<void()> &func) {
+ 
+   auto eid = engine.allocateEvent([this](uint64_t) { beginFunction(); });
+   engine.scheduleEvent(eid, 0);
+-
+-  SimpleSSD::info("SIL::None::Driver: Total SSD capacity: %" PRIu64 " bytes",
+-                  totalLogicalPages * logicalPageSize);
++   printf("SIL::None::Driver: Total SSD capacity: %" PRIu64 " GB\n",
++                  (((totalLogicalPages * logicalPageSize)/1024)/1024)/1024);
++  SimpleSSD::info("SIL::None::Driver: Total SSD capacity: %" PRIu64 " GB",
++                  (((totalLogicalPages * logicalPageSize)/1024)/1024)/1024);
+   SimpleSSD::info("SIL::None::Driver: Logical Page Size: %" PRIu32 " bytes",
+                   logicalPageSize);
+ }
+-
+ void Driver::getInfo(uint64_t &bytesize, uint32_t &minbs) {
+   bytesize = totalLogicalPages * logicalPageSize;
+   minbs = 512;
+@@ -57,14 +57,59 @@ void Driver::getInfo(uint64_t &bytesize, uint32_t &minbs) {
+ void Driver::submitIO(BIL::BIO &bio) {
+   SimpleSSD::HIL::Request req;
+   auto *pFunc = new std::function<void(uint64_t)>(bio.callback);
+-
++//printf("bits used to represent he size of ssd %lu\n",nlogicalpagesinSSD);
++//printf("RequestReached to none at submitted at %lu\n", bio.submittedAt);
+   // Convert to request
++  entriesProcessed[0]++;
++  uint64_t incomingRequestAddress =bio.offset / logicalPageSize;
++    // uint64_t incomingRequestAddress =bio.offset ;
++ // uint64_t numBits = (uint64_t)(log2(incomingRequestAddress)) + 1;
++   uint64_t mask = (uint64_t)(log2(nlogicalpagesinSSD)) + 1;
++
++//printf("Number of bits needed: %lu mask %lu\n", numBits,mask);
++//std::exit(0);
++  if(incomingRequestAddress <= nlogicalpagesinSSD)
++  {
+   req.reqID = bio.id;
+-  req.range.slpn = bio.offset / logicalPageSize;
++  req.range.slpn = incomingRequestAddress; // which page the request belongs to 
+   req.range.nlp = DIVCEIL(bio.length, logicalPageSize);
+-  req.offset = bio.offset % logicalPageSize;
++  req.offset =bio.offset % logicalPageSize;
+   req.length = bio.length;
+   req.context = (void *)bio.id;
++  }
++  else{
++     
++
++   
++   uint64_t extractMask = (1ull << mask) - 1;  //this gives all the ones
++   
++    uint64_t extractedBits = incomingRequestAddress & (extractMask);// this is the actual request in the size of ssd
++    //uint64_t remainingBits = incomingRequestAddress & (~extractMask);
++    //printf(" incom %lu extrmask %lu extrBits %lu \t",incomingRequestAddress,extractMask,extractedBits);
++    //printf("IR %lu extractMask %lu extractedBits %lu \t ",incomingRequestAddress,extractMask,extractedBits);
++    //incomingRequestAddress &= extractMask;
++    extractedBits %= nlogicalpagesinSSD;
++    incomingRequestAddress=extractedBits;
++     mask = (int)(log2(incomingRequestAddress)) + 1;
++//printf("\toutgoing %lu bits %lu\n", incomingRequestAddress,mask);
++    // Display the modified outgoing request address
++   
++ //bio.offset =incomingRequestAddress;
++    req.reqID = bio.id;
++  req.range.slpn = incomingRequestAddress; // which page the request belongs to 
++  req.range.nlp = DIVCEIL(bio.length, logicalPageSize);
++  req.offset =0;
++  req.length = bio.length; 
++  req.context = (void *)bio.id;
++  if(req.range.slpn > nlogicalpagesinSSD)
++  {
++    printf("********************************slp %lu OUTSide Range %lu mask %lu\n", req.range.slpn,nlogicalpagesinSSD,mask);
++  }
++  }
++ // printf("incoming %lu bits %lu\n",incomingRequestAddress,numBits);
++  //printf("NONE.CC Req Id %lu Range SLPn %lu Range NLPn %lu offset %lu Length %lu\n",req.reqID,req.range.slpn,req.range.nlp,req.offset,req.length);
++  //printf("NONE Req Id: %lu Old offset: %lu SLPN: %lu Range N: %lu NewOffset: %lu\n",req.reqID,bio.offset,req.range.slpn,req.range.nlp,req.offset);
++  
+   req.function = [pFunc](uint64_t, void *context) {
+     pFunc->operator()((uint64_t)context);
+     delete pFunc;
+@@ -74,6 +119,7 @@ void Driver::submitIO(BIL::BIO &bio) {
+   switch (bio.type) {
+     case BIL::BIO_READ:
+       pHIL->read(req);
++      //printf("this is function in SIL with read request.\n");
+       break;
+     case BIL::BIO_WRITE:
+       pHIL->write(req);
+@@ -94,6 +140,7 @@ void Driver::initStats(std::vector<SimpleSSD::Stats> &list) {
+   SimpleSSD::getCPUStatList(list, "cpu");
+ }
+ 
++
+ void Driver::getStats(std::vector<double> &values) {
+   pHIL->getStatValues(values);
+   SimpleSSD::getCPUStatValues(values);
+diff --git a/sim/main.cc b/sim/main.cc
+index 77df8e0..e76aa2e 100644
+--- a/sim/main.cc
++++ b/sim/main.cc
+@@ -276,7 +276,7 @@ void cleanup(int) {
+   statistics(tick);
+ 
+   // Erase progress
+-  printf("\33[2K                                                           \r");
++  //printf("\33[2K                                                           \r");
+ 
+   releaseSimpleSSDEngine();
+ 
+diff --git a/simplessd b/simplessd
+index 73ad8ad..2be3716 160000
+--- a/simplessd
++++ b/simplessd
+@@ -1 +1 @@
+-Subproject commit 73ad8ad5220ce5ebfeb055687d0328765a046c0f
++Subproject commit 2be371619a6533821741540ee2d8ce742c2dad2d-dirty
+diff --git a/test.txt b/test.txt
+index 7cbdf29..b6f7b9c 100644
+--- a/test.txt
++++ b/test.txt
+@@ -1,80 +1,99 @@
+-401,909 493 143 0.000000 832 D w 303567 + 3584
+-181,632 516 221 0.000000 15 D w 55590 + 3072
+-735,174 264 94 0.026214 689 D w 303574 + 3584
+-107,456 219 904 0.026214 670 D w 240840 + 3072
+-392,459 202 842 0.078643 887 D r 55596 + 3072
+-879,434 23 23 0.117964 362 D w 303581 + 3584
+-209,424 271 54 0.117964 567 D w 55596 + 3072
+-455,235 199 324 0.530841 809 D w 303588 + 3584
+-566,411 983 183 0.530841 505 D w 55596 + 3072
+-24,290 314 243 0.550502 546 D w 303595 + 3584
+-984,988 357 186 0.550502 830 D w 240840 + 3072
+-245,66 264 620 0.602931 89 D r 55602 + 3072
+-626,181 513 249 0.648806 235 D w 303602 + 3584
+-432,57 470 983 0.648806 381 D w 55602 + 3072
+-631,549 792 967 0.910950 732 D w 303609 + 3584
+-649,991 374 963 0.910950 587 D w 55602 + 3072
+-921,948 575 630 0.930611 486 D w 303616 + 3584
+-405,875 552 21 0.930611 847 D w 240840 + 3072
+-993,0 28 858 0.983040 249 D r 55608 + 3072
+-615,642 658 86 1.028915 625 D w 303623 + 3584
+-39,69 175 183 1.028915 36 D w 55608 + 3072
+-259,833 28 986 1.330380 148 D w 303630 + 3584
+-967,259 96 542 1.330380 889 D w 55608 + 3072
+-935,299 117 839 1.343487 320 D w 303637 + 3584
+-964,833 320 345 1.343487 43 D w 240840 + 3072
+-922,960 686 580 1.395916 398 D r 55614 + 3072
+-311,620 468 838 1.441792 155 D w 303644 + 3584
+-856,450 988 236 1.441792 436 D w 55614 + 3072
+-137,203 695 585 1.723596 745 D w 303651 + 3584
+-584,872 44 701 1.723596 712 D w 55614 + 3072
+-717,18 897 37 1.736704 715 D w 303658 + 3584
+-940,311 675 978 1.736704 892 D w 240840 + 3072
+-74,290 864 894 1.769472 480 D w 303665 + 3584
+-19,750 930 360 1.769472 987 D w 206064 + 3072
+-366,849 542 413 1.769472 786 D w 817767 + 3072
+-288,350 659 684 1.802240 51 D r 55620 + 3072
+-371,753 421 268 1.808793 143 D w 303672 + 3584
+-136,560 454 164 1.808793 539 D w 361644 + 3072
+-698,590 181 562 1.808793 484 D w 973347 + 3072
+-661,934 586 592 1.841561 294 D w 303679 + 3584
+-925,310 495 468 1.841561 76 D w 55620 + 3072
+-281,108 426 940 1.887436 144 D w 840815 + 12288
+-829,311 898 251 1.939865 931 D w 18046 + 512
+-41,739 492 495 1.939865 903 D w 287047 + 512
+-31,194 493 564 1.946419 108 D w 140946 + 3072
+-329,225 394 916 1.946419 169 D w 211167 + 3072
+-40,193 480 535 1.946419 661 D w 878231 + 1024
+-556,817 121 334 1.946419 109 D w 1002245 + 1024
+-266,163 773 164 1.946419 766 D w 725318 + 512
+-704,205 506 548 1.946419 52 D w 206064 + 3072
+-409,931 598 255 1.946419 495 D w 817767 + 3072
+-59,584 721 453 1.946419 852 D w 760114 + 512
+-242,846 46 722 1.946419 381 D w 303686 + 12288
+-59,630 550 181 2.070937 316 D w 840815 + 512
+-12,447 480 785 2.116812 963 D w 303710 + 1536
+-246,841 168 752 2.116812 390 D w 878231 + 1024
+-572,514 673 171 2.116812 121 D w 1002245 + 1024
+-169,582 705 242 2.175795 35 D w 269732 + 1024
+-910,484 881 956 2.175795 559 D w 270734 + 1024
+-615,367 541 517 2.215116 548 D r 269732 + 1024
+-858,529 347 338 2.221670 314 D w 303713 + 3584
+-310,936 156 478 2.221670 41 D w 55620 + 3072
+-898,403 907 571 2.234777 926 D w 303720 + 1536
+-28,92 508 733 2.234777 686 D w 878231 + 1024
+-895,995 171 129 2.234777 951 D w 1002245 + 1024
+-82,744 319 623 2.267545 261 D w 303723 + 3584
+-219,833 143 567 2.267545 523 D w 240840 + 3072
+-457,877 460 965 2.319974 708 D r 55638 + 3072
+-853,863 463 760 2.326528 787 D w 146150 + 2560
+-389,788 879 897 2.333081 873 D w 31682 + 2560
+-918,144 869 89 2.346188 273 D w 269732 + 1024
+-172,523 369 843 2.346188 498 D w 270734 + 1024
+-983,63 332 126 2.346188 982 D w 450542 + 1024
+-855,583 211 667 2.346188 901 D w 450542 + 1024
+-919,520 116 382 2.365849 280 D w 303730 + 3584
+-903,123 420 135 2.365849 20 D w 55638 + 3072
+-294,53 517 515 2.398617 494 D w 146150 + 512
+-790,39 17 512 2.398617 883 D w 31682 + 512
+-515,495 298 199 2.778726 973 D w 303737 + 3584
+-632,55 908 843 2.778726 74 D w 55638 + 3072
++
++--- Final Evaluation ---
++Total Requests: 4181323
++Total Prediction to Make For Live or dead : 1245628
++Dead Predictions Attempted: 382179
++Live Region Predictions Skipped: 676858
++Total Mis-Predictions (Reused entries): 186591
++Cache Insertions: 863449 Cache Hits: 2935695, Cache Misses: 1245628
++Total Regions Declared LIVE: 83
++ RegionId 85 OffsetSize 11
++ RegionId 16 OffsetSize 7439
++ RegionId 95 OffsetSize 3021
++ RegionId 94 OffsetSize 1843
++ RegionId 83 OffsetSize 1
++ RegionId 86 OffsetSize 16
++ RegionId 84 OffsetSize 43
++ RegionId 82 OffsetSize 20
++ RegionId 90 OffsetSize 845
++ RegionId 20 OffsetSize 130
++ RegionId 88 OffsetSize 2436
++ RegionId 89 OffsetSize 2977
++ RegionId 81 OffsetSize 525
++ RegionId 72 OffsetSize 890
++ RegionId 58 OffsetSize 855
++ RegionId 21 OffsetSize 639
++ RegionId 64 OffsetSize 1251
++ RegionId 33 OffsetSize 773
++ RegionId 68 OffsetSize 644
++ RegionId 80 OffsetSize 1487
++ RegionId 55 OffsetSize 512
++ RegionId 28 OffsetSize 721
++ RegionId 69 OffsetSize 86
++ RegionId 87 OffsetSize 24
++ RegionId 47 OffsetSize 6901
++ RegionId 175 OffsetSize 5
++ RegionId 45 OffsetSize 2128
++ RegionId 44 OffsetSize 1190
++ RegionId 56 OffsetSize 6628
++ RegionId 59 OffsetSize 2663
++ RegionId 57 OffsetSize 4382
++ RegionId 41 OffsetSize 1780
++ RegionId 4 OffsetSize 2125
++ RegionId 63 OffsetSize 718
++ RegionId 0 OffsetSize 1231
++ RegionId 18 OffsetSize 1045
++ RegionId 77 OffsetSize 1322
++ RegionId 3 OffsetSize 1744
++ RegionId 62 OffsetSize 1620
++ RegionId 34 OffsetSize 1634
++ RegionId 5 OffsetSize 2342
++ RegionId 10 OffsetSize 1963
++ RegionId 39 OffsetSize 1564
++ RegionId 23 OffsetSize 4747
++ RegionId 7 OffsetSize 2984
++ RegionId 66 OffsetSize 1038
++ RegionId 36 OffsetSize 3309
++ RegionId 60 OffsetSize 427
++ RegionId 1 OffsetSize 1554
++ RegionId 2 OffsetSize 2634
++ RegionId 61 OffsetSize 1152
++ RegionId 43 OffsetSize 1052
++ RegionId 14 OffsetSize 6911
++ RegionId 73 OffsetSize 1555
++ RegionId 27 OffsetSize 1648
++ RegionId 37 OffsetSize 2524
++ RegionId 24 OffsetSize 8550
++ RegionId 6 OffsetSize 1931
++ RegionId 65 OffsetSize 486
++ RegionId 35 OffsetSize 1530
++ RegionId 9 OffsetSize 1024
++ RegionId 78 OffsetSize 1115
++ RegionId 19 OffsetSize 907
++ RegionId 46 OffsetSize 2959
++ RegionId 13 OffsetSize 1719
++ RegionId 42 OffsetSize 4544
++ RegionId 40 OffsetSize 2625
++ RegionId 75 OffsetSize 893
++ RegionId 70 OffsetSize 228
++ RegionId 11 OffsetSize 3721
++ RegionId 8 OffsetSize 2814
++ RegionId 67 OffsetSize 972
++ RegionId 17 OffsetSize 381
++ RegionId 76 OffsetSize 841
++ RegionId 26 OffsetSize 3027
++ RegionId 25 OffsetSize 2303
++ RegionId 71 OffsetSize 292
++ RegionId 12 OffsetSize 2813
++ RegionId 74 OffsetSize 3218
++ RegionId 15 OffsetSize 9986
++ RegionId 103 OffsetSize 4905
++ RegionId 22 OffsetSize 1772
++ RegionId 104 OffsetSize 6668
++ RegionId 30 OffsetSize 1584
++ RegionId 31 OffsetSize 1792
++ RegionId 32 OffsetSize 1273
++ RegionId 38 OffsetSize 1637
++ RegionId 79 OffsetSize 1071
++ RegionId 29 OffsetSize 1240
++Regions Still Treated as DEAD: 54
+diff --git a/test2.txt b/test2.txt
+index 16836bb..b43755c 100644
+--- a/test2.txt
++++ b/test2.txt
+@@ -1,16 +1,10 @@
+-455,235 199 324 2.550841 809 D w 1 + 3584
+-455,235 199 324 3.560841 809 D w 2 + 3584
+-455,235 199 324 4.570841 809 D W 3 + 3584
+-455,235 199 324 5.580841 809 D w 4 + 3584
+-455,235 199 324 5.580841 809 D w 6 + 3584
+-566,411 983 183 6.590841 505 D r 1 + 3072
+-566,411 983 183 7.510841 505 D r 2 + 3072
+-566,411 983 183 8.581841 505 D r 3 + 3072
+-566,411 983 183 11.981841 505 D r 4 + 3072
+-455,235 199 324 12.1550841 809 D w 7 + 3584
+-455,235 199 324 13.2560841 809 D w 1 + 3584
+-455,235 199 324 14.8570841 809 D W 2 + 3584
+-455,235 199 324 15.9580841 809 D w 3 + 3584
+-455,235 199 324 16.2560841 809 D w 12 + 3584
+-455,235 199 324 17.8570841 809 D W 25 + 3584
+-455,235 199 324 18.9580841 809 D w 38 + 3584
++
++--- Final Evaluation ---
++Total Requests: 4181323
++Total Prediction to Make For Live or dead : 1245592
++Dead Predictions Attempted: 383158
++Live Region Predictions Skipped: 674697
++Total Mis-Predictions (Reused entries): 187737
++Cache Insertions: 862434 Cache Hits: 2935731, Cache Misses: 1245592
++Total Regions Declared LIVE: 83
++Regions Still Treated as DEAD: 50

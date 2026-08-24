@@ -276,7 +276,7 @@ void cleanup(int) {
   statistics(tick);
 
   // Erase progress
-  printf("\33[2K                                                           \r");
+  //printf("\33[2K                                                           \r");
 
   releaseSimpleSSDEngine();
 

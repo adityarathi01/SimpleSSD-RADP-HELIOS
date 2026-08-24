@@ -126,7 +126,14 @@ LONG WINAPI exceptionHandler(LPEXCEPTION_POINTERS pExceptionInfo) {
 
 #define FRAMECOUNT 32
 
-static uint8_t stack[SIGSTKSZ * 2];
+static uint8_t *stack = nullptr;
+
+void init_stack() {
+    if (!stack) {
+        stack = new uint8_t[SIGSTKSZ * 2];
+    }
+}
+
 
 void print_backtrace();
 

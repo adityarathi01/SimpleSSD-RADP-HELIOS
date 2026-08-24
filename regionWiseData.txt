@@ -1,0 +1,2328 @@
+Seq 1, Address 1362111 [NEW OFFSET] Region 1, Offset 313535, Confidence: 1
+Seq 2, Address 1362116 [NEW OFFSET] Region 1, Offset 313540, Confidence: 1
+Seq 3, Address 1362122 [NEW OFFSET] Region 1, Offset 313546, Confidence: 1
+Seq 4, Address 19542010 [NEW OFFSET] Region 18, Offset 667642, Confidence: 1
+Seq 5, Address 24828472 [NEW OFFSET] Region 23, Offset 711224, Confidence: 1
+Seq 6, Address 9455260 [NEW OFFSET] Region 9, Offset 18076, Confidence: 1
+Seq 7, Address 9450387 [NEW OFFSET] Region 9, Offset 13203, Confidence: 1
+Seq 8, Address 26768105 [NEW OFFSET] Region 25, Offset 553705, Confidence: 1
+Seq 9, Address 9580262 [NEW OFFSET] Region 9, Offset 143078, Confidence: 1
+Seq 10, Address 9450388 [NEW OFFSET] Region 9, Offset 13204, Confidence: 1
+Seq 11, Address 9450387 MIS-PREDICTION (REUSE): Region 9, Offset 13203
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 12, Address 9450388 MIS-PREDICTION (REUSE): Region 9, Offset 13204
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 13, Address 9450387 MIS-PREDICTION (REUSE): Region 9, Offset 13203
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 14, Address 9450388 MIS-PREDICTION (REUSE): Region 9, Offset 13204
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 15, Address 26729534 [NEW OFFSET] Region 25, Offset 515134, Confidence: 1
+Seq 16, Address 2876796 [NEW OFFSET] Region 2, Offset 779644, Confidence: 1
+Seq 17, Address 2876816 [NEW OFFSET] Region 2, Offset 779664, Confidence: 1
+Seq 18, Address 2876824 [NEW OFFSET] Region 2, Offset 779672, Confidence: 1
+Seq 19, Address 454457 [NEW OFFSET] Region 0, Offset 454457, Confidence: 1
+Seq 20, Address 26839422 [NEW OFFSET] Region 25, Offset 625022, Confidence: 1
+Seq 21, Address 26839260 [NEW OFFSET] Region 25, Offset 624860, Confidence: 1
+Seq 22, Address 26839424 [NEW OFFSET] Region 25, Offset 625024, Confidence: 1
+Seq 23, Address 26839461 [NEW OFFSET] Region 25, Offset 625061, Confidence: 1
+Seq 24, Address 26681121 [NEW OFFSET] Region 25, Offset 466721, Confidence: 1
+Seq 25, Address 11745083 [NEW OFFSET] Region 11, Offset 210747, Confidence: 1
+Seq 26, Address 4130867 [NEW OFFSET] Region 3, Offset 985139, Confidence: 1
+Seq 27, Address 4130790 [NEW OFFSET] Region 3, Offset 985062, Confidence: 1
+Seq 28, Address 4130758 [NEW OFFSET] Region 3, Offset 985030, Confidence: 1
+Seq 29, Address 10887392 [NEW OFFSET] Region 10, Offset 401632, Confidence: 1
+Seq 30, Address 10887392 MIS-PREDICTION (REUSE): Region 10, Offset 401632
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 31, Address 26444270 [NEW OFFSET] Region 25, Offset 229870, Confidence: 1
+Seq 32, Address 690051 [NEW OFFSET] Region 0, Offset 690051, Confidence: 1
+Seq 33, Address 7686321 [NEW OFFSET] Region 7, Offset 346289, Confidence: 1
+Seq 34, Address 7686328 [NEW OFFSET] Region 7, Offset 346296, Confidence: 1
+Seq 35, Address 10887392 MIS-PREDICTION (REUSE): Region 10, Offset 401632
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 36, Address 4130921 [NEW OFFSET] Region 3, Offset 985193, Confidence: 1
+Seq 37, Address 4130889 [NEW OFFSET] Region 3, Offset 985161, Confidence: 1
+Seq 38, Address 19542010 MIS-PREDICTION (REUSE): Region 18, Offset 667642
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 39, Address 4130892 [NEW OFFSET] Region 3, Offset 985164, Confidence: 1
+Seq 40, Address 19301711 [NEW OFFSET] Region 18, Offset 427343, Confidence: 0.9
+Seq 41, Address 5390029 [NEW OFFSET] Region 5, Offset 147149, Confidence: 1
+Seq 42, Address 21549246 [NEW OFFSET] Region 20, Offset 577726, Confidence: 1
+Seq 43, Address 3493660 [NEW OFFSET] Region 3, Offset 347932, Confidence: 1
+Seq 44, Address 4130937 [NEW OFFSET] Region 3, Offset 985209, Confidence: 1
+Seq 45, Address 10398448 [NEW OFFSET] Region 9, Offset 961264, Confidence: 0.6561
+Seq 46, Address 10398448 MIS-PREDICTION (REUSE): Region 9, Offset 961264
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 47, Address 4131052 [NEW OFFSET] Region 3, Offset 985324, Confidence: 1
+Seq 48, Address 5320971 [NEW OFFSET] Region 5, Offset 78091, Confidence: 1
+Seq 49, Address 26444271 [NEW OFFSET] Region 25, Offset 229871, Confidence: 1
+Seq 50, Address 10398448 MIS-PREDICTION (REUSE): Region 9, Offset 961264
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 51, Address 5390031 [NEW OFFSET] Region 5, Offset 147151, Confidence: 1
+Seq 52, Address 4131060 [NEW OFFSET] Region 3, Offset 985332, Confidence: 1
+Seq 53, Address 4131082 [NEW OFFSET] Region 3, Offset 985354, Confidence: 1
+Seq 54, Address 121324 [NEW OFFSET] Region 0, Offset 121324, Confidence: 1
+Seq 55, Address 4635152 [NEW OFFSET] Region 4, Offset 440848, Confidence: 1
+Seq 56, Address 4635152 MIS-PREDICTION (REUSE): Region 4, Offset 440848
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 57, Address 4131134 [NEW OFFSET] Region 3, Offset 985406, Confidence: 1
+Seq 58, Address 4131114 [NEW OFFSET] Region 3, Offset 985386, Confidence: 1
+Seq 59, Address 4635152 MIS-PREDICTION (REUSE): Region 4, Offset 440848
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 60, Address 26444272 [NEW OFFSET] Region 25, Offset 229872, Confidence: 1
+Seq 61, Address 26594161 [NEW OFFSET] Region 25, Offset 379761, Confidence: 1
+Seq 62, Address 6254869 [NEW OFFSET] Region 5, Offset 1011989, Confidence: 1
+Seq 63, Address 218967 [NEW OFFSET] Region 0, Offset 218967, Confidence: 1
+Seq 64, Address 218914 [NEW OFFSET] Region 0, Offset 218914, Confidence: 1
+Seq 65, Address 216003 [NEW OFFSET] Region 0, Offset 216003, Confidence: 1
+Seq 66, Address 215971 [NEW OFFSET] Region 0, Offset 215971, Confidence: 1
+Seq 67, Address 216008 [NEW OFFSET] Region 0, Offset 216008, Confidence: 1
+Seq 68, Address 216040 [NEW OFFSET] Region 0, Offset 216040, Confidence: 1
+Seq 69, Address 216054 [NEW OFFSET] Region 0, Offset 216054, Confidence: 1
+Seq 70, Address 3438639 [NEW OFFSET] Region 3, Offset 292911, Confidence: 1
+Seq 71, Address 19819335 [NEW OFFSET] Region 18, Offset 944967, Confidence: 0.9
+Seq 72, Address 19817508 [NEW OFFSET] Region 18, Offset 943140, Confidence: 0.9
+Seq 73, Address 216086 [NEW OFFSET] Region 0, Offset 216086, Confidence: 1
+Seq 74, Address 19817506 [NEW OFFSET] Region 18, Offset 943138, Confidence: 0.9
+Seq 75, Address 5922372 [NEW OFFSET] Region 5, Offset 679492, Confidence: 1
+Seq 76, Address 216103 [NEW OFFSET] Region 0, Offset 216103, Confidence: 1
+Seq 77, Address 24241709 [NEW OFFSET] Region 23, Offset 124461, Confidence: 1
+Seq 78, Address 216119 [NEW OFFSET] Region 0, Offset 216119, Confidence: 1
+Seq 79, Address 216174 [NEW OFFSET] Region 0, Offset 216174, Confidence: 1
+Seq 80, Address 216206 [NEW OFFSET] Region 0, Offset 216206, Confidence: 1
+Seq 81, Address 216183 [NEW OFFSET] Region 0, Offset 216183, Confidence: 1
+Seq 82, Address 216142 [NEW OFFSET] Region 0, Offset 216142, Confidence: 1
+Seq 83, Address 216252 [NEW OFFSET] Region 0, Offset 216252, Confidence: 1
+Seq 84, Address 7953024 [NEW OFFSET] Region 7, Offset 612992, Confidence: 1
+Seq 85, Address 216220 [NEW OFFSET] Region 0, Offset 216220, Confidence: 1
+Seq 86, Address 7953024 MIS-PREDICTION (REUSE): Region 7, Offset 612992
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 87, Address 7953024 MIS-PREDICTION (REUSE): Region 7, Offset 612992
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 88, Address 216298 [NEW OFFSET] Region 0, Offset 216298, Confidence: 1
+Seq 89, Address 216266 [NEW OFFSET] Region 0, Offset 216266, Confidence: 1
+Seq 90, Address 216342 [NEW OFFSET] Region 0, Offset 216342, Confidence: 1
+Seq 91, Address 216310 [NEW OFFSET] Region 0, Offset 216310, Confidence: 1
+Seq 92, Address 216406 [NEW OFFSET] Region 0, Offset 216406, Confidence: 1
+Seq 93, Address 216440 [NEW OFFSET] Region 0, Offset 216440, Confidence: 1
+Seq 94, Address 216463 [NEW OFFSET] Region 0, Offset 216463, Confidence: 1
+Seq 95, Address 216527 [NEW OFFSET] Region 0, Offset 216527, Confidence: 1
+Seq 96, Address 216495 [NEW OFFSET] Region 0, Offset 216495, Confidence: 1
+Seq 97, Address 13301995 [NEW OFFSET] Region 12, Offset 719083, Confidence: 1
+Seq 98, Address 216575 [NEW OFFSET] Region 0, Offset 216575, Confidence: 1
+Seq 99, Address 216543 [NEW OFFSET] Region 0, Offset 216543, Confidence: 1
+Seq 100, Address 13294851 [NEW OFFSET] Region 12, Offset 711939, Confidence: 1
+Seq 101, Address 216626 [NEW OFFSET] Region 0, Offset 216626, Confidence: 1
+Seq 102, Address 216594 [NEW OFFSET] Region 0, Offset 216594, Confidence: 1
+Seq 103, Address 13294850 [NEW OFFSET] Region 12, Offset 711938, Confidence: 1
+Seq 104, Address 216695 [NEW OFFSET] Region 0, Offset 216695, Confidence: 1
+Seq 105, Address 216669 [NEW OFFSET] Region 0, Offset 216669, Confidence: 1
+Seq 106, Address 216733 [NEW OFFSET] Region 0, Offset 216733, Confidence: 1
+Seq 107, Address 216701 [NEW OFFSET] Region 0, Offset 216701, Confidence: 1
+Seq 108, Address 216866 [NEW OFFSET] Region 0, Offset 216866, Confidence: 1
+Seq 109, Address 216940 [NEW OFFSET] Region 0, Offset 216940, Confidence: 1
+Seq 110, Address 216791 [NEW OFFSET] Region 0, Offset 216791, Confidence: 1
+Seq 111, Address 217046 [NEW OFFSET] Region 0, Offset 217046, Confidence: 1
+Seq 112, Address 216759 [NEW OFFSET] Region 0, Offset 216759, Confidence: 1
+Seq 113, Address 26644872 [NEW OFFSET] Region 25, Offset 430472, Confidence: 1
+Seq 114, Address 26644873 [NEW OFFSET] Region 25, Offset 430473, Confidence: 1
+Seq 115, Address 26644875 [NEW OFFSET] Region 25, Offset 430475, Confidence: 1
+Seq 116, Address 217217 [NEW OFFSET] Region 0, Offset 217217, Confidence: 1
+Seq 117, Address 217352 [NEW OFFSET] Region 0, Offset 217352, Confidence: 1
+Seq 118, Address 218042 [NEW OFFSET] Region 0, Offset 218042, Confidence: 1
+Seq 119, Address 217468 [NEW OFFSET] Region 0, Offset 217468, Confidence: 1
+Seq 120, Address 217086 [NEW OFFSET] Region 0, Offset 217086, Confidence: 1
+Seq 121, Address 217150 [NEW OFFSET] Region 0, Offset 217150, Confidence: 1
+Seq 122, Address 217442 [NEW OFFSET] Region 0, Offset 217442, Confidence: 1
+Seq 123, Address 594581 [NEW OFFSET] Region 0, Offset 594581, Confidence: 1
+Seq 124, Address 281621 [NEW OFFSET] Region 0, Offset 281621, Confidence: 1
+Seq 125, Address 15335022 [NEW OFFSET] Region 14, Offset 654958, Confidence: 1
+Seq 126, Address 17213440 [NEW OFFSET] Region 16, Offset 436224, Confidence: 1
+Seq 127, Address 17213440 MIS-PREDICTION (REUSE): Region 16, Offset 436224
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 128, Address 8979408 [NEW OFFSET] Region 8, Offset 590800, Confidence: 1
+Seq 129, Address 6329422 [NEW OFFSET] Region 6, Offset 37966, Confidence: 1
+Seq 130, Address 17213440 MIS-PREDICTION (REUSE): Region 16, Offset 436224
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 131, Address 9006286 [NEW OFFSET] Region 8, Offset 617678, Confidence: 1
+Seq 132, Address 9054514 [NEW OFFSET] Region 8, Offset 665906, Confidence: 1
+Seq 133, Address 19542010 MIS-PREDICTION (REUSE): Region 18, Offset 667642
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 134, Address 26644877 [NEW OFFSET] Region 25, Offset 430477, Confidence: 1
+Seq 135, Address 13488300 [NEW OFFSET] Region 12, Offset 905388, Confidence: 1
+Seq 136, Address 5117560 [NEW OFFSET] Region 4, Offset 923256, Confidence: 0.81
+Seq 137, Address 5104771 [NEW OFFSET] Region 4, Offset 910467, Confidence: 0.81
+Seq 139, Address 8201882 [NEW OFFSET] Region 7, Offset 861850, Confidence: 0.81
+Seq 140, Address 22139645 [NEW OFFSET] Region 21, Offset 119549, Confidence: 1
+Seq 141, Address 26644878 [NEW OFFSET] Region 25, Offset 430478, Confidence: 1
+Seq 142, Address 26644880 [NEW OFFSET] Region 25, Offset 430480, Confidence: 1
+Seq 143, Address 218772 [NEW OFFSET] Region 0, Offset 218772, Confidence: 1
+Seq 144, Address 1952671 [NEW OFFSET] Region 1, Offset 904095, Confidence: 1
+Seq 145, Address 218786 [NEW OFFSET] Region 0, Offset 218786, Confidence: 1
+Seq 146, Address 218921 [NEW OFFSET] Region 0, Offset 218921, Confidence: 1
+Seq 147, Address 218872 [NEW OFFSET] Region 0, Offset 218872, Confidence: 1
+Seq 148, Address 4223124 [NEW OFFSET] Region 4, Offset 28820, Confidence: 0.81
+Seq 149, Address 19542011 [NEW OFFSET] Region 18, Offset 667643, Confidence: 0.81
+Seq 150, Address 218797 [NEW OFFSET] Region 0, Offset 218797, Confidence: 1
+Seq 151, Address 5342496 [NEW OFFSET] Region 5, Offset 99616, Confidence: 1
+Seq 152, Address 5342496 MIS-PREDICTION (REUSE): Region 5, Offset 99616
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 153, Address 26644881 [NEW OFFSET] Region 25, Offset 430481, Confidence: 1
+Seq 154, Address 218965 [NEW OFFSET] Region 0, Offset 218965, Confidence: 1
+Seq 155, Address 5342496 MIS-PREDICTION (REUSE): Region 5, Offset 99616
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 156, Address 218925 [NEW OFFSET] Region 0, Offset 218925, Confidence: 1
+Seq 157, Address 25512004 [NEW OFFSET] Region 24, Offset 346180, Confidence: 1
+Seq 158, Address 3024251 [NEW OFFSET] Region 2, Offset 927099, Confidence: 1
+Seq 159, Address 24731307 [NEW OFFSET] Region 23, Offset 614059, Confidence: 1
+Seq 160, Address 24715283 [NEW OFFSET] Region 23, Offset 598035, Confidence: 1
+Seq 161, Address 101097 [NEW OFFSET] Region 0, Offset 101097, Confidence: 1
+Seq 162, Address 976745 [NEW OFFSET] Region 0, Offset 976745, Confidence: 1
+Seq 163, Address 12552971 [NEW OFFSET] Region 11, Offset 1018635, Confidence: 1
+Seq 164, Address 21221146 [NEW OFFSET] Region 20, Offset 249626, Confidence: 1
+Seq 165, Address 21221154 [NEW OFFSET] Region 20, Offset 249634, Confidence: 1
+Seq 166, Address 8863615 [NEW OFFSET] Region 8, Offset 475007, Confidence: 1
+Seq 167, Address 25512008 [NEW OFFSET] Region 24, Offset 346184, Confidence: 1
+Seq 168, Address 25512012 [NEW OFFSET] Region 24, Offset 346188, Confidence: 1
+Seq 169, Address 25512016 [NEW OFFSET] Region 24, Offset 346192, Confidence: 1
+Seq 170, Address 25512020 [NEW OFFSET] Region 24, Offset 346196, Confidence: 1
+Seq 171, Address 25512024 [NEW OFFSET] Region 24, Offset 346200, Confidence: 1
+Seq 172, Address 25512028 [NEW OFFSET] Region 24, Offset 346204, Confidence: 1
+Seq 173, Address 25511595 [NEW OFFSET] Region 24, Offset 345771, Confidence: 1
+Seq 174, Address 25512002 [NEW OFFSET] Region 24, Offset 346178, Confidence: 1
+Seq 175, Address 25511841 [NEW OFFSET] Region 24, Offset 346017, Confidence: 1
+Seq 176, Address 24832384 [NEW OFFSET] Region 23, Offset 715136, Confidence: 1
+Seq 177, Address 24832352 [NEW OFFSET] Region 23, Offset 715104, Confidence: 1
+Seq 178, Address 24832392 [NEW OFFSET] Region 23, Offset 715144, Confidence: 1
+Seq 179, Address 12691940 [NEW OFFSET] Region 12, Offset 109028, Confidence: 1
+Seq 180, Address 1177552 [NEW OFFSET] Region 1, Offset 128976, Confidence: 1
+Seq 181, Address 1177552 MIS-PREDICTION (REUSE): Region 1, Offset 128976
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 182, Address 24832410 [NEW OFFSET] Region 23, Offset 715162, Confidence: 1
+Seq 183, Address 24832449 [NEW OFFSET] Region 23, Offset 715201, Confidence: 1
+Seq 184, Address 24832462 [NEW OFFSET] Region 23, Offset 715214, Confidence: 1
+Seq 185, Address 1177552 MIS-PREDICTION (REUSE): Region 1, Offset 128976
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 186, Address 24831142 [NEW OFFSET] Region 23, Offset 713894, Confidence: 1
+Seq 187, Address 24831143 [NEW OFFSET] Region 23, Offset 713895, Confidence: 1
+Seq 188, Address 829973 [NEW OFFSET] Region 0, Offset 829973, Confidence: 1
+Seq 189, Address 829972 [NEW OFFSET] Region 0, Offset 829972, Confidence: 1
+Seq 190, Address 829912 [NEW OFFSET] Region 0, Offset 829912, Confidence: 1
+Seq 191, Address 25889399 [NEW OFFSET] Region 24, Offset 723575, Confidence: 1
+Seq 192, Address 25889401 [NEW OFFSET] Region 24, Offset 723577, Confidence: 1
+Seq 193, Address 25889401 MIS-PREDICTION (REUSE): Region 24, Offset 723577
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 194, Address 1008552 [NEW OFFSET] Region 0, Offset 1008552, Confidence: 1
+Seq 195, Address 1008586 [NEW OFFSET] Region 0, Offset 1008586, Confidence: 1
+Seq 196, Address 1008575 [NEW OFFSET] Region 0, Offset 1008575, Confidence: 1
+Seq 197, Address 19542011 MIS-PREDICTION (REUSE): Region 18, Offset 667643
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 199, Address 685965 [NEW OFFSET] Region 0, Offset 685965, Confidence: 1
+Seq 200, Address 24926361 [NEW OFFSET] Region 23, Offset 809113, Confidence: 1
+Seq 201, Address 24926361 MIS-PREDICTION (REUSE): Region 23, Offset 809113
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 202, Address 24821782 [NEW OFFSET] Region 23, Offset 704534, Confidence: 0.9
+Seq 203, Address 8354992 [NEW OFFSET] Region 7, Offset 1014960, Confidence: 0.81
+Seq 204, Address 8354992 MIS-PREDICTION (REUSE): Region 7, Offset 1014960
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 205, Address 25307256 [NEW OFFSET] Region 24, Offset 141432, Confidence: 0.9
+Seq 206, Address 19542011 MIS-PREDICTION (REUSE): Region 18, Offset 667643
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 207, Address 8354992 MIS-PREDICTION (REUSE): Region 7, Offset 1014960
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 208, Address 1774467 [NEW OFFSET] Region 1, Offset 725891, Confidence: 0.81
+Seq 209, Address 1774540 [NEW OFFSET] Region 1, Offset 725964, Confidence: 0.81
+Seq 210, Address 1774520 [NEW OFFSET] Region 1, Offset 725944, Confidence: 0.81
+Seq 211, Address 1774651 [NEW OFFSET] Region 1, Offset 726075, Confidence: 0.81
+Seq 212, Address 1774688 [NEW OFFSET] Region 1, Offset 726112, Confidence: 0.81
+Seq 213, Address 19542010 MIS-PREDICTION (REUSE): Region 18, Offset 667642
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 214, Address 26486931 [NEW OFFSET] Region 25, Offset 272531, Confidence: 1
+Seq 215, Address 26486947 [NEW OFFSET] Region 25, Offset 272547, Confidence: 1
+Seq 216, Address 3517713 [NEW OFFSET] Region 3, Offset 371985, Confidence: 1
+Seq 217, Address 3518614 [NEW OFFSET] Region 3, Offset 372886, Confidence: 1
+Seq 218, Address 25890365 [NEW OFFSET] Region 24, Offset 724541, Confidence: 0.9
+Seq 219, Address 24565175 [NEW OFFSET] Region 23, Offset 447927, Confidence: 0.9
+Seq 220, Address 24549749 [NEW OFFSET] Region 23, Offset 432501, Confidence: 0.9
+Seq 221, Address 24565229 [NEW OFFSET] Region 23, Offset 447981, Confidence: 0.9
+Seq 222, Address 24565197 [NEW OFFSET] Region 23, Offset 447949, Confidence: 0.9
+Seq 223, Address 24565257 [NEW OFFSET] Region 23, Offset 448009, Confidence: 0.9
+Seq 224, Address 24565313 [NEW OFFSET] Region 23, Offset 448065, Confidence: 0.9
+Seq 225, Address 4358390 [NEW OFFSET] Region 4, Offset 164086, Confidence: 0.81
+Seq 226, Address 24565365 [NEW OFFSET] Region 23, Offset 448117, Confidence: 0.9
+Seq 227, Address 24565333 [NEW OFFSET] Region 23, Offset 448085, Confidence: 0.9
+Seq 228, Address 24565417 [NEW OFFSET] Region 23, Offset 448169, Confidence: 0.9
+Seq 229, Address 24565385 [NEW OFFSET] Region 23, Offset 448137, Confidence: 0.9
+Seq 230, Address 24565433 [NEW OFFSET] Region 23, Offset 448185, Confidence: 0.9
+Seq 231, Address 24565489 [NEW OFFSET] Region 23, Offset 448241, Confidence: 0.9
+Seq 232, Address 24565497 [NEW OFFSET] Region 23, Offset 448249, Confidence: 0.9
+Seq 233, Address 24565561 [NEW OFFSET] Region 23, Offset 448313, Confidence: 0.9
+Seq 234, Address 24565529 [NEW OFFSET] Region 23, Offset 448281, Confidence: 0.9
+Seq 235, Address 3257984 [NEW OFFSET] Region 3, Offset 112256, Confidence: 1
+Seq 236, Address 3257984 MIS-PREDICTION (REUSE): Region 3, Offset 112256
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 237, Address 20726131 [NEW OFFSET] Region 19, Offset 803187, Confidence: 1
+Seq 238, Address 24565633 [NEW OFFSET] Region 23, Offset 448385, Confidence: 0.9
+Seq 239, Address 24565567 [NEW OFFSET] Region 23, Offset 448319, Confidence: 0.9
+Seq 240, Address 24565601 [NEW OFFSET] Region 23, Offset 448353, Confidence: 0.9
+Seq 241, Address 532067 [NEW OFFSET] Region 0, Offset 532067, Confidence: 1
+Seq 242, Address 2236798 [NEW OFFSET] Region 2, Offset 139646, Confidence: 1
+Seq 243, Address 26531979 [NEW OFFSET] Region 25, Offset 317579, Confidence: 1
+Seq 244, Address 4082568 [NEW OFFSET] Region 3, Offset 936840, Confidence: 0.9
+Seq 245, Address 4082536 [NEW OFFSET] Region 3, Offset 936808, Confidence: 0.9
+Seq 246, Address 4395902 [NEW OFFSET] Region 4, Offset 201598, Confidence: 0.81
+Seq 247, Address 24941426 [NEW OFFSET] Region 23, Offset 824178, Confidence: 0.9
+Seq 248, Address 24941394 [NEW OFFSET] Region 23, Offset 824146, Confidence: 0.9
+Seq 249, Address 21981215 [NEW OFFSET] Region 20, Offset 1009695, Confidence: 1
+Seq 250, Address 24979565 [NEW OFFSET] Region 23, Offset 862317, Confidence: 0.9
+Seq 251, Address 24979581 [NEW OFFSET] Region 23, Offset 862333, Confidence: 0.9
+Seq 252, Address 24979597 [NEW OFFSET] Region 23, Offset 862349, Confidence: 0.9
+Seq 253, Address 5318142 [NEW OFFSET] Region 5, Offset 75262, Confidence: 0.81
+Seq 254, Address 822900 [NEW OFFSET] Region 0, Offset 822900, Confidence: 1
+Seq 255, Address 4494840 [NEW OFFSET] Region 4, Offset 300536, Confidence: 0.81
+Seq 256, Address 4494872 [NEW OFFSET] Region 4, Offset 300568, Confidence: 0.81
+Seq 257, Address 4494936 [NEW OFFSET] Region 4, Offset 300632, Confidence: 0.81
+Seq 258, Address 4494904 [NEW OFFSET] Region 4, Offset 300600, Confidence: 0.81
+Seq 259, Address 4500044 [NEW OFFSET] Region 4, Offset 305740, Confidence: 0.81
+Seq 260, Address 2631086 [NEW OFFSET] Region 2, Offset 533934, Confidence: 1
+Seq 261, Address 24565667 [NEW OFFSET] Region 23, Offset 448419, Confidence: 0.9
+Seq 262, Address 2631118 [NEW OFFSET] Region 2, Offset 533966, Confidence: 1
+Seq 263, Address 2631182 [NEW OFFSET] Region 2, Offset 534030, Confidence: 1
+Seq 264, Address 2631150 [NEW OFFSET] Region 2, Offset 533998, Confidence: 1
+Seq 265, Address 2513377 [NEW OFFSET] Region 2, Offset 416225, Confidence: 1
+Seq 266, Address 24566217 [NEW OFFSET] Region 23, Offset 448969, Confidence: 0.9
+Seq 267, Address 24565635 [NEW OFFSET] Region 23, Offset 448387, Confidence: 0.9
+Seq 268, Address 833710 [NEW OFFSET] Region 0, Offset 833710, Confidence: 1
+Seq 269, Address 641479 [NEW OFFSET] Region 0, Offset 641479, Confidence: 1
+Seq 270, Address 21593004 [NEW OFFSET] Region 20, Offset 621484, Confidence: 1
+Seq 271, Address 23000364 [NEW OFFSET] Region 21, Offset 980268, Confidence: 1
+Seq 272, Address 4355554 [NEW OFFSET] Region 4, Offset 161250, Confidence: 0.81
+Seq 273, Address 833678 [NEW OFFSET] Region 0, Offset 833678, Confidence: 1
+Seq 274, Address 22129705 [NEW OFFSET] Region 21, Offset 109609, Confidence: 1
+Seq 275, Address 3257984 MIS-PREDICTION (REUSE): Region 3, Offset 112256
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 276, Address 19999161 [NEW OFFSET] Region 19, Offset 76217, Confidence: 1
+Seq 277, Address 24763471 [NEW OFFSET] Region 23, Offset 646223, Confidence: 0.9
+Seq 278, Address 11404921 [NEW OFFSET] Region 10, Offset 919161, Confidence: 0.81
+Seq 279, Address 22135687 [NEW OFFSET] Region 21, Offset 115591, Confidence: 1
+Seq 280, Address 23144747 [NEW OFFSET] Region 22, Offset 76075, Confidence: 1
+Seq 281, Address 24566413 [NEW OFFSET] Region 23, Offset 449165, Confidence: 0.9
+Seq 282, Address 24566219 [NEW OFFSET] Region 23, Offset 448971, Confidence: 0.9
+Seq 283, Address 23144751 [NEW OFFSET] Region 22, Offset 76079, Confidence: 1
+Seq 284, Address 531887 [NEW OFFSET] Region 0, Offset 531887, Confidence: 1
+Seq 285, Address 531896 [NEW OFFSET] Region 0, Offset 531896, Confidence: 1
+Seq 286, Address 24566251 [NEW OFFSET] Region 23, Offset 449003, Confidence: 0.9
+Seq 287, Address 24566789 [NEW OFFSET] Region 23, Offset 449541, Confidence: 0.9
+Seq 288, Address 26838992 [NEW OFFSET] Region 25, Offset 624592, Confidence: 1
+Seq 289, Address 26838998 [NEW OFFSET] Region 25, Offset 624598, Confidence: 1
+Seq 290, Address 1903102 [NEW OFFSET] Region 1, Offset 854526, Confidence: 0.81
+Seq 291, Address 12443456 [NEW OFFSET] Region 11, Offset 909120, Confidence: 1
+Seq 292, Address 12443456 MIS-PREDICTION (REUSE): Region 11, Offset 909120
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 293, Address 12443456 MIS-PREDICTION (REUSE): Region 11, Offset 909120
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 294, Address 26768110 [NEW OFFSET] Region 25, Offset 553710, Confidence: 1
+Seq 295, Address 26768111 [NEW OFFSET] Region 25, Offset 553711, Confidence: 1
+Seq 296, Address 1362089 [NEW OFFSET] Region 1, Offset 313513, Confidence: 0.81
+Seq 297, Address 1362089 MIS-PREDICTION (REUSE): Region 1, Offset 313513
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 298, Address 625142 [NEW OFFSET] Region 0, Offset 625142, Confidence: 1
+Seq 299, Address 625104 [NEW OFFSET] Region 0, Offset 625104, Confidence: 1
+Seq 300, Address 625201 [NEW OFFSET] Region 0, Offset 625201, Confidence: 1
+Seq 301, Address 625058 [NEW OFFSET] Region 0, Offset 625058, Confidence: 1
+Seq 302, Address 26687658 [NEW OFFSET] Region 25, Offset 473258, Confidence: 1
+Seq 303, Address 19542011 MIS-PREDICTION (REUSE): Region 18, Offset 667643
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 304, Address 24512905 [NEW OFFSET] Region 23, Offset 395657, Confidence: 0.9
+Seq 305, Address 13761391 [NEW OFFSET] Region 13, Offset 129903, Confidence: 1
+Seq 307, Address 23746884 [NEW OFFSET] Region 22, Offset 678212, Confidence: 1
+Seq 308, Address 729058 [NEW OFFSET] Region 0, Offset 729058, Confidence: 1
+Seq 309, Address 729026 [NEW OFFSET] Region 0, Offset 729026, Confidence: 1
+Seq 310, Address 7068059 [NEW OFFSET] Region 6, Offset 776603, Confidence: 1
+Seq 311, Address 4445645 [NEW OFFSET] Region 4, Offset 251341, Confidence: 0.81
+Seq 312, Address 26785493 [NEW OFFSET] Region 25, Offset 571093, Confidence: 1
+Seq 313, Address 26785509 [NEW OFFSET] Region 25, Offset 571109, Confidence: 1
+Seq 314, Address 21461744 [NEW OFFSET] Region 20, Offset 490224, Confidence: 1
+Seq 315, Address 21461744 MIS-PREDICTION (REUSE): Region 20, Offset 490224
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 316, Address 26785525 [NEW OFFSET] Region 25, Offset 571125, Confidence: 1
+Seq 317, Address 21461744 MIS-PREDICTION (REUSE): Region 20, Offset 490224
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 318, Address 26785541 [NEW OFFSET] Region 25, Offset 571141, Confidence: 1
+Seq 319, Address 26785557 [NEW OFFSET] Region 25, Offset 571157, Confidence: 1
+Seq 320, Address 26785573 [NEW OFFSET] Region 25, Offset 571173, Confidence: 1
+Seq 321, Address 26785589 [NEW OFFSET] Region 25, Offset 571189, Confidence: 1
+Seq 322, Address 26785605 [NEW OFFSET] Region 25, Offset 571205, Confidence: 1
+Seq 323, Address 26785621 [NEW OFFSET] Region 25, Offset 571221, Confidence: 1
+Seq 324, Address 448481 [NEW OFFSET] Region 0, Offset 448481, Confidence: 1
+Seq 325, Address 26785588 [NEW OFFSET] Region 25, Offset 571188, Confidence: 1
+Seq 326, Address 26785574 [NEW OFFSET] Region 25, Offset 571174, Confidence: 1
+Seq 327, Address 973863 [NEW OFFSET] Region 0, Offset 973863, Confidence: 1
+Seq 329, Address 7452108 [NEW OFFSET] Region 7, Offset 112076, Confidence: 0.6561
+Seq 330, Address 25793486 [NEW OFFSET] Region 24, Offset 627662, Confidence: 0.9
+Seq 331, Address 5910679 [NEW OFFSET] Region 5, Offset 667799, Confidence: 0.81
+Seq 332, Address 25793490 [NEW OFFSET] Region 24, Offset 627666, Confidence: 0.9
+Seq 333, Address 684570 [NEW OFFSET] Region 0, Offset 684570, Confidence: 1
+Seq 334, Address 5101168 [NEW OFFSET] Region 4, Offset 906864, Confidence: 0.81
+Seq 335, Address 5101168 MIS-PREDICTION (REUSE): Region 4, Offset 906864
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 336, Address 24832304 [NEW OFFSET] Region 23, Offset 715056, Confidence: 0.9
+Seq 337, Address 953252 [NEW OFFSET] Region 0, Offset 953252, Confidence: 1
+Seq 338, Address 808315 [NEW OFFSET] Region 0, Offset 808315, Confidence: 1
+Seq 339, Address 942695 [NEW OFFSET] Region 0, Offset 942695, Confidence: 1
+Seq 340, Address 721896 [NEW OFFSET] Region 0, Offset 721896, Confidence: 1
+Seq 341, Address 1439928 [NEW OFFSET] Region 1, Offset 391352, Confidence: 0.729
+Seq 342, Address 728347 [NEW OFFSET] Region 0, Offset 728347, Confidence: 1
+Seq 343, Address 926149 [NEW OFFSET] Region 0, Offset 926149, Confidence: 1
+Seq 344, Address 5101168 MIS-PREDICTION (REUSE): Region 4, Offset 906864
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 345, Address 25144774 [NEW OFFSET] Region 23, Offset 1027526, Confidence: 0.9
+Seq 346, Address 25205789 [NEW OFFSET] Region 24, Offset 39965, Confidence: 0.9
+Seq 347, Address 24832313 [NEW OFFSET] Region 23, Offset 715065, Confidence: 0.9
+Seq 348, Address 24828591 [NEW OFFSET] Region 23, Offset 711343, Confidence: 0.9
+Seq 349, Address 25793480 [NEW OFFSET] Region 24, Offset 627656, Confidence: 0.9
+Seq 350, Address 25793486 MIS-PREDICTION (REUSE): Region 24, Offset 627662
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 351, Address 26807758 [NEW OFFSET] Region 25, Offset 593358, Confidence: 1
+Seq 352, Address 26807763 [NEW OFFSET] Region 25, Offset 593363, Confidence: 1
+Seq 353, Address 26807774 [NEW OFFSET] Region 25, Offset 593374, Confidence: 1
+Seq 354, Address 19542011 MIS-PREDICTION (REUSE): Region 18, Offset 667643
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 355, Address 26807790 [NEW OFFSET] Region 25, Offset 593390, Confidence: 1
+Seq 356, Address 17447157 [NEW OFFSET] Region 16, Offset 669941, Confidence: 0.81
+Seq 357, Address 26807806 [NEW OFFSET] Region 25, Offset 593406, Confidence: 1
+Seq 358, Address 14170883 [NEW OFFSET] Region 13, Offset 539395, Confidence: 1
+Seq 359, Address 12831052 [NEW OFFSET] Region 12, Offset 248140, Confidence: 1
+Seq 360, Address 12831049 [NEW OFFSET] Region 12, Offset 248137, Confidence: 1
+Seq 361, Address 949840 [NEW OFFSET] Region 0, Offset 949840, Confidence: 1
+Seq 362, Address 5124728 [NEW OFFSET] Region 4, Offset 930424, Confidence: 0.6561
+Seq 363, Address 949840 MIS-PREDICTION (REUSE): Region 0, Offset 949840
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 365, Address 949840 MIS-PREDICTION (REUSE): Region 0, Offset 949840
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 366, Address 22517786 [NEW OFFSET] Region 21, Offset 497690, Confidence: 1
+Seq 367, Address 23448987 [NEW OFFSET] Region 22, Offset 380315, Confidence: 1
+Seq 368, Address 21645258 [NEW OFFSET] Region 20, Offset 673738, Confidence: 0.81
+Seq 369, Address 21635571 [NEW OFFSET] Region 20, Offset 664051, Confidence: 0.81
+Seq 370, Address 6607059 [NEW OFFSET] Region 6, Offset 315603, Confidence: 1
+Seq 371, Address 26827528 [NEW OFFSET] Region 25, Offset 613128, Confidence: 1
+Seq 372, Address 14426891 [NEW OFFSET] Region 13, Offset 795403, Confidence: 1
+Seq 373, Address 13570493 [NEW OFFSET] Region 12, Offset 987581, Confidence: 1
+Seq 374, Address 4515357 [NEW OFFSET] Region 4, Offset 321053, Confidence: 0.6561
+Seq 375, Address 4515362 [NEW OFFSET] Region 4, Offset 321058, Confidence: 0.6561
+Seq 376, Address 4515367 [NEW OFFSET] Region 4, Offset 321063, Confidence: 0.6561
+Seq 377, Address 4515372 [NEW OFFSET] Region 4, Offset 321068, Confidence: 0.6561
+Seq 378, Address 4515377 [NEW OFFSET] Region 4, Offset 321073, Confidence: 0.6561
+Seq 379, Address 4515390 [NEW OFFSET] Region 4, Offset 321086, Confidence: 0.6561
+Seq 380, Address 4515398 [NEW OFFSET] Region 4, Offset 321094, Confidence: 0.6561
+Seq 381, Address 26827544 [NEW OFFSET] Region 25, Offset 613144, Confidence: 1
+Seq 382, Address 4515403 [NEW OFFSET] Region 4, Offset 321099, Confidence: 0.6561
+Seq 383, Address 4515406 [NEW OFFSET] Region 4, Offset 321102, Confidence: 0.6561
+Seq 384, Address 4515416 [NEW OFFSET] Region 4, Offset 321112, Confidence: 0.6561
+Seq 385, Address 4515420 [NEW OFFSET] Region 4, Offset 321116, Confidence: 0.6561
+Seq 386, Address 4515425 [NEW OFFSET] Region 4, Offset 321121, Confidence: 0.6561
+Seq 387, Address 26827560 [NEW OFFSET] Region 25, Offset 613160, Confidence: 1
+Seq 388, Address 4515430 [NEW OFFSET] Region 4, Offset 321126, Confidence: 0.6561
+Seq 389, Address 4515440 [NEW OFFSET] Region 4, Offset 321136, Confidence: 0.6561
+Seq 390, Address 4515445 [NEW OFFSET] Region 4, Offset 321141, Confidence: 0.6561
+Seq 391, Address 4515452 [NEW OFFSET] Region 4, Offset 321148, Confidence: 0.6561
+Seq 392, Address 4515464 [NEW OFFSET] Region 4, Offset 321160, Confidence: 0.6561
+Seq 393, Address 4515484 [NEW OFFSET] Region 4, Offset 321180, Confidence: 0.6561
+Seq 394, Address 4515490 [NEW OFFSET] Region 4, Offset 321186, Confidence: 0.6561
+Seq 395, Address 4515497 [NEW OFFSET] Region 4, Offset 321193, Confidence: 0.6561
+Seq 396, Address 4515504 [NEW OFFSET] Region 4, Offset 321200, Confidence: 0.6561
+Seq 397, Address 4515528 [NEW OFFSET] Region 4, Offset 321224, Confidence: 0.6561
+Seq 398, Address 21728133 [NEW OFFSET] Region 20, Offset 756613, Confidence: 0.81
+Seq 399, Address 177904 [NEW OFFSET] Region 0, Offset 177904, Confidence: 0.81
+Seq 400, Address 177904 MIS-PREDICTION (REUSE): Region 0, Offset 177904
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 401, Address 4515532 [NEW OFFSET] Region 4, Offset 321228, Confidence: 0.6561
+Seq 402, Address 3772381 [NEW OFFSET] Region 3, Offset 626653, Confidence: 0.81
+Seq 403, Address 4515581 [NEW OFFSET] Region 4, Offset 321277, Confidence: 0.6561
+Seq 404, Address 4515602 [NEW OFFSET] Region 4, Offset 321298, Confidence: 0.6561
+Seq 405, Address 4515622 [NEW OFFSET] Region 4, Offset 321318, Confidence: 0.6561
+Seq 406, Address 177904 MIS-PREDICTION (REUSE): Region 0, Offset 177904
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 407, Address 4515817 [NEW OFFSET] Region 4, Offset 321513, Confidence: 0.6561
+Seq 408, Address 4515820 [NEW OFFSET] Region 4, Offset 321516, Confidence: 0.6561
+Seq 409, Address 26827576 [NEW OFFSET] Region 25, Offset 613176, Confidence: 1
+Seq 410, Address 26827592 [NEW OFFSET] Region 25, Offset 613192, Confidence: 1
+Seq 411, Address 26827608 [NEW OFFSET] Region 25, Offset 613208, Confidence: 1
+Seq 412, Address 4515824 [NEW OFFSET] Region 4, Offset 321520, Confidence: 0.6561
+Seq 413, Address 88773 [NEW OFFSET] Region 0, Offset 88773, Confidence: 0.6561
+Seq 414, Address 88789 [NEW OFFSET] Region 0, Offset 88789, Confidence: 0.6561
+Seq 415, Address 24196977 [NEW OFFSET] Region 23, Offset 79729, Confidence: 0.9
+Seq 416, Address 11770589 [NEW OFFSET] Region 11, Offset 236253, Confidence: 0.81
+Seq 417, Address 24194756 [NEW OFFSET] Region 23, Offset 77508, Confidence: 0.9
+Seq 418, Address 4515833 [NEW OFFSET] Region 4, Offset 321529, Confidence: 0.6561
+Seq 419, Address 24194753 [NEW OFFSET] Region 23, Offset 77505, Confidence: 0.9
+Seq 420, Address 4515855 [NEW OFFSET] Region 4, Offset 321551, Confidence: 0.6561
+Seq 421, Address 4515866 [NEW OFFSET] Region 4, Offset 321562, Confidence: 0.6561
+Seq 422, Address 4515876 [NEW OFFSET] Region 4, Offset 321572, Confidence: 0.6561
+Seq 423, Address 4515945 [NEW OFFSET] Region 4, Offset 321641, Confidence: 0.6561
+Seq 424, Address 3988096 [NEW OFFSET] Region 3, Offset 842368, Confidence: 0.81
+Seq 425, Address 6199603 [NEW OFFSET] Region 5, Offset 956723, Confidence: 0.81
+Seq 426, Address 6199608 [NEW OFFSET] Region 5, Offset 956728, Confidence: 0.81
+Seq 427, Address 6199628 [NEW OFFSET] Region 5, Offset 956748, Confidence: 0.81
+Seq 428, Address 6199636 [NEW OFFSET] Region 5, Offset 956756, Confidence: 0.81
+Seq 429, Address 6199640 [NEW OFFSET] Region 5, Offset 956760, Confidence: 0.81
+Seq 430, Address 685996 [NEW OFFSET] Region 0, Offset 685996, Confidence: 0.6561
+Seq 431, Address 6199643 [NEW OFFSET] Region 5, Offset 956763, Confidence: 0.81
+Seq 432, Address 6199654 [NEW OFFSET] Region 5, Offset 956774, Confidence: 0.81
+Seq 433, Address 6199658 [NEW OFFSET] Region 5, Offset 956778, Confidence: 0.81
+Seq 434, Address 6199662 [NEW OFFSET] Region 5, Offset 956782, Confidence: 0.81
+Seq 435, Address 6199675 [NEW OFFSET] Region 5, Offset 956795, Confidence: 0.81
+Seq 436, Address 6199678 [NEW OFFSET] Region 5, Offset 956798, Confidence: 0.81
+Seq 437, Address 6199683 [NEW OFFSET] Region 5, Offset 956803, Confidence: 0.81
+Seq 438, Address 679996 [NEW OFFSET] Region 0, Offset 679996, Confidence: 0.6561
+Seq 439, Address 680001 [NEW OFFSET] Region 0, Offset 680001, Confidence: 0.6561
+Seq 440, Address 680002 [NEW OFFSET] Region 0, Offset 680002, Confidence: 0.6561
+Seq 441, Address 6199688 [NEW OFFSET] Region 5, Offset 956808, Confidence: 0.81
+Seq 442, Address 6199718 [NEW OFFSET] Region 5, Offset 956838, Confidence: 0.81
+Seq 443, Address 6199729 [NEW OFFSET] Region 5, Offset 956849, Confidence: 0.81
+Seq 444, Address 6199736 [NEW OFFSET] Region 5, Offset 956856, Confidence: 0.81
+Seq 445, Address 6199746 [NEW OFFSET] Region 5, Offset 956866, Confidence: 0.81
+Seq 446, Address 21472224 [NEW OFFSET] Region 20, Offset 500704, Confidence: 0.81
+Seq 447, Address 21465348 [NEW OFFSET] Region 20, Offset 493828, Confidence: 0.81
+Seq 448, Address 5111963 [NEW OFFSET] Region 4, Offset 917659, Confidence: 0.6561
+Seq 449, Address 21465346 [NEW OFFSET] Region 20, Offset 493826, Confidence: 0.81
+Seq 450, Address 5111986 [NEW OFFSET] Region 4, Offset 917682, Confidence: 0.6561
+Seq 451, Address 15032285 [NEW OFFSET] Region 14, Offset 352221, Confidence: 1
+Seq 452, Address 2375760 [NEW OFFSET] Region 2, Offset 278608, Confidence: 1
+Seq 453, Address 2375760 MIS-PREDICTION (REUSE): Region 2, Offset 278608
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 454, Address 818940 [NEW OFFSET] Region 0, Offset 818940, Confidence: 0.6561
+Seq 455, Address 820004 [NEW OFFSET] Region 0, Offset 820004, Confidence: 0.6561
+Seq 456, Address 818972 [NEW OFFSET] Region 0, Offset 818972, Confidence: 0.6561
+Seq 457, Address 820098 [NEW OFFSET] Region 0, Offset 820098, Confidence: 0.6561
+Seq 458, Address 820028 [NEW OFFSET] Region 0, Offset 820028, Confidence: 0.6561
+Seq 459, Address 2375760 MIS-PREDICTION (REUSE): Region 2, Offset 278608
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 460, Address 820105 [NEW OFFSET] Region 0, Offset 820105, Confidence: 0.6561
+Seq 461, Address 820120 [NEW OFFSET] Region 0, Offset 820120, Confidence: 0.6561
+Seq 462, Address 820106 [NEW OFFSET] Region 0, Offset 820106, Confidence: 0.6561
+Seq 463, Address 26807807 [NEW OFFSET] Region 25, Offset 593407, Confidence: 1
+Seq 464, Address 26807798 [NEW OFFSET] Region 25, Offset 593398, Confidence: 1
+Seq 465, Address 26743952 [NEW OFFSET] Region 25, Offset 529552, Confidence: 1
+Seq 466, Address 1551645 [NEW OFFSET] Region 1, Offset 503069, Confidence: 0.729
+Seq 467, Address 26743967 [NEW OFFSET] Region 25, Offset 529567, Confidence: 1
+Seq 468, Address 26743983 [NEW OFFSET] Region 25, Offset 529583, Confidence: 1
+Seq 469, Address 26744001 [NEW OFFSET] Region 25, Offset 529601, Confidence: 1
+Seq 470, Address 4488503 [NEW OFFSET] Region 4, Offset 294199, Confidence: 0.6561
+Seq 471, Address 334208 [NEW OFFSET] Region 0, Offset 334208, Confidence: 0.6561
+Seq 472, Address 334208 MIS-PREDICTION (REUSE): Region 0, Offset 334208
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 473, Address 26744017 [NEW OFFSET] Region 25, Offset 529617, Confidence: 1
+Seq 474, Address 334208 MIS-PREDICTION (REUSE): Region 0, Offset 334208
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 476, Address 25509902 [NEW OFFSET] Region 24, Offset 344078, Confidence: 0.81
+Seq 477, Address 3393410 [NEW OFFSET] Region 3, Offset 247682, Confidence: 0.81
+Seq 478, Address 3393165 [NEW OFFSET] Region 3, Offset 247437, Confidence: 0.81
+Seq 479, Address 25353321 [NEW OFFSET] Region 24, Offset 187497, Confidence: 0.81
+Seq 480, Address 3393173 [NEW OFFSET] Region 3, Offset 247445, Confidence: 0.81
+Seq 482, Address 3393189 [NEW OFFSET] Region 3, Offset 247461, Confidence: 0.81
+Seq 483, Address 3393206 [NEW OFFSET] Region 3, Offset 247478, Confidence: 0.81
+Seq 484, Address 3393398 [NEW OFFSET] Region 3, Offset 247670, Confidence: 0.81
+Seq 485, Address 3393366 [NEW OFFSET] Region 3, Offset 247638, Confidence: 0.81
+Seq 486, Address 3393280 [NEW OFFSET] Region 3, Offset 247552, Confidence: 0.81
+Seq 487, Address 7873832 [NEW OFFSET] Region 7, Offset 533800, Confidence: 0.6561
+Seq 489, Address 25522861 [NEW OFFSET] Region 24, Offset 357037, Confidence: 0.81
+Seq 490, Address 17367887 [NEW OFFSET] Region 16, Offset 590671, Confidence: 0.81
+Seq 491, Address 17365011 [NEW OFFSET] Region 16, Offset 587795, Confidence: 0.81
+Seq 492, Address 21436643 [NEW OFFSET] Region 20, Offset 465123, Confidence: 0.81
+Seq 493, Address 21301550 [NEW OFFSET] Region 20, Offset 330030, Confidence: 0.81
+Seq 494, Address 8080583 [NEW OFFSET] Region 7, Offset 740551, Confidence: 0.6561
+Seq 495, Address 8066676 [NEW OFFSET] Region 7, Offset 726644, Confidence: 0.6561
+Seq 496, Address 10701946 [NEW OFFSET] Region 10, Offset 216186, Confidence: 0.81
+Seq 497, Address 5894035 [NEW OFFSET] Region 5, Offset 651155, Confidence: 0.81
+Seq 498, Address 5894035 MIS-PREDICTION (REUSE): Region 5, Offset 651155
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 499, Address 26680882 [NEW OFFSET] Region 25, Offset 466482, Confidence: 1
+Seq 500, Address 26680882 MIS-PREDICTION (REUSE): Region 25, Offset 466482
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 501, Address 26680897 [NEW OFFSET] Region 25, Offset 466497, Confidence: 0.9
+Seq 502, Address 8879793 [NEW OFFSET] Region 8, Offset 491185, Confidence: 1
+Seq 503, Address 8877555 [NEW OFFSET] Region 8, Offset 488947, Confidence: 1
+Seq 505, Address 12769055 [NEW OFFSET] Region 12, Offset 186143, Confidence: 1
+Seq 506, Address 26286241 [NEW OFFSET] Region 25, Offset 71841, Confidence: 0.9
+Seq 507, Address 26289548 [NEW OFFSET] Region 25, Offset 75148, Confidence: 0.9
+Seq 508, Address 26286166 [NEW OFFSET] Region 25, Offset 71766, Confidence: 0.9
+Seq 509, Address 26289558 [NEW OFFSET] Region 25, Offset 75158, Confidence: 0.9
+Seq 510, Address 3220955 [NEW OFFSET] Region 3, Offset 75227, Confidence: 0.81
+Seq 511, Address 4463215 [NEW OFFSET] Region 4, Offset 268911, Confidence: 0.6561
+Seq 512, Address 5728590 [NEW OFFSET] Region 5, Offset 485710, Confidence: 0.729
+Seq 513, Address 2669290 [NEW OFFSET] Region 2, Offset 572138, Confidence: 0.81
+Seq 514, Address 7369229 [NEW OFFSET] Region 7, Offset 29197, Confidence: 0.6561
+Seq 515, Address 3500168 [NEW OFFSET] Region 3, Offset 354440, Confidence: 0.81
+Seq 516, Address 10561689 [NEW OFFSET] Region 10, Offset 75929, Confidence: 0.81
+Seq 517, Address 24563513 [NEW OFFSET] Region 23, Offset 446265, Confidence: 0.9
+Seq 518, Address 21645261 [NEW OFFSET] Region 20, Offset 673741, Confidence: 0.81
+Seq 519, Address 23706023 [NEW OFFSET] Region 22, Offset 637351, Confidence: 1
+Seq 520, Address 26289575 [NEW OFFSET] Region 25, Offset 75175, Confidence: 0.9
+Seq 521, Address 26289596 [NEW OFFSET] Region 25, Offset 75196, Confidence: 0.9
+Seq 522, Address 26289620 [NEW OFFSET] Region 25, Offset 75220, Confidence: 0.9
+Seq 523, Address 26289638 [NEW OFFSET] Region 25, Offset 75238, Confidence: 0.9
+Seq 524, Address 26289688 [NEW OFFSET] Region 25, Offset 75288, Confidence: 0.9
+Seq 525, Address 26289656 [NEW OFFSET] Region 25, Offset 75256, Confidence: 0.9
+Seq 526, Address 26289694 [NEW OFFSET] Region 25, Offset 75294, Confidence: 0.9
+Seq 527, Address 26289713 [NEW OFFSET] Region 25, Offset 75313, Confidence: 0.9
+Seq 528, Address 26289737 [NEW OFFSET] Region 25, Offset 75337, Confidence: 0.9
+Seq 529, Address 26289743 [NEW OFFSET] Region 25, Offset 75343, Confidence: 0.9
+Seq 530, Address 26289757 [NEW OFFSET] Region 25, Offset 75357, Confidence: 0.9
+Seq 531, Address 26289778 [NEW OFFSET] Region 25, Offset 75378, Confidence: 0.9
+Seq 532, Address 26289803 [NEW OFFSET] Region 25, Offset 75403, Confidence: 0.9
+Seq 533, Address 26289821 [NEW OFFSET] Region 25, Offset 75421, Confidence: 0.9
+Seq 534, Address 26289846 [NEW OFFSET] Region 25, Offset 75446, Confidence: 0.9
+Seq 535, Address 25526642 [NEW OFFSET] Region 24, Offset 360818, Confidence: 0.81
+Seq 538, Address 13294852 [NEW OFFSET] Region 12, Offset 711940, Confidence: 1
+Seq 539, Address 17060896 [NEW OFFSET] Region 16, Offset 283680, Confidence: 0.81
+Seq 541, Address 17060896 MIS-PREDICTION (REUSE): Region 16, Offset 283680
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 542, Address 17060902 [NEW OFFSET] Region 16, Offset 283686, Confidence: 0.729
+Seq 543, Address 17060903 [NEW OFFSET] Region 16, Offset 283687, Confidence: 0.729
+Seq 546, Address 17060905 [NEW OFFSET] Region 16, Offset 283689, Confidence: 0.729
+Seq 547, Address 13294851 MIS-PREDICTION (REUSE): Region 12, Offset 711939
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 549, Address 16264801 [NEW OFFSET] Region 15, Offset 536161, Confidence: 1
+Seq 550, Address 13294852 MIS-PREDICTION (REUSE): Region 12, Offset 711940
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 551, Address 16264802 [NEW OFFSET] Region 15, Offset 536162, Confidence: 1
+Seq 552, Address 16280295 [NEW OFFSET] Region 15, Offset 551655, Confidence: 1
+Seq 553, Address 7848810 [NEW OFFSET] Region 7, Offset 508778, Confidence: 0.6561
+Seq 555, Address 13294851 MIS-PREDICTION (REUSE): Region 12, Offset 711939
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 557, Address 16264801 MIS-PREDICTION (REUSE): Region 15, Offset 536161
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 558, Address 13294852 MIS-PREDICTION (REUSE): Region 12, Offset 711940
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 580, Address 3433495 [NEW OFFSET] Region 3, Offset 287767, Confidence: 0.81
+Seq 581, Address 24829488 [NEW OFFSET] Region 23, Offset 712240, Confidence: 0.9
+Seq 582, Address 3433494 [NEW OFFSET] Region 3, Offset 287766, Confidence: 0.81
+Seq 583, Address 26810860 [NEW OFFSET] Region 25, Offset 596460, Confidence: 0.9
+Seq 584, Address 26810877 [NEW OFFSET] Region 25, Offset 596477, Confidence: 0.9
+Seq 585, Address 26683836 [NEW OFFSET] Region 25, Offset 469436, Confidence: 0.9
+Seq 586, Address 1587331 [NEW OFFSET] Region 1, Offset 538755, Confidence: 0.729
+Seq 587, Address 1587962 [NEW OFFSET] Region 1, Offset 539386, Confidence: 0.729
+Seq 588, Address 1587966 [NEW OFFSET] Region 1, Offset 539390, Confidence: 0.729
+Seq 589, Address 1587970 [NEW OFFSET] Region 1, Offset 539394, Confidence: 0.729
+Seq 590, Address 1587974 [NEW OFFSET] Region 1, Offset 539398, Confidence: 0.729
+Seq 591, Address 1587978 [NEW OFFSET] Region 1, Offset 539402, Confidence: 0.729
+Seq 592, Address 1587982 [NEW OFFSET] Region 1, Offset 539406, Confidence: 0.729
+Seq 593, Address 1587337 [NEW OFFSET] Region 1, Offset 538761, Confidence: 0.729
+Seq 594, Address 1587345 [NEW OFFSET] Region 1, Offset 538769, Confidence: 0.729
+Seq 595, Address 1587710 [NEW OFFSET] Region 1, Offset 539134, Confidence: 0.729
+Seq 596, Address 1587493 [NEW OFFSET] Region 1, Offset 538917, Confidence: 0.729
+Seq 597, Address 1587674 [NEW OFFSET] Region 1, Offset 539098, Confidence: 0.729
+Seq 598, Address 1587931 [NEW OFFSET] Region 1, Offset 539355, Confidence: 0.729
+Seq 599, Address 5064894 [NEW OFFSET] Region 4, Offset 870590, Confidence: 0.6561
+Seq 600, Address 25957307 [NEW OFFSET] Region 24, Offset 791483, Confidence: 0.81
+Seq 604, Address 6137584 [NEW OFFSET] Region 5, Offset 894704, Confidence: 0.729
+Seq 605, Address 6137767 [NEW OFFSET] Region 5, Offset 894887, Confidence: 0.729
+Seq 606, Address 6137748 [NEW OFFSET] Region 5, Offset 894868, Confidence: 0.729
+Seq 607, Address 6137684 [NEW OFFSET] Region 5, Offset 894804, Confidence: 0.729
+Seq 608, Address 6137716 [NEW OFFSET] Region 5, Offset 894836, Confidence: 0.729
+Seq 609, Address 1331157 [NEW OFFSET] Region 1, Offset 282581, Confidence: 0.729
+Seq 610, Address 1331157 MIS-PREDICTION (REUSE): Region 1, Offset 282581
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 611, Address 25791317 [NEW OFFSET] Region 24, Offset 625493, Confidence: 0.81
+Seq 612, Address 23528596 [NEW OFFSET] Region 22, Offset 459924, Confidence: 1
+Seq 613, Address 13729905 [NEW OFFSET] Region 13, Offset 98417, Confidence: 1
+Seq 614, Address 13730409 [NEW OFFSET] Region 13, Offset 98921, Confidence: 1
+Seq 615, Address 6622473 [NEW OFFSET] Region 6, Offset 331017, Confidence: 1
+Seq 616, Address 3970015 [NEW OFFSET] Region 3, Offset 824287, Confidence: 0.81
+Seq 617, Address 25791329 [NEW OFFSET] Region 24, Offset 625505, Confidence: 0.81
+Seq 618, Address 5864660 [NEW OFFSET] Region 5, Offset 621780, Confidence: 0.729
+Seq 619, Address 5864596 [NEW OFFSET] Region 5, Offset 621716, Confidence: 0.729
+Seq 620, Address 26478990 [NEW OFFSET] Region 25, Offset 264590, Confidence: 0.9
+Seq 621, Address 5864724 [NEW OFFSET] Region 5, Offset 621844, Confidence: 0.729
+Seq 622, Address 5864692 [NEW OFFSET] Region 5, Offset 621812, Confidence: 0.729
+Seq 623, Address 5864762 [NEW OFFSET] Region 5, Offset 621882, Confidence: 0.729
+Seq 624, Address 5864816 [NEW OFFSET] Region 5, Offset 621936, Confidence: 0.729
+Seq 625, Address 5864730 [NEW OFFSET] Region 5, Offset 621850, Confidence: 0.729
+Seq 626, Address 5864815 [NEW OFFSET] Region 5, Offset 621935, Confidence: 0.729
+Seq 627, Address 5864519 [NEW OFFSET] Region 5, Offset 621639, Confidence: 0.729
+Seq 628, Address 23455251 [NEW OFFSET] Region 22, Offset 386579, Confidence: 1
+Seq 629, Address 4040285 [NEW OFFSET] Region 3, Offset 894557, Confidence: 0.81
+Seq 630, Address 22111048 [NEW OFFSET] Region 21, Offset 90952, Confidence: 1
+Seq 631, Address 25435036 [NEW OFFSET] Region 24, Offset 269212, Confidence: 0.81
+Seq 632, Address 4684508 [NEW OFFSET] Region 4, Offset 490204, Confidence: 0.6561
+Seq 633, Address 14862612 [NEW OFFSET] Region 14, Offset 182548, Confidence: 1
+Seq 634, Address 22920767 [NEW OFFSET] Region 21, Offset 900671, Confidence: 1
+Seq 635, Address 26575308 [NEW OFFSET] Region 25, Offset 360908, Confidence: 0.9
+Seq 637, Address 6051210 [NEW OFFSET] Region 5, Offset 808330, Confidence: 0.729
+Seq 638, Address 6062094 [NEW OFFSET] Region 5, Offset 819214, Confidence: 0.729
+Seq 639, Address 17218617 [NEW OFFSET] Region 16, Offset 441401, Confidence: 0.729
+Seq 640, Address 24540178 [NEW OFFSET] Region 23, Offset 422930, Confidence: 0.9
+Seq 641, Address 23843813 [NEW OFFSET] Region 22, Offset 775141, Confidence: 1
+Seq 642, Address 26575541 [NEW OFFSET] Region 25, Offset 361141, Confidence: 0.9
+Seq 643, Address 11076097 [NEW OFFSET] Region 10, Offset 590337, Confidence: 0.81
+Seq 644, Address 14742145 [NEW OFFSET] Region 14, Offset 62081, Confidence: 1
+Seq 645, Address 10961952 [NEW OFFSET] Region 10, Offset 476192, Confidence: 0.81
+Seq 646, Address 12136018 [NEW OFFSET] Region 11, Offset 601682, Confidence: 0.81
+Seq 647, Address 14742147 [NEW OFFSET] Region 14, Offset 62083, Confidence: 1
+Seq 649, Address 26575545 [NEW OFFSET] Region 25, Offset 361145, Confidence: 0.9
+Seq 650, Address 4362404 [NEW OFFSET] Region 4, Offset 168100, Confidence: 0.6561
+Seq 651, Address 26575408 [NEW OFFSET] Region 25, Offset 361008, Confidence: 0.9
+Seq 652, Address 26575393 [NEW OFFSET] Region 25, Offset 360993, Confidence: 0.9
+Seq 653, Address 26575355 [NEW OFFSET] Region 25, Offset 360955, Confidence: 0.9
+Seq 657, Address 24786378 [NEW OFFSET] Region 23, Offset 669130, Confidence: 0.9
+Seq 658, Address 25626612 [NEW OFFSET] Region 24, Offset 460788, Confidence: 0.81
+Seq 659, Address 4653290 [NEW OFFSET] Region 4, Offset 458986, Confidence: 0.6561
+Seq 660, Address 25626755 [NEW OFFSET] Region 24, Offset 460931, Confidence: 0.81
+Seq 661, Address 23525281 [NEW OFFSET] Region 22, Offset 456609, Confidence: 1
+Seq 662, Address 4738942 [NEW OFFSET] Region 4, Offset 544638, Confidence: 0.6561
+Seq 663, Address 4653288 [NEW OFFSET] Region 4, Offset 458984, Confidence: 0.6561
+Seq 664, Address 4638756 [NEW OFFSET] Region 4, Offset 444452, Confidence: 0.6561
+Seq 665, Address 10994270 [NEW OFFSET] Region 10, Offset 508510, Confidence: 0.81
+Seq 666, Address 25626662 [NEW OFFSET] Region 24, Offset 460838, Confidence: 0.81
+Seq 667, Address 25626754 [NEW OFFSET] Region 24, Offset 460930, Confidence: 0.81
+Seq 668, Address 1080151 [NEW OFFSET] Region 1, Offset 31575, Confidence: 0.6561
+Seq 669, Address 4272111 [NEW OFFSET] Region 4, Offset 77807, Confidence: 0.6561
+Seq 670, Address 4271525 [NEW OFFSET] Region 4, Offset 77221, Confidence: 0.6561
+Seq 671, Address 1079648 [NEW OFFSET] Region 1, Offset 31072, Confidence: 0.6561
+Seq 674, Address 25890279 [NEW OFFSET] Region 24, Offset 724455, Confidence: 0.81
+Seq 675, Address 2703366 [NEW OFFSET] Region 2, Offset 606214, Confidence: 0.81
+Seq 676, Address 2740575 [NEW OFFSET] Region 2, Offset 643423, Confidence: 0.81
+Seq 678, Address 21635572 [NEW OFFSET] Region 20, Offset 664052, Confidence: 0.81
+Seq 679, Address 22190428 [NEW OFFSET] Region 21, Offset 170332, Confidence: 1
+Seq 681, Address 21635571 MIS-PREDICTION (REUSE): Region 20, Offset 664051
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 686, Address 2660105 [NEW OFFSET] Region 2, Offset 562953, Confidence: 0.81
+Seq 687, Address 2660092 [NEW OFFSET] Region 2, Offset 562940, Confidence: 0.81
+Seq 690, Address 2660101 [NEW OFFSET] Region 2, Offset 562949, Confidence: 0.81
+Seq 693, Address 2703377 [NEW OFFSET] Region 2, Offset 606225, Confidence: 0.81
+Seq 694, Address 4539065 [NEW OFFSET] Region 4, Offset 344761, Confidence: 0.6561
+Seq 697, Address 25889271 [NEW OFFSET] Region 24, Offset 723447, Confidence: 0.81
+Seq 698, Address 2703426 [NEW OFFSET] Region 2, Offset 606274, Confidence: 0.81
+Seq 700, Address 22190432 [NEW OFFSET] Region 21, Offset 170336, Confidence: 1
+Seq 701, Address 3161241 [NEW OFFSET] Region 3, Offset 15513, Confidence: 0.81
+Seq 703, Address 3164713 [NEW OFFSET] Region 3, Offset 18985, Confidence: 0.81
+Seq 704, Address 4538167 [NEW OFFSET] Region 4, Offset 343863, Confidence: 0.6561
+Seq 705, Address 4539065 MIS-PREDICTION (REUSE): Region 4, Offset 344761
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 717, Address 1555535 [NEW OFFSET] Region 1, Offset 506959, Confidence: 0.6561
+Seq 718, Address 1555541 [NEW OFFSET] Region 1, Offset 506965, Confidence: 0.6561
+Seq 727, Address 1696113 [NEW OFFSET] Region 1, Offset 647537, Confidence: 0.6561
+Seq 728, Address 1696081 [NEW OFFSET] Region 1, Offset 647505, Confidence: 0.6561
+Seq 729, Address 1096459 [NEW OFFSET] Region 1, Offset 47883, Confidence: 0.6561
+Seq 731, Address 1696115 [NEW OFFSET] Region 1, Offset 647539, Confidence: 0.6561
+Seq 734, Address 1696132 [NEW OFFSET] Region 1, Offset 647556, Confidence: 0.6561
+Seq 753, Address 1696161 [NEW OFFSET] Region 1, Offset 647585, Confidence: 0.6561
+Seq 757, Address 21635572 MIS-PREDICTION (REUSE): Region 20, Offset 664052
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 758, Address 22190428 MIS-PREDICTION (REUSE): Region 21, Offset 170332
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 759, Address 21635571 MIS-PREDICTION (REUSE): Region 20, Offset 664051
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 760, Address 2551243 [NEW OFFSET] Region 2, Offset 454091, Confidence: 0.81
+Seq 761, Address 2551300 [NEW OFFSET] Region 2, Offset 454148, Confidence: 0.81
+Seq 762, Address 7400797 [NEW OFFSET] Region 7, Offset 60765, Confidence: 0.6561
+Seq 763, Address 6279478 [NEW OFFSET] Region 5, Offset 1036598, Confidence: 0.729
+Seq 764, Address 7386900 [NEW OFFSET] Region 7, Offset 46868, Confidence: 0.6561
+Seq 765, Address 6275491 [NEW OFFSET] Region 5, Offset 1032611, Confidence: 0.729
+Seq 766, Address 13668490 [NEW OFFSET] Region 13, Offset 37002, Confidence: 1
+Seq 767, Address 6399734 [NEW OFFSET] Region 6, Offset 108278, Confidence: 1
+Seq 768, Address 7386897 [NEW OFFSET] Region 7, Offset 46865, Confidence: 0.6561
+Seq 769, Address 3188744 [NEW OFFSET] Region 3, Offset 43016, Confidence: 0.81
+Seq 770, Address 12056330 [NEW OFFSET] Region 11, Offset 521994, Confidence: 0.81
+Seq 771, Address 6254869 MIS-PREDICTION (REUSE): Region 5, Offset 1011989
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 772, Address 3188760 [NEW OFFSET] Region 3, Offset 43032, Confidence: 0.81
+Seq 773, Address 2534314 [NEW OFFSET] Region 2, Offset 437162, Confidence: 0.81
+Seq 775, Address 1193789 [NEW OFFSET] Region 1, Offset 145213, Confidence: 0.6561
+Seq 776, Address 1181155 [NEW OFFSET] Region 1, Offset 132579, Confidence: 0.6561
+Seq 777, Address 4026202 [NEW OFFSET] Region 3, Offset 880474, Confidence: 0.81
+Seq 778, Address 4026202 MIS-PREDICTION (REUSE): Region 3, Offset 880474
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 779, Address 4026206 [NEW OFFSET] Region 3, Offset 880478, Confidence: 0.729
+Seq 780, Address 4026207 [NEW OFFSET] Region 3, Offset 880479, Confidence: 0.729
+Seq 781, Address 4026208 [NEW OFFSET] Region 3, Offset 880480, Confidence: 0.729
+Seq 782, Address 4026209 [NEW OFFSET] Region 3, Offset 880481, Confidence: 0.729
+Seq 783, Address 1181156 [NEW OFFSET] Region 1, Offset 132580, Confidence: 0.6561
+Seq 784, Address 4070757 [NEW OFFSET] Region 3, Offset 925029, Confidence: 0.729
+Seq 785, Address 1181155 MIS-PREDICTION (REUSE): Region 1, Offset 132579
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 786, Address 4070758 [NEW OFFSET] Region 3, Offset 925030, Confidence: 0.729
+Seq 788, Address 18526115 [NEW OFFSET] Region 17, Offset 700323, Confidence: 1
+Seq 790, Address 25893883 [NEW OFFSET] Region 24, Offset 728059, Confidence: 0.81
+Seq 792, Address 1181156 MIS-PREDICTION (REUSE): Region 1, Offset 132580
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 794, Address 4070757 MIS-PREDICTION (REUSE): Region 3, Offset 925029
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 795, Address 1181155 MIS-PREDICTION (REUSE): Region 1, Offset 132579
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 796, Address 6254869 MIS-PREDICTION (REUSE): Region 5, Offset 1011989
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 797, Address 11045623 [NEW OFFSET] Region 10, Offset 559863, Confidence: 0.81
+Seq 798, Address 25926954 [NEW OFFSET] Region 24, Offset 761130, Confidence: 0.81
+Seq 801, Address 25513906 [NEW OFFSET] Region 24, Offset 348082, Confidence: 0.81
+Seq 802, Address 3462674 [NEW OFFSET] Region 3, Offset 316946, Confidence: 0.6561
+Seq 803, Address 24863873 [NEW OFFSET] Region 23, Offset 746625, Confidence: 0.9
+Seq 804, Address 3462725 [NEW OFFSET] Region 3, Offset 316997, Confidence: 0.6561
+Seq 806, Address 24863862 [NEW OFFSET] Region 23, Offset 746614, Confidence: 0.9
+Seq 807, Address 24863866 [NEW OFFSET] Region 23, Offset 746618, Confidence: 0.9
+Seq 809, Address 24522345 [NEW OFFSET] Region 23, Offset 405097, Confidence: 0.9
+Seq 810, Address 2294565 [NEW OFFSET] Region 2, Offset 197413, Confidence: 0.81
+Seq 811, Address 24522339 [NEW OFFSET] Region 23, Offset 405091, Confidence: 0.9
+Seq 812, Address 24522420 [NEW OFFSET] Region 23, Offset 405172, Confidence: 0.9
+Seq 813, Address 2295036 [NEW OFFSET] Region 2, Offset 197884, Confidence: 0.81
+Seq 814, Address 24522474 [NEW OFFSET] Region 23, Offset 405226, Confidence: 0.9
+Seq 815, Address 24522293 [NEW OFFSET] Region 23, Offset 405045, Confidence: 0.9
+Seq 816, Address 24522317 [NEW OFFSET] Region 23, Offset 405069, Confidence: 0.9
+Seq 819, Address 24522062 [NEW OFFSET] Region 23, Offset 404814, Confidence: 0.9
+Seq 820, Address 6466068 [NEW OFFSET] Region 6, Offset 174612, Confidence: 1
+Seq 821, Address 6466067 [NEW OFFSET] Region 6, Offset 174611, Confidence: 1
+Seq 822, Address 24498405 [NEW OFFSET] Region 23, Offset 381157, Confidence: 0.9
+Seq 823, Address 24522025 [NEW OFFSET] Region 23, Offset 404777, Confidence: 0.9
+Seq 825, Address 3383376 [NEW OFFSET] Region 3, Offset 237648, Confidence: 0.6561
+Seq 827, Address 3368387 [NEW OFFSET] Region 3, Offset 222659, Confidence: 0.6561
+Seq 829, Address 8074712 [NEW OFFSET] Region 7, Offset 734680, Confidence: 0.6561
+Seq 830, Address 16807105 [NEW OFFSET] Region 16, Offset 29889, Confidence: 0.729
+Seq 831, Address 3368388 [NEW OFFSET] Region 3, Offset 222660, Confidence: 0.6561
+Seq 832, Address 7747635 [NEW OFFSET] Region 7, Offset 407603, Confidence: 0.6561
+Seq 833, Address 7749876 [NEW OFFSET] Region 7, Offset 409844, Confidence: 0.6561
+Seq 834, Address 7752073 [NEW OFFSET] Region 7, Offset 412041, Confidence: 0.6561
+Seq 835, Address 4056735 [NEW OFFSET] Region 3, Offset 911007, Confidence: 0.6561
+Seq 839, Address 24522101 [NEW OFFSET] Region 23, Offset 404853, Confidence: 0.9
+Seq 840, Address 24522453 [NEW OFFSET] Region 23, Offset 405205, Confidence: 0.9
+Seq 841, Address 24522278 [NEW OFFSET] Region 23, Offset 405030, Confidence: 0.9
+Seq 842, Address 3970778 [NEW OFFSET] Region 3, Offset 825050, Confidence: 0.6561
+Seq 844, Address 24522399 [NEW OFFSET] Region 23, Offset 405151, Confidence: 0.9
+Seq 845, Address 4181876 [NEW OFFSET] Region 3, Offset 1036148, Confidence: 0.6561
+Seq 846, Address 24521966 [NEW OFFSET] Region 23, Offset 404718, Confidence: 0.9
+Seq 847, Address 24522006 [NEW OFFSET] Region 23, Offset 404758, Confidence: 0.9
+Seq 848, Address 13056979 [NEW OFFSET] Region 12, Offset 474067, Confidence: 0.6561
+Seq 849, Address 24522035 [NEW OFFSET] Region 23, Offset 404787, Confidence: 0.9
+Seq 850, Address 24522229 [NEW OFFSET] Region 23, Offset 404981, Confidence: 0.9
+Seq 851, Address 13497750 [NEW OFFSET] Region 12, Offset 914838, Confidence: 0.6561
+Seq 852, Address 15110673 [NEW OFFSET] Region 14, Offset 430609, Confidence: 1
+Seq 853, Address 17582724 [NEW OFFSET] Region 16, Offset 805508, Confidence: 0.729
+Seq 854, Address 24522233 [NEW OFFSET] Region 23, Offset 404985, Confidence: 0.9
+Seq 855, Address 13497754 [NEW OFFSET] Region 12, Offset 914842, Confidence: 0.6561
+Seq 856, Address 15110686 [NEW OFFSET] Region 14, Offset 430622, Confidence: 1
+Seq 857, Address 13056987 [NEW OFFSET] Region 12, Offset 474075, Confidence: 0.6561
+Seq 858, Address 24522438 [NEW OFFSET] Region 23, Offset 405190, Confidence: 0.9
+Seq 859, Address 13057097 [NEW OFFSET] Region 12, Offset 474185, Confidence: 0.6561
+Seq 860, Address 24522324 [NEW OFFSET] Region 23, Offset 405076, Confidence: 0.9
+Seq 865, Address 24522433 [NEW OFFSET] Region 23, Offset 405185, Confidence: 0.9
+Seq 867, Address 24522363 [NEW OFFSET] Region 23, Offset 405115, Confidence: 0.9
+Seq 868, Address 24522308 [NEW OFFSET] Region 23, Offset 405060, Confidence: 0.9
+Seq 869, Address 24320750 [NEW OFFSET] Region 23, Offset 203502, Confidence: 0.9
+Seq 870, Address 24316244 [NEW OFFSET] Region 23, Offset 198996, Confidence: 0.9
+Seq 871, Address 24960283 [NEW OFFSET] Region 23, Offset 843035, Confidence: 0.9
+Seq 872, Address 25096010 [NEW OFFSET] Region 23, Offset 978762, Confidence: 0.9
+Seq 875, Address 22189194 [NEW OFFSET] Region 21, Offset 169098, Confidence: 0.9
+Seq 876, Address 10724155 [NEW OFFSET] Region 10, Offset 238395, Confidence: 0.81
+Seq 879, Address 2764424 [NEW OFFSET] Region 2, Offset 667272, Confidence: 0.81
+Seq 880, Address 23276342 [NEW OFFSET] Region 22, Offset 207670, Confidence: 1
+Seq 881, Address 11084106 [NEW OFFSET] Region 10, Offset 598346, Confidence: 0.81
+Seq 882, Address 24522402 [NEW OFFSET] Region 23, Offset 405154, Confidence: 0.9
+Seq 886, Address 24522255 [NEW OFFSET] Region 23, Offset 405007, Confidence: 0.9
+Seq 888, Address 24521959 [NEW OFFSET] Region 23, Offset 404711, Confidence: 0.9
+Seq 890, Address 6880268 [NEW OFFSET] Region 6, Offset 588812, Confidence: 1
+Seq 894, Address 2922618 [NEW OFFSET] Region 2, Offset 825466, Confidence: 0.81
+Seq 895, Address 24522054 [NEW OFFSET] Region 23, Offset 404806, Confidence: 0.9
+Seq 896, Address 22920551 [NEW OFFSET] Region 21, Offset 900455, Confidence: 0.9
+Seq 898, Address 24833013 [NEW OFFSET] Region 23, Offset 715765, Confidence: 0.9
+Seq 900, Address 16396622 [NEW OFFSET] Region 15, Offset 667982, Confidence: 0.9
+Seq 902, Address 2963592 [NEW OFFSET] Region 2, Offset 866440, Confidence: 0.81
+Seq 903, Address 23670079 [NEW OFFSET] Region 22, Offset 601407, Confidence: 1
+Seq 904, Address 24522357 [NEW OFFSET] Region 23, Offset 405109, Confidence: 0.9
+Seq 905, Address 24522066 [NEW OFFSET] Region 23, Offset 404818, Confidence: 0.9
+Seq 906, Address 24522225 [NEW OFFSET] Region 23, Offset 404977, Confidence: 0.9
+Seq 907, Address 23654766 [NEW OFFSET] Region 22, Offset 586094, Confidence: 1
+Seq 908, Address 7390274 [NEW OFFSET] Region 7, Offset 50242, Confidence: 0.6561
+Seq 909, Address 22844713 [NEW OFFSET] Region 21, Offset 824617, Confidence: 0.9
+Seq 911, Address 24913705 [NEW OFFSET] Region 23, Offset 796457, Confidence: 0.9
+Seq 912, Address 23648900 [NEW OFFSET] Region 22, Offset 580228, Confidence: 1
+Seq 913, Address 23648898 [NEW OFFSET] Region 22, Offset 580226, Confidence: 1
+Seq 915, Address 25211057 [NEW OFFSET] Region 24, Offset 45233, Confidence: 0.81
+Seq 917, Address 22852907 [NEW OFFSET] Region 21, Offset 832811, Confidence: 0.9
+Seq 919, Address 22845546 [NEW OFFSET] Region 21, Offset 825450, Confidence: 0.9
+Seq 921, Address 2922682 [NEW OFFSET] Region 2, Offset 825530, Confidence: 0.81
+Seq 922, Address 25949902 [NEW OFFSET] Region 24, Offset 784078, Confidence: 0.81
+Seq 930, Address 3415081 [NEW OFFSET] Region 3, Offset 269353, Confidence: 0.6561
+Seq 931, Address 3028776 [NEW OFFSET] Region 2, Offset 931624, Confidence: 0.81
+Seq 932, Address 6636285 [NEW OFFSET] Region 6, Offset 344829, Confidence: 1
+Seq 933, Address 10881783 [NEW OFFSET] Region 10, Offset 396023, Confidence: 0.81
+Seq 934, Address 23119592 [NEW OFFSET] Region 22, Offset 50920, Confidence: 1
+Seq 935, Address 23114643 [NEW OFFSET] Region 22, Offset 45971, Confidence: 1
+Seq 936, Address 23114641 [NEW OFFSET] Region 22, Offset 45969, Confidence: 1
+Seq 937, Address 24786744 [NEW OFFSET] Region 23, Offset 669496, Confidence: 0.9
+Seq 943, Address 3383380 [NEW OFFSET] Region 3, Offset 237652, Confidence: 0.6561
+Seq 944, Address 3368387 MIS-PREDICTION (REUSE): Region 3, Offset 222659
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 946, Address 8048630 [NEW OFFSET] Region 7, Offset 708598, Confidence: 0.6561
+Seq 947, Address 24786760 [NEW OFFSET] Region 23, Offset 669512, Confidence: 0.9
+Seq 948, Address 3368388 MIS-PREDICTION (REUSE): Region 3, Offset 222660
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 949, Address 8048631 [NEW OFFSET] Region 7, Offset 708599, Confidence: 0.6561
+Seq 950, Address 16392308 [NEW OFFSET] Region 15, Offset 663668, Confidence: 0.9
+Seq 951, Address 12831182 [NEW OFFSET] Region 12, Offset 248270, Confidence: 0.6561
+Seq 952, Address 3368387 MIS-PREDICTION (REUSE): Region 3, Offset 222659
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 953, Address 8048630 MIS-PREDICTION (REUSE): Region 7, Offset 708598
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 954, Address 3368388 MIS-PREDICTION (REUSE): Region 3, Offset 222660
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 955, Address 24822943 [NEW OFFSET] Region 23, Offset 705695, Confidence: 0.9
+Seq 957, Address 2582122 [NEW OFFSET] Region 2, Offset 484970, Confidence: 0.81
+Seq 958, Address 26511226 [NEW OFFSET] Region 25, Offset 296826, Confidence: 0.9
+Seq 959, Address 26511228 [NEW OFFSET] Region 25, Offset 296828, Confidence: 0.9
+Seq 960, Address 26511229 [NEW OFFSET] Region 25, Offset 296829, Confidence: 0.9
+Seq 962, Address 2582106 [NEW OFFSET] Region 2, Offset 484954, Confidence: 0.81
+Seq 1015, Address 14921353 [NEW OFFSET] Region 14, Offset 241289, Confidence: 1
+Seq 1017, Address 25977447 [NEW OFFSET] Region 24, Offset 811623, Confidence: 0.81
+Seq 1018, Address 25977463 [NEW OFFSET] Region 24, Offset 811639, Confidence: 0.81
+Seq 1019, Address 26712057 [NEW OFFSET] Region 25, Offset 497657, Confidence: 0.9
+Seq 1021, Address 2790157 [NEW OFFSET] Region 2, Offset 693005, Confidence: 0.81
+Seq 1023, Address 22638136 [NEW OFFSET] Region 21, Offset 618040, Confidence: 0.9
+Seq 1027, Address 2790169 [NEW OFFSET] Region 2, Offset 693017, Confidence: 0.81
+Seq 1030, Address 24730192 [NEW OFFSET] Region 23, Offset 612944, Confidence: 0.9
+Seq 1031, Address 2173342 [NEW OFFSET] Region 2, Offset 76190, Confidence: 0.81
+Seq 1032, Address 2173300 [NEW OFFSET] Region 2, Offset 76148, Confidence: 0.81
+Seq 1033, Address 2173362 [NEW OFFSET] Region 2, Offset 76210, Confidence: 0.81
+Seq 1034, Address 2173387 [NEW OFFSET] Region 2, Offset 76235, Confidence: 0.81
+Seq 1035, Address 2173423 [NEW OFFSET] Region 2, Offset 76271, Confidence: 0.81
+Seq 1036, Address 2173445 [NEW OFFSET] Region 2, Offset 76293, Confidence: 0.81
+Seq 1037, Address 2173469 [NEW OFFSET] Region 2, Offset 76317, Confidence: 0.81
+Seq 1038, Address 2173550 [NEW OFFSET] Region 2, Offset 76398, Confidence: 0.81
+Seq 1039, Address 2173520 [NEW OFFSET] Region 2, Offset 76368, Confidence: 0.81
+Seq 1040, Address 2173543 [NEW OFFSET] Region 2, Offset 76391, Confidence: 0.81
+Seq 1041, Address 2173488 [NEW OFFSET] Region 2, Offset 76336, Confidence: 0.81
+Seq 1042, Address 2173584 [NEW OFFSET] Region 2, Offset 76432, Confidence: 0.81
+Seq 1043, Address 2173635 [NEW OFFSET] Region 2, Offset 76483, Confidence: 0.81
+Seq 1044, Address 2173551 [NEW OFFSET] Region 2, Offset 76399, Confidence: 0.81
+Seq 1045, Address 2173717 [NEW OFFSET] Region 2, Offset 76565, Confidence: 0.81
+Seq 1046, Address 2173827 [NEW OFFSET] Region 2, Offset 76675, Confidence: 0.81
+Seq 1047, Address 2173840 [NEW OFFSET] Region 2, Offset 76688, Confidence: 0.81
+Seq 1048, Address 2173872 [NEW OFFSET] Region 2, Offset 76720, Confidence: 0.81
+Seq 1049, Address 2173908 [NEW OFFSET] Region 2, Offset 76756, Confidence: 0.81
+Seq 1050, Address 2174026 [NEW OFFSET] Region 2, Offset 76874, Confidence: 0.81
+Seq 1051, Address 2173962 [NEW OFFSET] Region 2, Offset 76810, Confidence: 0.81
+Seq 1052, Address 2173994 [NEW OFFSET] Region 2, Offset 76842, Confidence: 0.81
+Seq 1053, Address 2174050 [NEW OFFSET] Region 2, Offset 76898, Confidence: 0.81
+Seq 1054, Address 2174083 [NEW OFFSET] Region 2, Offset 76931, Confidence: 0.81
+Seq 1055, Address 2174062 [NEW OFFSET] Region 2, Offset 76910, Confidence: 0.81
+Seq 1056, Address 2174162 [NEW OFFSET] Region 2, Offset 77010, Confidence: 0.81
+Seq 1057, Address 2174098 [NEW OFFSET] Region 2, Offset 76946, Confidence: 0.81
+Seq 1058, Address 2174130 [NEW OFFSET] Region 2, Offset 76978, Confidence: 0.81
+Seq 1059, Address 10993153 [NEW OFFSET] Region 10, Offset 507393, Confidence: 0.81
+Seq 1060, Address 10998684 [NEW OFFSET] Region 10, Offset 512924, Confidence: 0.81
+Seq 1061, Address 2174474 [NEW OFFSET] Region 2, Offset 77322, Confidence: 0.81
+Seq 1062, Address 2174217 [NEW OFFSET] Region 2, Offset 77065, Confidence: 0.81
+Seq 1063, Address 2174185 [NEW OFFSET] Region 2, Offset 77033, Confidence: 0.81
+Seq 1064, Address 2174542 [NEW OFFSET] Region 2, Offset 77390, Confidence: 0.81
+Seq 1065, Address 2174478 [NEW OFFSET] Region 2, Offset 77326, Confidence: 0.81
+Seq 1066, Address 2174510 [NEW OFFSET] Region 2, Offset 77358, Confidence: 0.81
+Seq 1067, Address 2174701 [NEW OFFSET] Region 2, Offset 77549, Confidence: 0.81
+Seq 1068, Address 2174812 [NEW OFFSET] Region 2, Offset 77660, Confidence: 0.81
+Seq 1069, Address 2174702 [NEW OFFSET] Region 2, Offset 77550, Confidence: 0.81
+Seq 1070, Address 2174780 [NEW OFFSET] Region 2, Offset 77628, Confidence: 0.81
+Seq 1071, Address 2174813 [NEW OFFSET] Region 2, Offset 77661, Confidence: 0.81
+Seq 1072, Address 2174824 [NEW OFFSET] Region 2, Offset 77672, Confidence: 0.81
+Seq 1073, Address 2174901 [NEW OFFSET] Region 2, Offset 77749, Confidence: 0.81
+Seq 1074, Address 2174838 [NEW OFFSET] Region 2, Offset 77686, Confidence: 0.81
+Seq 1075, Address 2174923 [NEW OFFSET] Region 2, Offset 77771, Confidence: 0.81
+Seq 1076, Address 2175091 [NEW OFFSET] Region 2, Offset 77939, Confidence: 0.81
+Seq 1077, Address 2175162 [NEW OFFSET] Region 2, Offset 78010, Confidence: 0.81
+Seq 1078, Address 2175001 [NEW OFFSET] Region 2, Offset 77849, Confidence: 0.81
+Seq 1079, Address 2174969 [NEW OFFSET] Region 2, Offset 77817, Confidence: 0.81
+Seq 1083, Address 25237257 [NEW OFFSET] Region 24, Offset 71433, Confidence: 0.81
+Seq 1084, Address 26237347 [NEW OFFSET] Region 25, Offset 22947, Confidence: 0.9
+Seq 1086, Address 16327057 [NEW OFFSET] Region 15, Offset 598417, Confidence: 0.9
+Seq 1088, Address 2438951 [NEW OFFSET] Region 2, Offset 341799, Confidence: 0.81
+Seq 1089, Address 23648899 [NEW OFFSET] Region 22, Offset 580227, Confidence: 1
+Seq 1090, Address 2251383 [NEW OFFSET] Region 2, Offset 154231, Confidence: 0.81
+Seq 1099, Address 25791313 [NEW OFFSET] Region 24, Offset 625489, Confidence: 0.81
+Seq 1100, Address 24727267 [NEW OFFSET] Region 23, Offset 610019, Confidence: 0.9
+Seq 1105, Address 7098125 [NEW OFFSET] Region 6, Offset 806669, Confidence: 1
+Seq 1108, Address 13591059 [NEW OFFSET] Region 12, Offset 1008147, Confidence: 0.6561
+Seq 1109, Address 6431726 [NEW OFFSET] Region 6, Offset 140270, Confidence: 1
+Seq 1110, Address 25989354 [NEW OFFSET] Region 24, Offset 823530, Confidence: 0.81
+Seq 1111, Address 14096040 [NEW OFFSET] Region 13, Offset 464552, Confidence: 1
+Seq 1112, Address 26705476 [NEW OFFSET] Region 25, Offset 491076, Confidence: 0.9
+Seq 1113, Address 14353342 [NEW OFFSET] Region 13, Offset 721854, Confidence: 1
+Seq 1114, Address 12874468 [NEW OFFSET] Region 12, Offset 291556, Confidence: 0.6561
+Seq 1115, Address 13584355 [NEW OFFSET] Region 12, Offset 1001443, Confidence: 0.6561
+Seq 1116, Address 13702339 [NEW OFFSET] Region 13, Offset 70851, Confidence: 1
+Seq 1117, Address 26707673 [NEW OFFSET] Region 25, Offset 493273, Confidence: 0.9
+Seq 1134, Address 25830210 [NEW OFFSET] Region 24, Offset 664386, Confidence: 0.81
+Seq 1145, Address 25206864 [NEW OFFSET] Region 24, Offset 41040, Confidence: 0.81
+Seq 1146, Address 25206868 [NEW OFFSET] Region 24, Offset 41044, Confidence: 0.81
+Seq 1147, Address 25206864 MIS-PREDICTION (REUSE): Region 24, Offset 41040
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 1151, Address 6254869 MIS-PREDICTION (REUSE): Region 5, Offset 1011989
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 1162, Address 15559302 [NEW OFFSET] Region 14, Offset 879238, Confidence: 1
+Seq 1170, Address 3368387 MIS-PREDICTION (REUSE): Region 3, Offset 222659
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 1195, Address 6748771 [NEW OFFSET] Region 6, Offset 457315, Confidence: 1
+Seq 1250, Address 25944977 [NEW OFFSET] Region 24, Offset 779153, Confidence: 0.729
+Seq 1251, Address 25944888 [NEW OFFSET] Region 24, Offset 779064, Confidence: 0.729
+Seq 1252, Address 15152150 [NEW OFFSET] Region 14, Offset 472086, Confidence: 1
+Seq 1253, Address 26015620 [NEW OFFSET] Region 24, Offset 849796, Confidence: 0.729
+Seq 1258, Address 25967765 [NEW OFFSET] Region 24, Offset 801941, Confidence: 0.729
+Seq 1264, Address 25976825 [NEW OFFSET] Region 24, Offset 811001, Confidence: 0.729
+Seq 1265, Address 25678562 [NEW OFFSET] Region 24, Offset 512738, Confidence: 0.729
+Seq 1271, Address 2833909 [NEW OFFSET] Region 2, Offset 736757, Confidence: 0.81
+Seq 1272, Address 26759948 [NEW OFFSET] Region 25, Offset 545548, Confidence: 0.9
+Seq 1273, Address 25944081 [NEW OFFSET] Region 24, Offset 778257, Confidence: 0.729
+Seq 1275, Address 25969325 [NEW OFFSET] Region 24, Offset 803501, Confidence: 0.729
+Seq 1278, Address 25673269 [NEW OFFSET] Region 24, Offset 507445, Confidence: 0.729
+Seq 1280, Address 2745610 [NEW OFFSET] Region 2, Offset 648458, Confidence: 0.81
+Seq 1281, Address 25563098 [NEW OFFSET] Region 24, Offset 397274, Confidence: 0.729
+Seq 1282, Address 25933596 [NEW OFFSET] Region 24, Offset 767772, Confidence: 0.729
+Seq 1286, Address 2392663 [NEW OFFSET] Region 2, Offset 295511, Confidence: 0.81
+Seq 1288, Address 2379364 [NEW OFFSET] Region 2, Offset 282212, Confidence: 0.81
+Seq 1292, Address 25973573 [NEW OFFSET] Region 24, Offset 807749, Confidence: 0.729
+Seq 1294, Address 6918186 [NEW OFFSET] Region 6, Offset 626730, Confidence: 1
+Seq 1295, Address 5104771 MIS-PREDICTION (REUSE): Region 4, Offset 910467
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 1297, Address 25770784 [NEW OFFSET] Region 24, Offset 604960, Confidence: 0.729
+Seq 1298, Address 24827852 [NEW OFFSET] Region 23, Offset 710604, Confidence: 0.9
+Seq 1302, Address 26068982 [NEW OFFSET] Region 24, Offset 903158, Confidence: 0.729
+Seq 1303, Address 2386659 [NEW OFFSET] Region 2, Offset 289507, Confidence: 0.81
+Seq 1307, Address 2765103 [NEW OFFSET] Region 2, Offset 667951, Confidence: 0.81
+Seq 1308, Address 24829962 [NEW OFFSET] Region 23, Offset 712714, Confidence: 0.9
+Seq 1309, Address 25790195 [NEW OFFSET] Region 24, Offset 624371, Confidence: 0.729
+Seq 1313, Address 25969526 [NEW OFFSET] Region 24, Offset 803702, Confidence: 0.729
+Seq 1314, Address 25607912 [NEW OFFSET] Region 24, Offset 442088, Confidence: 0.729
+Seq 1315, Address 25976602 [NEW OFFSET] Region 24, Offset 810778, Confidence: 0.729
+Seq 1324, Address 25982904 [NEW OFFSET] Region 24, Offset 817080, Confidence: 0.729
+Seq 1325, Address 2936982 [NEW OFFSET] Region 2, Offset 839830, Confidence: 0.81
+Seq 1326, Address 6254869 MIS-PREDICTION (REUSE): Region 5, Offset 1011989
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 1334, Address 25595325 [NEW OFFSET] Region 24, Offset 429501, Confidence: 0.729
+Seq 1340, Address 25604025 [NEW OFFSET] Region 24, Offset 438201, Confidence: 0.729
+Seq 1345, Address 25397278 [NEW OFFSET] Region 24, Offset 231454, Confidence: 0.729
+Seq 1346, Address 25891370 [NEW OFFSET] Region 24, Offset 725546, Confidence: 0.729
+Seq 1348, Address 25365808 [NEW OFFSET] Region 24, Offset 199984, Confidence: 0.729
+Seq 1349, Address 25074548 [NEW OFFSET] Region 23, Offset 957300, Confidence: 0.9
+Seq 1350, Address 25603697 [NEW OFFSET] Region 24, Offset 437873, Confidence: 0.729
+Seq 1351, Address 24827356 [NEW OFFSET] Region 23, Offset 710108, Confidence: 0.9
+Seq 1352, Address 24825211 [NEW OFFSET] Region 23, Offset 707963, Confidence: 0.9
+Seq 1357, Address 9450387 MIS-PREDICTION (REUSE): Region 9, Offset 13203
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 1358, Address 9580262 MIS-PREDICTION (REUSE): Region 9, Offset 143078
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 1361, Address 9450388 MIS-PREDICTION (REUSE): Region 9, Offset 13204
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 1362, Address 9450387 MIS-PREDICTION (REUSE): Region 9, Offset 13203
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 9 declared LIVE due to 3 consecutive mispredictions.
+Seq 1368, Address 25206894 [NEW OFFSET] Region 24, Offset 41070, Confidence: 0.729
+Seq 1384, Address 25602830 [NEW OFFSET] Region 24, Offset 437006, Confidence: 0.729
+Seq 1388, Address 2408270 [NEW OFFSET] Region 2, Offset 311118, Confidence: 0.81
+Seq 1393, Address 24952188 [NEW OFFSET] Region 23, Offset 834940, Confidence: 0.9
+Seq 1394, Address 25501630 [NEW OFFSET] Region 24, Offset 335806, Confidence: 0.729
+Seq 1412, Address 14645748 [NEW OFFSET] Region 13, Offset 1014260, Confidence: 1
+Seq 1413, Address 20564277 [NEW OFFSET] Region 19, Offset 641333, Confidence: 1
+Seq 1414, Address 23491241 [NEW OFFSET] Region 22, Offset 422569, Confidence: 1
+Seq 1416, Address 16804253 [NEW OFFSET] Region 16, Offset 27037, Confidence: 0.729
+Seq 1417, Address 16793651 [NEW OFFSET] Region 16, Offset 16435, Confidence: 0.729
+Seq 1421, Address 25969297 [NEW OFFSET] Region 24, Offset 803473, Confidence: 0.729
+Seq 1422, Address 25955315 [NEW OFFSET] Region 24, Offset 789491, Confidence: 0.729
+Seq 1423, Address 24822408 [NEW OFFSET] Region 23, Offset 705160, Confidence: 0.9
+Seq 1424, Address 24362614 [NEW OFFSET] Region 23, Offset 245366, Confidence: 0.9
+Seq 1426, Address 25630475 [NEW OFFSET] Region 24, Offset 464651, Confidence: 0.729
+Seq 1427, Address 25792285 [NEW OFFSET] Region 24, Offset 626461, Confidence: 0.729
+Seq 1429, Address 2936735 [NEW OFFSET] Region 2, Offset 839583, Confidence: 0.81
+Seq 1434, Address 8534546 [NEW OFFSET] Region 8, Offset 145938, Confidence: 1
+Seq 1435, Address 11953743 [NEW OFFSET] Region 11, Offset 419407, Confidence: 0.81
+Seq 1445, Address 15627617 [NEW OFFSET] Region 14, Offset 947553, Confidence: 1
+Seq 1446, Address 15717863 [NEW OFFSET] Region 14, Offset 1037799, Confidence: 1
+Seq 1449, Address 24697975 [NEW OFFSET] Region 23, Offset 580727, Confidence: 0.9
+Seq 1450, Address 24691171 [NEW OFFSET] Region 23, Offset 573923, Confidence: 0.9
+Seq 1451, Address 25154559 [NEW OFFSET] Region 23, Offset 1037311, Confidence: 0.9
+Seq 1452, Address 25295314 [NEW OFFSET] Region 24, Offset 129490, Confidence: 0.729
+Seq 1460, Address 10901206 [NEW OFFSET] Region 10, Offset 415446, Confidence: 0.81
+Seq 1461, Address 10890995 [NEW OFFSET] Region 10, Offset 405235, Confidence: 0.81
+Seq 1462, Address 13607584 [NEW OFFSET] Region 12, Offset 1024672, Confidence: 0.6561
+Seq 1463, Address 13386780 [NEW OFFSET] Region 12, Offset 803868, Confidence: 0.6561
+Seq 1464, Address 2745167 [NEW OFFSET] Region 2, Offset 648015, Confidence: 0.81
+Seq 1466, Address 21635572 MIS-PREDICTION (REUSE): Region 20, Offset 664052
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 1470, Address 13648370 [NEW OFFSET] Region 13, Offset 16882, Confidence: 1
+Seq 1471, Address 25977609 [NEW OFFSET] Region 24, Offset 811785, Confidence: 0.729
+Seq 1472, Address 24467244 [NEW OFFSET] Region 23, Offset 349996, Confidence: 0.9
+Seq 1473, Address 25790719 [NEW OFFSET] Region 24, Offset 624895, Confidence: 0.729
+Seq 1476, Address 25917189 [NEW OFFSET] Region 24, Offset 751365, Confidence: 0.729
+Seq 1480, Address 26016540 [NEW OFFSET] Region 24, Offset 850716, Confidence: 0.729
+Seq 1481, Address 25965420 [NEW OFFSET] Region 24, Offset 799596, Confidence: 0.729
+Seq 1482, Address 25971156 [NEW OFFSET] Region 24, Offset 805332, Confidence: 0.729
+Seq 1483, Address 15108267 [NEW OFFSET] Region 14, Offset 428203, Confidence: 1
+Seq 1484, Address 25955014 [NEW OFFSET] Region 24, Offset 789190, Confidence: 0.729
+Seq 1485, Address 25955030 [NEW OFFSET] Region 24, Offset 789206, Confidence: 0.729
+Seq 1486, Address 25955046 [NEW OFFSET] Region 24, Offset 789222, Confidence: 0.729
+Seq 1487, Address 26604715 [NEW OFFSET] Region 25, Offset 390315, Confidence: 0.9
+Seq 1488, Address 26030353 [NEW OFFSET] Region 24, Offset 864529, Confidence: 0.729
+Seq 1489, Address 25595335 [NEW OFFSET] Region 24, Offset 429511, Confidence: 0.729
+Seq 1490, Address 25692838 [NEW OFFSET] Region 24, Offset 527014, Confidence: 0.729
+Seq 1493, Address 7251022 [NEW OFFSET] Region 6, Offset 959566, Confidence: 1
+Seq 1494, Address 24863273 [NEW OFFSET] Region 23, Offset 746025, Confidence: 0.9
+Seq 1504, Address 2766859 [NEW OFFSET] Region 2, Offset 669707, Confidence: 0.81
+Seq 1505, Address 25671092 [NEW OFFSET] Region 24, Offset 505268, Confidence: 0.729
+Seq 1506, Address 25931300 [NEW OFFSET] Region 24, Offset 765476, Confidence: 0.729
+Seq 1507, Address 24594498 [NEW OFFSET] Region 23, Offset 477250, Confidence: 0.9
+Seq 1508, Address 24828148 [NEW OFFSET] Region 23, Offset 710900, Confidence: 0.9
+Seq 1510, Address 24828916 [NEW OFFSET] Region 23, Offset 711668, Confidence: 0.9
+Seq 1511, Address 24828932 [NEW OFFSET] Region 23, Offset 711684, Confidence: 0.9
+Seq 1512, Address 25119456 [NEW OFFSET] Region 23, Offset 1002208, Confidence: 0.9
+Seq 1513, Address 25973823 [NEW OFFSET] Region 24, Offset 807999, Confidence: 0.729
+Seq 1515, Address 25971665 [NEW OFFSET] Region 24, Offset 805841, Confidence: 0.729
+Seq 1516, Address 24825147 [NEW OFFSET] Region 23, Offset 707899, Confidence: 0.9
+Seq 1518, Address 25974287 [NEW OFFSET] Region 24, Offset 808463, Confidence: 0.729
+Seq 1520, Address 9138491 [NEW OFFSET] Region 8, Offset 749883, Confidence: 1
+Seq 1521, Address 9138492 [NEW OFFSET] Region 8, Offset 749884, Confidence: 1
+Seq 1522, Address 9138492 MIS-PREDICTION (REUSE): Region 8, Offset 749884
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 1523, Address 9138493 [NEW OFFSET] Region 8, Offset 749885, Confidence: 0.9
+Seq 1524, Address 9138494 [NEW OFFSET] Region 8, Offset 749886, Confidence: 0.9
+Seq 1525, Address 9138495 [NEW OFFSET] Region 8, Offset 749887, Confidence: 0.9
+Seq 1526, Address 9138496 [NEW OFFSET] Region 8, Offset 749888, Confidence: 0.9
+Seq 1527, Address 9138497 [NEW OFFSET] Region 8, Offset 749889, Confidence: 0.9
+Seq 1528, Address 9138498 [NEW OFFSET] Region 8, Offset 749890, Confidence: 0.9
+Seq 1531, Address 10736835 [NEW OFFSET] Region 10, Offset 251075, Confidence: 0.81
+Seq 1533, Address 10736836 [NEW OFFSET] Region 10, Offset 251076, Confidence: 0.81
+Seq 1534, Address 10736920 [NEW OFFSET] Region 10, Offset 251160, Confidence: 0.81
+Seq 1535, Address 6506166 [NEW OFFSET] Region 6, Offset 214710, Confidence: 1
+Seq 1536, Address 6506206 [NEW OFFSET] Region 6, Offset 214750, Confidence: 1
+Seq 1538, Address 13913725 [NEW OFFSET] Region 13, Offset 282237, Confidence: 1
+Seq 1539, Address 13913749 [NEW OFFSET] Region 13, Offset 282261, Confidence: 1
+Seq 1542, Address 10736835 MIS-PREDICTION (REUSE): Region 10, Offset 251075
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 1546, Address 6440585 [NEW OFFSET] Region 6, Offset 149129, Confidence: 1
+Seq 1547, Address 7218529 [NEW OFFSET] Region 6, Offset 927073, Confidence: 1
+Seq 1548, Address 25935638 [NEW OFFSET] Region 24, Offset 769814, Confidence: 0.729
+Seq 1549, Address 25771096 [NEW OFFSET] Region 24, Offset 605272, Confidence: 0.729
+Seq 1550, Address 25934868 [NEW OFFSET] Region 24, Offset 769044, Confidence: 0.729
+Seq 1552, Address 13910709 [NEW OFFSET] Region 13, Offset 279221, Confidence: 1
+Seq 1553, Address 13895972 [NEW OFFSET] Region 13, Offset 264484, Confidence: 1
+Seq 1554, Address 14883322 [NEW OFFSET] Region 14, Offset 203258, Confidence: 1
+Seq 1555, Address 25589640 [NEW OFFSET] Region 24, Offset 423816, Confidence: 0.729
+Seq 1557, Address 14567229 [NEW OFFSET] Region 13, Offset 935741, Confidence: 1
+Seq 1558, Address 14566195 [NEW OFFSET] Region 13, Offset 934707, Confidence: 1
+Seq 1559, Address 18612216 [NEW OFFSET] Region 17, Offset 786424, Confidence: 1
+Seq 1560, Address 18580122 [NEW OFFSET] Region 17, Offset 754330, Confidence: 1
+Seq 1567, Address 20563299 [NEW OFFSET] Region 19, Offset 640355, Confidence: 1
+Seq 1568, Address 25770631 [NEW OFFSET] Region 24, Offset 604807, Confidence: 0.729
+Seq 1569, Address 24329344 [NEW OFFSET] Region 23, Offset 212096, Confidence: 0.9
+Seq 1570, Address 24329344 MIS-PREDICTION (REUSE): Region 23, Offset 212096
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 1571, Address 24329349 [NEW OFFSET] Region 23, Offset 212101, Confidence: 0.81
+Seq 1572, Address 24329350 [NEW OFFSET] Region 23, Offset 212102, Confidence: 0.81
+Seq 1573, Address 24329351 [NEW OFFSET] Region 23, Offset 212103, Confidence: 0.81
+Seq 1574, Address 24329352 [NEW OFFSET] Region 23, Offset 212104, Confidence: 0.81
+Seq 1575, Address 20564282 [NEW OFFSET] Region 19, Offset 641338, Confidence: 1
+Seq 1576, Address 20563300 [NEW OFFSET] Region 19, Offset 640356, Confidence: 1
+Seq 1577, Address 23533249 [NEW OFFSET] Region 22, Offset 464577, Confidence: 1
+Seq 1578, Address 20563299 MIS-PREDICTION (REUSE): Region 19, Offset 640355
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 1579, Address 23533250 [NEW OFFSET] Region 22, Offset 464578, Confidence: 1
+Seq 1580, Address 23548249 [NEW OFFSET] Region 22, Offset 479577, Confidence: 1
+Seq 1581, Address 23548255 [NEW OFFSET] Region 22, Offset 479583, Confidence: 1
+Seq 1583, Address 20563300 MIS-PREDICTION (REUSE): Region 19, Offset 640356
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 1584, Address 23533249 MIS-PREDICTION (REUSE): Region 22, Offset 464577
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 1585, Address 20563299 MIS-PREDICTION (REUSE): Region 19, Offset 640355
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 1586, Address 25603731 [NEW OFFSET] Region 24, Offset 437907, Confidence: 0.729
+Seq 1587, Address 26467264 [NEW OFFSET] Region 25, Offset 252864, Confidence: 0.9
+Seq 1589, Address 25954239 [NEW OFFSET] Region 24, Offset 788415, Confidence: 0.729
+Seq 1591, Address 17098042 [NEW OFFSET] Region 16, Offset 320826, Confidence: 0.729
+Seq 1594, Address 24602562 [NEW OFFSET] Region 23, Offset 485314, Confidence: 0.81
+Seq 1595, Address 25594469 [NEW OFFSET] Region 24, Offset 428645, Confidence: 0.729
+Seq 1596, Address 24923932 [NEW OFFSET] Region 23, Offset 806684, Confidence: 0.81
+Seq 1598, Address 26826725 [NEW OFFSET] Region 25, Offset 612325, Confidence: 0.9
+Seq 1599, Address 25973836 [NEW OFFSET] Region 24, Offset 808012, Confidence: 0.729
+Seq 1601, Address 26550444 [NEW OFFSET] Region 25, Offset 336044, Confidence: 0.9
+Seq 1603, Address 24822795 [NEW OFFSET] Region 23, Offset 705547, Confidence: 0.81
+Seq 1605, Address 17367890 [NEW OFFSET] Region 16, Offset 590674, Confidence: 0.729
+Seq 1607, Address 17365012 [NEW OFFSET] Region 16, Offset 587796, Confidence: 0.729
+Seq 1608, Address 17365009 [NEW OFFSET] Region 16, Offset 587793, Confidence: 0.729
+Seq 1609, Address 25604735 [NEW OFFSET] Region 24, Offset 438911, Confidence: 0.729
+Seq 1610, Address 25679077 [NEW OFFSET] Region 24, Offset 513253, Confidence: 0.729
+Seq 1611, Address 14567232 [NEW OFFSET] Region 13, Offset 935744, Confidence: 1
+Seq 1612, Address 24598841 [NEW OFFSET] Region 23, Offset 481593, Confidence: 0.81
+Seq 1613, Address 14566196 [NEW OFFSET] Region 13, Offset 934708, Confidence: 1
+Seq 1614, Address 14566193 [NEW OFFSET] Region 13, Offset 934705, Confidence: 1
+Seq 1618, Address 25599895 [NEW OFFSET] Region 24, Offset 434071, Confidence: 0.729
+Seq 1623, Address 10901209 [NEW OFFSET] Region 10, Offset 415449, Confidence: 0.729
+Seq 1624, Address 8879796 [NEW OFFSET] Region 8, Offset 491188, Confidence: 0.9
+Seq 1626, Address 17218621 [NEW OFFSET] Region 16, Offset 441405, Confidence: 0.729
+Seq 1627, Address 10890996 [NEW OFFSET] Region 10, Offset 405236, Confidence: 0.729
+Seq 1628, Address 8877556 [NEW OFFSET] Region 8, Offset 488948, Confidence: 0.9
+Seq 1630, Address 8877554 [NEW OFFSET] Region 8, Offset 488946, Confidence: 0.9
+Seq 1631, Address 10890994 [NEW OFFSET] Region 10, Offset 405234, Confidence: 0.729
+Seq 1632, Address 17217043 [NEW OFFSET] Region 16, Offset 439827, Confidence: 0.729
+Seq 1634, Address 17217041 [NEW OFFSET] Region 16, Offset 439825, Confidence: 0.729
+Seq 1635, Address 25600078 [NEW OFFSET] Region 24, Offset 434254, Confidence: 0.729
+Seq 1636, Address 2392666 [NEW OFFSET] Region 2, Offset 295514, Confidence: 0.81
+Seq 1637, Address 2379363 [NEW OFFSET] Region 2, Offset 282211, Confidence: 0.81
+Seq 1639, Address 2379362 [NEW OFFSET] Region 2, Offset 282210, Confidence: 0.81
+Seq 1641, Address 20564283 [NEW OFFSET] Region 19, Offset 641339, Confidence: 0.729
+Seq 1643, Address 23556941 [NEW OFFSET] Region 22, Offset 488269, Confidence: 0.9
+Seq 1644, Address 20563300 MIS-PREDICTION (REUSE): Region 19, Offset 640356
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 1645, Address 14645748 MIS-PREDICTION (REUSE): Region 13, Offset 1014260
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 1646, Address 20563297 [NEW OFFSET] Region 19, Offset 640353, Confidence: 0.6561
+Seq 1647, Address 23609773 [NEW OFFSET] Region 22, Offset 541101, Confidence: 0.9
+Seq 1648, Address 20622027 [NEW OFFSET] Region 19, Offset 699083, Confidence: 0.6561
+Seq 1649, Address 20622027 MIS-PREDICTION (REUSE): Region 19, Offset 699083
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 1652, Address 25969342 [NEW OFFSET] Region 24, Offset 803518, Confidence: 0.729
+Seq 1653, Address 24594621 [NEW OFFSET] Region 23, Offset 477373, Confidence: 0.81
+Seq 1654, Address 15627621 [NEW OFFSET] Region 14, Offset 947557, Confidence: 1
+Seq 1655, Address 16804256 [NEW OFFSET] Region 16, Offset 27040, Confidence: 0.729
+Seq 1657, Address 15620548 [NEW OFFSET] Region 14, Offset 940484, Confidence: 1
+Seq 1658, Address 16793652 [NEW OFFSET] Region 16, Offset 16436, Confidence: 0.729
+Seq 1660, Address 16793649 [NEW OFFSET] Region 16, Offset 16433, Confidence: 0.729
+Seq 1663, Address 15620546 [NEW OFFSET] Region 14, Offset 940482, Confidence: 1
+Seq 1667, Address 23168744 [NEW OFFSET] Region 22, Offset 100072, Confidence: 0.9
+Seq 1668, Address 23292325 [NEW OFFSET] Region 22, Offset 223653, Confidence: 0.9
+Seq 1672, Address 25231341 [NEW OFFSET] Region 24, Offset 65517, Confidence: 0.729
+Seq 1674, Address 24697978 [NEW OFFSET] Region 23, Offset 580730, Confidence: 0.81
+Seq 1675, Address 24691172 [NEW OFFSET] Region 23, Offset 573924, Confidence: 0.81
+Seq 1676, Address 24691170 [NEW OFFSET] Region 23, Offset 573922, Confidence: 0.81
+Seq 1682, Address 25770858 [NEW OFFSET] Region 24, Offset 605034, Confidence: 0.729
+Seq 1683, Address 25934898 [NEW OFFSET] Region 24, Offset 769074, Confidence: 0.729
+Seq 1684, Address 24594593 [NEW OFFSET] Region 23, Offset 477345, Confidence: 0.81
+Seq 1685, Address 24827229 [NEW OFFSET] Region 23, Offset 709981, Confidence: 0.81
+Seq 1686, Address 25604930 [NEW OFFSET] Region 24, Offset 439106, Confidence: 0.729
+Seq 1687, Address 25607279 [NEW OFFSET] Region 24, Offset 441455, Confidence: 0.729
+Seq 1688, Address 25629854 [NEW OFFSET] Region 24, Offset 464030, Confidence: 0.729
+Seq 1690, Address 25367943 [NEW OFFSET] Region 24, Offset 202119, Confidence: 0.729
+Seq 1691, Address 25671066 [NEW OFFSET] Region 24, Offset 505242, Confidence: 0.729
+Seq 1692, Address 7145376 [NEW OFFSET] Region 6, Offset 853920, Confidence: 1
+Seq 1693, Address 25595449 [NEW OFFSET] Region 24, Offset 429625, Confidence: 0.729
+Seq 1695, Address 7145388 [NEW OFFSET] Region 6, Offset 853932, Confidence: 1
+Seq 1697, Address 25976954 [NEW OFFSET] Region 24, Offset 811130, Confidence: 0.729
+Seq 1700, Address 24598857 [NEW OFFSET] Region 23, Offset 481609, Confidence: 0.81
+Seq 1704, Address 25675748 [NEW OFFSET] Region 24, Offset 509924, Confidence: 0.729
+Seq 1709, Address 13910712 [NEW OFFSET] Region 13, Offset 279224, Confidence: 0.9
+Seq 1711, Address 13895971 [NEW OFFSET] Region 13, Offset 264483, Confidence: 0.9
+Seq 1712, Address 13895970 [NEW OFFSET] Region 13, Offset 264482, Confidence: 0.9
+Seq 1719, Address 26604813 [NEW OFFSET] Region 25, Offset 390413, Confidence: 0.9
+Seq 1720, Address 25670598 [NEW OFFSET] Region 24, Offset 504774, Confidence: 0.729
+Seq 1729, Address 25608267 [NEW OFFSET] Region 24, Offset 442443, Confidence: 0.729
+Seq 1731, Address 25967349 [NEW OFFSET] Region 24, Offset 801525, Confidence: 0.729
+Seq 1732, Address 2836904 [NEW OFFSET] Region 2, Offset 739752, Confidence: 0.81
+Seq 1737, Address 25953458 [NEW OFFSET] Region 24, Offset 787634, Confidence: 0.729
+Seq 1750, Address 2789319 [NEW OFFSET] Region 2, Offset 692167, Confidence: 0.81
+Seq 1757, Address 25630485 [NEW OFFSET] Region 24, Offset 464661, Confidence: 0.729
+Seq 1758, Address 25675734 [NEW OFFSET] Region 24, Offset 509910, Confidence: 0.729
+Seq 1759, Address 25627872 [NEW OFFSET] Region 24, Offset 462048, Confidence: 0.729
+Seq 1760, Address 25602840 [NEW OFFSET] Region 24, Offset 437016, Confidence: 0.729
+Seq 1761, Address 24598644 [NEW OFFSET] Region 23, Offset 481396, Confidence: 0.81
+Seq 1762, Address 25603750 [NEW OFFSET] Region 24, Offset 437926, Confidence: 0.729
+Seq 1763, Address 25932277 [NEW OFFSET] Region 24, Offset 766453, Confidence: 0.729
+Seq 1764, Address 25670801 [NEW OFFSET] Region 24, Offset 504977, Confidence: 0.729
+Seq 1765, Address 26640278 [NEW OFFSET] Region 25, Offset 425878, Confidence: 0.9
+Seq 1772, Address 26088997 [NEW OFFSET] Region 24, Offset 923173, Confidence: 0.729
+Seq 1778, Address 15070348 [NEW OFFSET] Region 14, Offset 390284, Confidence: 1
+Seq 1785, Address 25966188 [NEW OFFSET] Region 24, Offset 800364, Confidence: 0.729
+Seq 1786, Address 25981636 [NEW OFFSET] Region 24, Offset 815812, Confidence: 0.729
+Seq 1787, Address 2188237 [NEW OFFSET] Region 2, Offset 91085, Confidence: 0.81
+Seq 1789, Address 25683158 [NEW OFFSET] Region 24, Offset 517334, Confidence: 0.729
+Seq 1790, Address 26839608 [NEW OFFSET] Region 25, Offset 625208, Confidence: 0.9
+Seq 1791, Address 25917402 [NEW OFFSET] Region 24, Offset 751578, Confidence: 0.729
+Seq 1792, Address 25683133 [NEW OFFSET] Region 24, Offset 517309, Confidence: 0.729
+Seq 1793, Address 25683137 [NEW OFFSET] Region 24, Offset 517313, Confidence: 0.729
+Seq 1794, Address 25596330 [NEW OFFSET] Region 24, Offset 430506, Confidence: 0.729
+Seq 1796, Address 26825521 [NEW OFFSET] Region 25, Offset 611121, Confidence: 0.9
+Seq 1798, Address 6481055 [NEW OFFSET] Region 6, Offset 189599, Confidence: 1
+Seq 1799, Address 25770605 [NEW OFFSET] Region 24, Offset 604781, Confidence: 0.729
+Seq 1800, Address 26016610 [NEW OFFSET] Region 24, Offset 850786, Confidence: 0.729
+Seq 1801, Address 25967770 [NEW OFFSET] Region 24, Offset 801946, Confidence: 0.729
+Seq 1802, Address 25967400 [NEW OFFSET] Region 24, Offset 801576, Confidence: 0.729
+Seq 1803, Address 24823499 [NEW OFFSET] Region 23, Offset 706251, Confidence: 0.81
+Seq 1805, Address 25604552 [NEW OFFSET] Region 24, Offset 438728, Confidence: 0.729
+Seq 1806, Address 25589132 [NEW OFFSET] Region 24, Offset 423308, Confidence: 0.729
+Seq 1807, Address 25888059 [NEW OFFSET] Region 24, Offset 722235, Confidence: 0.729
+Seq 1810, Address 25967433 [NEW OFFSET] Region 24, Offset 801609, Confidence: 0.729
+Seq 1815, Address 25966179 [NEW OFFSET] Region 24, Offset 800355, Confidence: 0.729
+Seq 1821, Address 2372497 [NEW OFFSET] Region 2, Offset 275345, Confidence: 0.81
+Seq 1823, Address 25981677 [NEW OFFSET] Region 24, Offset 815853, Confidence: 0.729
+Seq 1828, Address 17798080 [NEW OFFSET] Region 16, Offset 1020864, Confidence: 0.729
+Seq 1829, Address 17798083 [NEW OFFSET] Region 16, Offset 1020867, Confidence: 0.729
+Seq 1831, Address 2379182 [NEW OFFSET] Region 2, Offset 282030, Confidence: 0.81
+Seq 1833, Address 2157404 [NEW OFFSET] Region 2, Offset 60252, Confidence: 0.81
+Seq 1835, Address 2767489 [NEW OFFSET] Region 2, Offset 670337, Confidence: 0.81
+Seq 1836, Address 2582230 [NEW OFFSET] Region 2, Offset 485078, Confidence: 0.81
+Seq 1837, Address 25980474 [NEW OFFSET] Region 24, Offset 814650, Confidence: 0.729
+Seq 1844, Address 26835466 [NEW OFFSET] Region 25, Offset 621066, Confidence: 0.9
+Seq 1847, Address 26436496 [NEW OFFSET] Region 25, Offset 222096, Confidence: 0.9
+Seq 1850, Address 17798084 [NEW OFFSET] Region 16, Offset 1020868, Confidence: 0.729
+Seq 1851, Address 17788931 [NEW OFFSET] Region 16, Offset 1011715, Confidence: 0.729
+Seq 1852, Address 17788929 [NEW OFFSET] Region 16, Offset 1011713, Confidence: 0.729
+Seq 1857, Address 24569705 [NEW OFFSET] Region 23, Offset 452457, Confidence: 0.81
+Seq 1858, Address 6388195 [NEW OFFSET] Region 6, Offset 96739, Confidence: 1
+Seq 1859, Address 6388211 [NEW OFFSET] Region 6, Offset 96755, Confidence: 1
+Seq 1860, Address 6388227 [NEW OFFSET] Region 6, Offset 96771, Confidence: 1
+Seq 1861, Address 6388243 [NEW OFFSET] Region 6, Offset 96787, Confidence: 1
+Seq 1862, Address 6388259 [NEW OFFSET] Region 6, Offset 96803, Confidence: 1
+Seq 1863, Address 6388275 [NEW OFFSET] Region 6, Offset 96819, Confidence: 1
+Seq 1864, Address 6388291 [NEW OFFSET] Region 6, Offset 96835, Confidence: 1
+Seq 1866, Address 25674922 [NEW OFFSET] Region 24, Offset 509098, Confidence: 0.729
+Seq 1870, Address 25502188 [NEW OFFSET] Region 24, Offset 336364, Confidence: 0.729
+Seq 1871, Address 25605789 [NEW OFFSET] Region 24, Offset 439965, Confidence: 0.729
+Seq 1872, Address 25684825 [NEW OFFSET] Region 24, Offset 519001, Confidence: 0.729
+Seq 1873, Address 6483730 [NEW OFFSET] Region 6, Offset 192274, Confidence: 1
+Seq 1882, Address 25944817 [NEW OFFSET] Region 24, Offset 778993, Confidence: 0.729
+Seq 1883, Address 2895896 [NEW OFFSET] Region 2, Offset 798744, Confidence: 0.81
+Seq 1887, Address 25945096 [NEW OFFSET] Region 24, Offset 779272, Confidence: 0.729
+Seq 1888, Address 25978451 [NEW OFFSET] Region 24, Offset 812627, Confidence: 0.729
+Seq 1889, Address 25628682 [NEW OFFSET] Region 24, Offset 462858, Confidence: 0.729
+Seq 1890, Address 25399435 [NEW OFFSET] Region 24, Offset 233611, Confidence: 0.729
+Seq 1891, Address 25399451 [NEW OFFSET] Region 24, Offset 233627, Confidence: 0.729
+Seq 1892, Address 25399467 [NEW OFFSET] Region 24, Offset 233643, Confidence: 0.729
+Seq 1893, Address 25399483 [NEW OFFSET] Region 24, Offset 233659, Confidence: 0.729
+Seq 1894, Address 25399499 [NEW OFFSET] Region 24, Offset 233675, Confidence: 0.729
+Seq 1895, Address 25399515 [NEW OFFSET] Region 24, Offset 233691, Confidence: 0.729
+Seq 1896, Address 25399531 [NEW OFFSET] Region 24, Offset 233707, Confidence: 0.729
+Seq 1898, Address 24484704 [NEW OFFSET] Region 23, Offset 367456, Confidence: 0.81
+Seq 1900, Address 2788834 [NEW OFFSET] Region 2, Offset 691682, Confidence: 0.81
+Seq 1902, Address 25978771 [NEW OFFSET] Region 24, Offset 812947, Confidence: 0.729
+Seq 1910, Address 26729144 [NEW OFFSET] Region 25, Offset 514744, Confidence: 0.9
+Seq 1911, Address 23114644 [NEW OFFSET] Region 22, Offset 45972, Confidence: 0.9
+Seq 1912, Address 26084593 [NEW OFFSET] Region 24, Offset 918769, Confidence: 0.729
+Seq 1913, Address 23114643 MIS-PREDICTION (REUSE): Region 22, Offset 45971
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 1915, Address 26084594 [NEW OFFSET] Region 24, Offset 918770, Confidence: 0.729
+Seq 1916, Address 2380117 [NEW OFFSET] Region 2, Offset 282965, Confidence: 0.81
+Seq 1917, Address 12702871 [NEW OFFSET] Region 12, Offset 119959, Confidence: 0.6561
+Seq 1918, Address 12702883 [NEW OFFSET] Region 12, Offset 119971, Confidence: 0.6561
+Seq 1919, Address 23119598 [NEW OFFSET] Region 22, Offset 50926, Confidence: 0.81
+Seq 1920, Address 23114644 MIS-PREDICTION (REUSE): Region 22, Offset 45972
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 1922, Address 26084593 MIS-PREDICTION (REUSE): Region 24, Offset 918769
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 1923, Address 23114643 MIS-PREDICTION (REUSE): Region 22, Offset 45971
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 1941, Address 25790740 [NEW OFFSET] Region 24, Offset 624916, Confidence: 0.6561
+Seq 1943, Address 25967337 [NEW OFFSET] Region 24, Offset 801513, Confidence: 0.6561
+Seq 1944, Address 25590090 [NEW OFFSET] Region 24, Offset 424266, Confidence: 0.6561
+Seq 1945, Address 25977883 [NEW OFFSET] Region 24, Offset 812059, Confidence: 0.6561
+Seq 1947, Address 25954701 [NEW OFFSET] Region 24, Offset 788877, Confidence: 0.6561
+Seq 1949, Address 24602557 [NEW OFFSET] Region 23, Offset 485309, Confidence: 0.81
+Seq 1950, Address 2928919 [NEW OFFSET] Region 2, Offset 831767, Confidence: 0.81
+Seq 1951, Address 2917668 [NEW OFFSET] Region 2, Offset 820516, Confidence: 0.81
+Seq 1953, Address 2917684 [NEW OFFSET] Region 2, Offset 820532, Confidence: 0.81
+Seq 1954, Address 2917700 [NEW OFFSET] Region 2, Offset 820548, Confidence: 0.81
+Seq 1955, Address 2917716 [NEW OFFSET] Region 2, Offset 820564, Confidence: 0.81
+Seq 1957, Address 25967388 [NEW OFFSET] Region 24, Offset 801564, Confidence: 0.6561
+Seq 1958, Address 6363062 [NEW OFFSET] Region 6, Offset 71606, Confidence: 1
+Seq 1960, Address 25931482 [NEW OFFSET] Region 24, Offset 765658, Confidence: 0.6561
+Seq 1961, Address 25967259 [NEW OFFSET] Region 24, Offset 801435, Confidence: 0.6561
+Seq 1962, Address 25976607 [NEW OFFSET] Region 24, Offset 810783, Confidence: 0.6561
+Seq 1963, Address 24827148 [NEW OFFSET] Region 23, Offset 709900, Confidence: 0.81
+Seq 1964, Address 25589104 [NEW OFFSET] Region 24, Offset 423280, Confidence: 0.6561
+Seq 1967, Address 25982940 [NEW OFFSET] Region 24, Offset 817116, Confidence: 0.6561
+Seq 1969, Address 25792290 [NEW OFFSET] Region 24, Offset 626466, Confidence: 0.6561
+Seq 1970, Address 25931246 [NEW OFFSET] Region 24, Offset 765422, Confidence: 0.6561
+Seq 1971, Address 25629861 [NEW OFFSET] Region 24, Offset 464037, Confidence: 0.6561
+Seq 1972, Address 3137514 [NEW OFFSET] Region 2, Offset 1040362, Confidence: 0.81
+Seq 1973, Address 25671061 [NEW OFFSET] Region 24, Offset 505237, Confidence: 0.6561
+Seq 1974, Address 22374277 [NEW OFFSET] Region 21, Offset 354181, Confidence: 0.9
+Seq 1975, Address 25955327 [NEW OFFSET] Region 24, Offset 789503, Confidence: 0.6561
+Seq 1976, Address 25982925 [NEW OFFSET] Region 24, Offset 817101, Confidence: 0.6561
+Seq 1977, Address 24594600 [NEW OFFSET] Region 23, Offset 477352, Confidence: 0.81
+Seq 1978, Address 25683248 [NEW OFFSET] Region 24, Offset 517424, Confidence: 0.6561
+Seq 1979, Address 24335267 [NEW OFFSET] Region 23, Offset 218019, Confidence: 0.81
+Seq 1980, Address 26603583 [NEW OFFSET] Region 25, Offset 389183, Confidence: 0.9
+Seq 1981, Address 25532883 [NEW OFFSET] Region 24, Offset 367059, Confidence: 0.6561
+Seq 1982, Address 25982685 [NEW OFFSET] Region 24, Offset 816861, Confidence: 0.6561
+Seq 1984, Address 24194755 [NEW OFFSET] Region 23, Offset 77507, Confidence: 0.81
+Seq 1986, Address 24213555 [NEW OFFSET] Region 23, Offset 96307, Confidence: 0.81
+Seq 1987, Address 25973996 [NEW OFFSET] Region 24, Offset 808172, Confidence: 0.6561
+Seq 1988, Address 26028979 [NEW OFFSET] Region 24, Offset 863155, Confidence: 0.6561
+Seq 1989, Address 26028993 [NEW OFFSET] Region 24, Offset 863169, Confidence: 0.6561
+Seq 1990, Address 26123676 [NEW OFFSET] Region 24, Offset 957852, Confidence: 0.6561
+Seq 1991, Address 2249697 [NEW OFFSET] Region 2, Offset 152545, Confidence: 0.81
+Seq 1994, Address 16642733 [NEW OFFSET] Region 15, Offset 914093, Confidence: 0.9
+Seq 1995, Address 25976961 [NEW OFFSET] Region 24, Offset 811137, Confidence: 0.6561
+Seq 1996, Address 14550191 [NEW OFFSET] Region 13, Offset 918703, Confidence: 0.9
+Seq 1997, Address 6918330 [NEW OFFSET] Region 6, Offset 626874, Confidence: 1
+Seq 2002, Address 16642730 [NEW OFFSET] Region 15, Offset 914090, Confidence: 0.9
+Seq 2003, Address 16642729 [NEW OFFSET] Region 15, Offset 914089, Confidence: 0.9
+Seq 2004, Address 16642727 [NEW OFFSET] Region 15, Offset 914087, Confidence: 0.9
+Seq 2005, Address 24320753 [NEW OFFSET] Region 23, Offset 203505, Confidence: 0.81
+Seq 2006, Address 24316243 [NEW OFFSET] Region 23, Offset 198995, Confidence: 0.81
+Seq 2007, Address 24316242 [NEW OFFSET] Region 23, Offset 198994, Confidence: 0.81
+Seq 2008, Address 25770626 [NEW OFFSET] Region 24, Offset 604802, Confidence: 0.6561
+Seq 2015, Address 14177066 [NEW OFFSET] Region 13, Offset 545578, Confidence: 0.9
+Seq 2018, Address 25890750 [NEW OFFSET] Region 24, Offset 724926, Confidence: 0.6561
+Seq 2019, Address 25976949 [NEW OFFSET] Region 24, Offset 811125, Confidence: 0.6561
+Seq 2020, Address 26326430 [NEW OFFSET] Region 25, Offset 112030, Confidence: 0.9
+Seq 2025, Address 26638273 [NEW OFFSET] Region 25, Offset 423873, Confidence: 0.9
+Seq 2027, Address 26638563 [NEW OFFSET] Region 25, Offset 424163, Confidence: 0.9
+Seq 2028, Address 25966126 [NEW OFFSET] Region 24, Offset 800302, Confidence: 0.6561
+Seq 2029, Address 25976859 [NEW OFFSET] Region 24, Offset 811035, Confidence: 0.6561
+Seq 2030, Address 25771474 [NEW OFFSET] Region 24, Offset 605650, Confidence: 0.6561
+Seq 2031, Address 25933606 [NEW OFFSET] Region 24, Offset 767782, Confidence: 0.6561
+Seq 2032, Address 25678567 [NEW OFFSET] Region 24, Offset 512743, Confidence: 0.6561
+Seq 2033, Address 25603738 [NEW OFFSET] Region 24, Offset 437914, Confidence: 0.6561
+Seq 2035, Address 24569243 [NEW OFFSET] Region 23, Offset 451995, Confidence: 0.81
+Seq 2036, Address 25670808 [NEW OFFSET] Region 24, Offset 504984, Confidence: 0.6561
+Seq 2037, Address 2454647 [NEW OFFSET] Region 2, Offset 357495, Confidence: 0.81
+Seq 2038, Address 2454663 [NEW OFFSET] Region 2, Offset 357511, Confidence: 0.81
+Seq 2039, Address 2454679 [NEW OFFSET] Region 2, Offset 357527, Confidence: 0.81
+Seq 2041, Address 2454707 [NEW OFFSET] Region 2, Offset 357555, Confidence: 0.81
+Seq 2042, Address 2454695 [NEW OFFSET] Region 2, Offset 357543, Confidence: 0.81
+Seq 2043, Address 25780880 [NEW OFFSET] Region 24, Offset 615056, Confidence: 0.6561
+Seq 2044, Address 24594588 [NEW OFFSET] Region 23, Offset 477340, Confidence: 0.81
+Seq 2045, Address 25790255 [NEW OFFSET] Region 24, Offset 624431, Confidence: 0.6561
+Seq 2046, Address 26779667 [NEW OFFSET] Region 25, Offset 565267, Confidence: 0.9
+Seq 2047, Address 25932244 [NEW OFFSET] Region 24, Offset 766420, Confidence: 0.6561
+Seq 2048, Address 2771976 [NEW OFFSET] Region 2, Offset 674824, Confidence: 0.81
+Seq 2050, Address 25944086 [NEW OFFSET] Region 24, Offset 778262, Confidence: 0.6561
+Seq 2051, Address 25589098 [NEW OFFSET] Region 24, Offset 423274, Confidence: 0.6561
+Seq 2052, Address 24830068 [NEW OFFSET] Region 23, Offset 712820, Confidence: 0.81
+Seq 2053, Address 25604730 [NEW OFFSET] Region 24, Offset 438906, Confidence: 0.6561
+Seq 2054, Address 25969330 [NEW OFFSET] Region 24, Offset 803506, Confidence: 0.6561
+Seq 2056, Address 22111064 [NEW OFFSET] Region 21, Offset 90968, Confidence: 0.9
+Seq 2057, Address 25629614 [NEW OFFSET] Region 24, Offset 463790, Confidence: 0.6561
+Seq 2058, Address 25771047 [NEW OFFSET] Region 24, Offset 605223, Confidence: 0.6561
+Seq 2059, Address 17373147 [NEW OFFSET] Region 16, Offset 595931, Confidence: 0.729
+Seq 2061, Address 25965678 [NEW OFFSET] Region 24, Offset 799854, Confidence: 0.6561
+Seq 2062, Address 26826079 [NEW OFFSET] Region 25, Offset 611679, Confidence: 0.9
+Seq 2065, Address 26768179 [NEW OFFSET] Region 25, Offset 553779, Confidence: 0.9
+Seq 2066, Address 2523809 [NEW OFFSET] Region 2, Offset 426657, Confidence: 0.81
+Seq 2067, Address 2523810 [NEW OFFSET] Region 2, Offset 426658, Confidence: 0.81
+Seq 2068, Address 2523810 MIS-PREDICTION (REUSE): Region 2, Offset 426658
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 2069, Address 25770592 [NEW OFFSET] Region 24, Offset 604768, Confidence: 0.6561
+Seq 2070, Address 2523811 [NEW OFFSET] Region 2, Offset 426659, Confidence: 0.729
+Seq 2071, Address 25603703 [NEW OFFSET] Region 24, Offset 437879, Confidence: 0.6561
+Seq 2072, Address 2829947 [NEW OFFSET] Region 2, Offset 732795, Confidence: 0.729
+Seq 2073, Address 2523813 [NEW OFFSET] Region 2, Offset 426661, Confidence: 0.729
+Seq 2074, Address 2523814 [NEW OFFSET] Region 2, Offset 426662, Confidence: 0.729
+Seq 2075, Address 2523815 [NEW OFFSET] Region 2, Offset 426663, Confidence: 0.729
+Seq 2076, Address 2523816 [NEW OFFSET] Region 2, Offset 426664, Confidence: 0.729
+Seq 2077, Address 2523817 [NEW OFFSET] Region 2, Offset 426665, Confidence: 0.729
+Seq 2078, Address 2523818 [NEW OFFSET] Region 2, Offset 426666, Confidence: 0.729
+Seq 2079, Address 25977614 [NEW OFFSET] Region 24, Offset 811790, Confidence: 0.6561
+Seq 2080, Address 2523821 [NEW OFFSET] Region 2, Offset 426669, Confidence: 0.729
+Seq 2081, Address 2523822 [NEW OFFSET] Region 2, Offset 426670, Confidence: 0.729
+Seq 2082, Address 2523823 [NEW OFFSET] Region 2, Offset 426671, Confidence: 0.729
+Seq 2083, Address 2523824 [NEW OFFSET] Region 2, Offset 426672, Confidence: 0.729
+Seq 2084, Address 2523825 [NEW OFFSET] Region 2, Offset 426673, Confidence: 0.729
+Seq 2085, Address 2523827 [NEW OFFSET] Region 2, Offset 426675, Confidence: 0.729
+Seq 2086, Address 2523828 [NEW OFFSET] Region 2, Offset 426676, Confidence: 0.729
+Seq 2087, Address 2523829 [NEW OFFSET] Region 2, Offset 426677, Confidence: 0.729
+Seq 2088, Address 2523830 [NEW OFFSET] Region 2, Offset 426678, Confidence: 0.729
+Seq 2089, Address 2523831 [NEW OFFSET] Region 2, Offset 426679, Confidence: 0.729
+Seq 2090, Address 2523832 [NEW OFFSET] Region 2, Offset 426680, Confidence: 0.729
+Seq 2091, Address 25917313 [NEW OFFSET] Region 24, Offset 751489, Confidence: 0.6561
+Seq 2092, Address 2523833 [NEW OFFSET] Region 2, Offset 426681, Confidence: 0.729
+Seq 2093, Address 2523834 [NEW OFFSET] Region 2, Offset 426682, Confidence: 0.729
+Seq 2094, Address 2523835 [NEW OFFSET] Region 2, Offset 426683, Confidence: 0.729
+Seq 2095, Address 2523836 [NEW OFFSET] Region 2, Offset 426684, Confidence: 0.729
+Seq 2096, Address 2523838 [NEW OFFSET] Region 2, Offset 426686, Confidence: 0.729
+Seq 2097, Address 2523841 [NEW OFFSET] Region 2, Offset 426689, Confidence: 0.729
+Seq 2098, Address 2523842 [NEW OFFSET] Region 2, Offset 426690, Confidence: 0.729
+Seq 2099, Address 25890784 [NEW OFFSET] Region 24, Offset 724960, Confidence: 0.6561
+Seq 2100, Address 2523843 [NEW OFFSET] Region 2, Offset 426691, Confidence: 0.729
+Seq 2101, Address 2523845 [NEW OFFSET] Region 2, Offset 426693, Confidence: 0.729
+Seq 2102, Address 25934488 [NEW OFFSET] Region 24, Offset 768664, Confidence: 0.6561
+Seq 2103, Address 24194756 MIS-PREDICTION (REUSE): Region 23, Offset 77508
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 2104, Address 2525294 [NEW OFFSET] Region 2, Offset 428142, Confidence: 0.729
+Seq 2105, Address 24194755 MIS-PREDICTION (REUSE): Region 23, Offset 77507
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 2106, Address 2525295 [NEW OFFSET] Region 2, Offset 428143, Confidence: 0.729
+Seq 2107, Address 24447781 [NEW OFFSET] Region 23, Offset 330533, Confidence: 0.6561
+Seq 2121, Address 7028270 [NEW OFFSET] Region 6, Offset 736814, Confidence: 1
+Seq 2122, Address 7028310 [NEW OFFSET] Region 6, Offset 736854, Confidence: 1
+Seq 2123, Address 9025307 [NEW OFFSET] Region 8, Offset 636699, Confidence: 0.9
+Seq 2124, Address 9025331 [NEW OFFSET] Region 8, Offset 636723, Confidence: 0.9
+Seq 2125, Address 9025347 [NEW OFFSET] Region 8, Offset 636739, Confidence: 0.9
+Seq 2126, Address 9025379 [NEW OFFSET] Region 8, Offset 636771, Confidence: 0.9
+Seq 2127, Address 9025423 [NEW OFFSET] Region 8, Offset 636815, Confidence: 0.9
+Seq 2129, Address 9025333 [NEW OFFSET] Region 8, Offset 636725, Confidence: 0.9
+Seq 2130, Address 9025383 [NEW OFFSET] Region 8, Offset 636775, Confidence: 0.9
+Seq 2131, Address 9025425 [NEW OFFSET] Region 8, Offset 636817, Confidence: 0.9
+Seq 2132, Address 8981776 [NEW OFFSET] Region 8, Offset 593168, Confidence: 0.9
+Seq 2133, Address 12662275 [NEW OFFSET] Region 12, Offset 79363, Confidence: 0.6561
+Seq 2134, Address 24196990 [NEW OFFSET] Region 23, Offset 79742, Confidence: 0.6561
+Seq 2136, Address 25670795 [NEW OFFSET] Region 24, Offset 504971, Confidence: 0.6561
+Seq 2137, Address 24194756 MIS-PREDICTION (REUSE): Region 23, Offset 77508
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 2138, Address 2525294 MIS-PREDICTION (REUSE): Region 2, Offset 428142
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 2139, Address 24194755 MIS-PREDICTION (REUSE): Region 23, Offset 77507
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 2142, Address 25771034 [NEW OFFSET] Region 24, Offset 605210, Confidence: 0.6561
+Seq 2144, Address 25790724 [NEW OFFSET] Region 24, Offset 624900, Confidence: 0.6561
+Seq 2148, Address 13889027 [NEW OFFSET] Region 13, Offset 257539, Confidence: 0.9
+Seq 2157, Address 25402596 [NEW OFFSET] Region 24, Offset 236772, Confidence: 0.6561
+Seq 2158, Address 12339989 [NEW OFFSET] Region 11, Offset 805653, Confidence: 0.81
+Seq 2160, Address 12339990 [NEW OFFSET] Region 11, Offset 805654, Confidence: 0.81
+Seq 2161, Address 15922749 [NEW OFFSET] Region 15, Offset 194109, Confidence: 0.9
+Seq 2162, Address 15922761 [NEW OFFSET] Region 15, Offset 194121, Confidence: 0.9
+Seq 2164, Address 12339989 MIS-PREDICTION (REUSE): Region 11, Offset 805653
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 2166, Address 25678595 [NEW OFFSET] Region 24, Offset 512771, Confidence: 0.6561
+Seq 2167, Address 25977895 [NEW OFFSET] Region 24, Offset 812071, Confidence: 0.6561
+Seq 2168, Address 2300559 [NEW OFFSET] Region 2, Offset 203407, Confidence: 0.6561
+Seq 2169, Address 2284387 [NEW OFFSET] Region 2, Offset 187235, Confidence: 0.6561
+Seq 2170, Address 3123404 [NEW OFFSET] Region 2, Offset 1026252, Confidence: 0.6561
+Seq 2171, Address 3123404 MIS-PREDICTION (REUSE): Region 2, Offset 1026252
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 2179, Address 25595431 [NEW OFFSET] Region 24, Offset 429607, Confidence: 0.6561
+Seq 2180, Address 26169671 [NEW OFFSET] Region 24, Offset 1003847, Confidence: 0.6561
+Seq 2181, Address 2284387 MIS-PREDICTION (REUSE): Region 2, Offset 187235
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 2186, Address 6369335 [NEW OFFSET] Region 6, Offset 77879, Confidence: 1
+Seq 2188, Address 25596612 [NEW OFFSET] Region 24, Offset 430788, Confidence: 0.6561
+Seq 2196, Address 10569756 [NEW OFFSET] Region 10, Offset 83996, Confidence: 0.729
+Seq 2197, Address 26321604 [NEW OFFSET] Region 25, Offset 107204, Confidence: 0.9
+Seq 2198, Address 14645125 [NEW OFFSET] Region 13, Offset 1013637, Confidence: 0.9
+Seq 2199, Address 10501239 [NEW OFFSET] Region 10, Offset 15479, Confidence: 0.729
+Seq 2200, Address 25603275 [NEW OFFSET] Region 24, Offset 437451, Confidence: 0.6561
+Seq 2207, Address 26294178 [NEW OFFSET] Region 25, Offset 79778, Confidence: 0.9
+Seq 2224, Address 6697313 [NEW OFFSET] Region 6, Offset 405857, Confidence: 1
+Seq 2225, Address 6695358 [NEW OFFSET] Region 6, Offset 403902, Confidence: 1
+Seq 2226, Address 6697247 [NEW OFFSET] Region 6, Offset 405791, Confidence: 1
+Seq 2249, Address 26511626 [NEW OFFSET] Region 25, Offset 297226, Confidence: 0.9
+Seq 2288, Address 24715283 MIS-PREDICTION (REUSE): Region 23, Offset 598035
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 2325, Address 24715283 MIS-PREDICTION (REUSE): Region 23, Offset 598035
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 2326, Address 25606201 [NEW OFFSET] Region 24, Offset 440377, Confidence: 0.6561
+Seq 2329, Address 17770320 [NEW OFFSET] Region 16, Offset 993104, Confidence: 0.729
+Seq 2330, Address 17770328 [NEW OFFSET] Region 16, Offset 993112, Confidence: 0.729
+Seq 2333, Address 25629721 [NEW OFFSET] Region 24, Offset 463897, Confidence: 0.6561
+Seq 2350, Address 6638968 [NEW OFFSET] Region 6, Offset 347512, Confidence: 1
+Seq 2351, Address 6639253 [NEW OFFSET] Region 6, Offset 347797, Confidence: 1
+Seq 2352, Address 6639021 [NEW OFFSET] Region 6, Offset 347565, Confidence: 1
+Seq 2353, Address 6639203 [NEW OFFSET] Region 6, Offset 347747, Confidence: 1
+Seq 2354, Address 6638889 [NEW OFFSET] Region 6, Offset 347433, Confidence: 1
+Seq 2355, Address 6639143 [NEW OFFSET] Region 6, Offset 347687, Confidence: 1
+Seq 2356, Address 25831616 [NEW OFFSET] Region 24, Offset 665792, Confidence: 0.6561
+Seq 2357, Address 25629733 [NEW OFFSET] Region 24, Offset 463909, Confidence: 0.6561
+Seq 2359, Address 25606182 [NEW OFFSET] Region 24, Offset 440358, Confidence: 0.6561
+Seq 2373, Address 25448383 [NEW OFFSET] Region 24, Offset 282559, Confidence: 0.6561
+Seq 2378, Address 26313750 [NEW OFFSET] Region 25, Offset 99350, Confidence: 0.9
+Seq 2401, Address 2284387 MIS-PREDICTION (REUSE): Region 2, Offset 187235
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 2406, Address 3368388 MIS-PREDICTION (REUSE): Region 3, Offset 222660
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 3 declared LIVE due to 3 consecutive mispredictions.
+Seq 2407, Address 25897433 [NEW OFFSET] Region 24, Offset 731609, Confidence: 0.6561
+Seq 2409, Address 25896641 [NEW OFFSET] Region 24, Offset 730817, Confidence: 0.6561
+Seq 2417, Address 25895839 [NEW OFFSET] Region 24, Offset 730015, Confidence: 0.6561
+Seq 2418, Address 25895549 [NEW OFFSET] Region 24, Offset 729725, Confidence: 0.6561
+Seq 2422, Address 26372054 [NEW OFFSET] Region 25, Offset 157654, Confidence: 0.9
+Seq 2425, Address 25895440 [NEW OFFSET] Region 24, Offset 729616, Confidence: 0.6561
+Seq 2428, Address 25897439 [NEW OFFSET] Region 24, Offset 731615, Confidence: 0.6561
+Seq 2430, Address 25895710 [NEW OFFSET] Region 24, Offset 729886, Confidence: 0.6561
+Seq 2442, Address 25200467 [NEW OFFSET] Region 24, Offset 34643, Confidence: 0.6561
+Seq 2443, Address 26358073 [NEW OFFSET] Region 25, Offset 143673, Confidence: 0.9
+Seq 2445, Address 26413081 [NEW OFFSET] Region 25, Offset 198681, Confidence: 0.9
+Seq 2455, Address 26378206 [NEW OFFSET] Region 25, Offset 163806, Confidence: 0.9
+Seq 2456, Address 26835395 [NEW OFFSET] Region 25, Offset 620995, Confidence: 0.9
+Seq 2460, Address 25224112 [NEW OFFSET] Region 24, Offset 58288, Confidence: 0.6561
+Seq 2462, Address 25895519 [NEW OFFSET] Region 24, Offset 729695, Confidence: 0.6561
+Seq 2463, Address 25895688 [NEW OFFSET] Region 24, Offset 729864, Confidence: 0.6561
+Seq 2466, Address 26372043 [NEW OFFSET] Region 25, Offset 157643, Confidence: 0.9
+Seq 2471, Address 25896697 [NEW OFFSET] Region 24, Offset 730873, Confidence: 0.6561
+Seq 2473, Address 25897625 [NEW OFFSET] Region 24, Offset 731801, Confidence: 0.6561
+Seq 2474, Address 25897443 [NEW OFFSET] Region 24, Offset 731619, Confidence: 0.6561
+Seq 2497, Address 25568049 [NEW OFFSET] Region 24, Offset 402225, Confidence: 0.6561
+Seq 2499, Address 25195235 [NEW OFFSET] Region 24, Offset 29411, Confidence: 0.6561
+Seq 2502, Address 23138518 [NEW OFFSET] Region 22, Offset 69846, Confidence: 0.6561
+Seq 2503, Address 23996858 [NEW OFFSET] Region 22, Offset 928186, Confidence: 0.6561
+Seq 2505, Address 25426905 [NEW OFFSET] Region 24, Offset 261081, Confidence: 0.6561
+Seq 2507, Address 25426915 [NEW OFFSET] Region 24, Offset 261091, Confidence: 0.6561
+Seq 2512, Address 25216195 [NEW OFFSET] Region 24, Offset 50371, Confidence: 0.6561
+Seq 2515, Address 23654771 [NEW OFFSET] Region 22, Offset 586099, Confidence: 0.6561
+Seq 2516, Address 23648900 MIS-PREDICTION (REUSE): Region 22, Offset 580228
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 2517, Address 26460149 [NEW OFFSET] Region 25, Offset 245749, Confidence: 0.9
+Seq 2518, Address 26460149 MIS-PREDICTION (REUSE): Region 25, Offset 245749
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 2519, Address 26460153 [NEW OFFSET] Region 25, Offset 245753, Confidence: 0.81
+Seq 2520, Address 26460154 [NEW OFFSET] Region 25, Offset 245754, Confidence: 0.81
+Seq 2522, Address 26460155 [NEW OFFSET] Region 25, Offset 245755, Confidence: 0.81
+Seq 2523, Address 26460156 [NEW OFFSET] Region 25, Offset 245756, Confidence: 0.81
+Seq 2524, Address 23648899 MIS-PREDICTION (REUSE): Region 22, Offset 580227
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 2526, Address 23648900 MIS-PREDICTION (REUSE): Region 22, Offset 580228
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 2531, Address 23648899 MIS-PREDICTION (REUSE): Region 22, Offset 580227
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 2533, Address 23648900 MIS-PREDICTION (REUSE): Region 22, Offset 580228
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 2535, Address 25983646 [NEW OFFSET] Region 24, Offset 817822, Confidence: 0.6561
+Seq 2537, Address 25895983 [NEW OFFSET] Region 24, Offset 730159, Confidence: 0.6561
+Seq 2540, Address 25896185 [NEW OFFSET] Region 24, Offset 730361, Confidence: 0.6561
+Seq 2541, Address 25895917 [NEW OFFSET] Region 24, Offset 730093, Confidence: 0.6561
+Seq 2544, Address 25230382 [NEW OFFSET] Region 24, Offset 64558, Confidence: 0.6561
+Seq 2546, Address 25895249 [NEW OFFSET] Region 24, Offset 729425, Confidence: 0.6561
+Seq 2548, Address 25897642 [NEW OFFSET] Region 24, Offset 731818, Confidence: 0.6561
+Seq 2549, Address 25896815 [NEW OFFSET] Region 24, Offset 730991, Confidence: 0.6561
+Seq 2550, Address 25981444 [NEW OFFSET] Region 24, Offset 815620, Confidence: 0.6561
+Seq 2551, Address 25983656 [NEW OFFSET] Region 24, Offset 817832, Confidence: 0.6561
+Seq 2553, Address 25896702 [NEW OFFSET] Region 24, Offset 730878, Confidence: 0.6561
+Seq 2554, Address 25897629 [NEW OFFSET] Region 24, Offset 731805, Confidence: 0.6561
+Seq 2557, Address 25895514 [NEW OFFSET] Region 24, Offset 729690, Confidence: 0.6561
+Seq 2562, Address 25229956 [NEW OFFSET] Region 24, Offset 64132, Confidence: 0.6561
+Seq 2564, Address 25896657 [NEW OFFSET] Region 24, Offset 730833, Confidence: 0.6561
+Seq 2566, Address 25895992 [NEW OFFSET] Region 24, Offset 730168, Confidence: 0.6561
+Seq 2570, Address 25896769 [NEW OFFSET] Region 24, Offset 730945, Confidence: 0.6561
+Seq 2571, Address 25897483 [NEW OFFSET] Region 24, Offset 731659, Confidence: 0.6561
+Seq 2573, Address 25896443 [NEW OFFSET] Region 24, Offset 730619, Confidence: 0.6561
+Seq 2577, Address 25897488 [NEW OFFSET] Region 24, Offset 731664, Confidence: 0.6561
+Seq 2578, Address 25896187 [NEW OFFSET] Region 24, Offset 730363, Confidence: 0.6561
+Seq 2582, Address 25896810 [NEW OFFSET] Region 24, Offset 730986, Confidence: 0.6561
+Seq 2585, Address 25895997 [NEW OFFSET] Region 24, Offset 730173, Confidence: 0.6561
+Seq 2587, Address 25201325 [NEW OFFSET] Region 24, Offset 35501, Confidence: 0.6561
+Seq 2588, Address 25187677 [NEW OFFSET] Region 24, Offset 21853, Confidence: 0.6561
+Seq 2589, Address 25201320 [NEW OFFSET] Region 24, Offset 35496, Confidence: 0.6561
+Seq 2592, Address 25218814 [NEW OFFSET] Region 24, Offset 52990, Confidence: 0.6561
+Seq 2597, Address 25680609 [NEW OFFSET] Region 24, Offset 514785, Confidence: 0.6561
+Seq 2599, Address 26637419 [NEW OFFSET] Region 25, Offset 423019, Confidence: 0.81
+Seq 2600, Address 25623576 [NEW OFFSET] Region 24, Offset 457752, Confidence: 0.6561
+Seq 2605, Address 25596358 [NEW OFFSET] Region 24, Offset 430534, Confidence: 0.6561
+Seq 2608, Address 6350566 [NEW OFFSET] Region 6, Offset 59110, Confidence: 1
+Seq 2609, Address 6499053 [NEW OFFSET] Region 6, Offset 207597, Confidence: 1
+Seq 2610, Address 26594849 [NEW OFFSET] Region 25, Offset 380449, Confidence: 0.81
+Seq 2621, Address 6686985 [NEW OFFSET] Region 6, Offset 395529, Confidence: 1
+Seq 2624, Address 6504873 [NEW OFFSET] Region 6, Offset 213417, Confidence: 1
+Seq 2630, Address 25723666 [NEW OFFSET] Region 24, Offset 557842, Confidence: 0.6561
+Seq 2631, Address 25723673 [NEW OFFSET] Region 24, Offset 557849, Confidence: 0.6561
+Seq 2643, Address 26094130 [NEW OFFSET] Region 24, Offset 928306, Confidence: 0.6561
+Seq 2645, Address 25232823 [NEW OFFSET] Region 24, Offset 66999, Confidence: 0.6561
+Seq 2647, Address 26294247 [NEW OFFSET] Region 25, Offset 79847, Confidence: 0.81
+Seq 2661, Address 9048320 [NEW OFFSET] Region 8, Offset 659712, Confidence: 0.9
+Seq 2662, Address 10691242 [NEW OFFSET] Region 10, Offset 205482, Confidence: 0.729
+Seq 2665, Address 25693737 [NEW OFFSET] Region 24, Offset 527913, Confidence: 0.6561
+Seq 2673, Address 8423614 [NEW OFFSET] Region 8, Offset 35006, Confidence: 0.9
+Seq 2695, Address 6548214 [NEW OFFSET] Region 6, Offset 256758, Confidence: 1
+Seq 2703, Address 25944930 [NEW OFFSET] Region 24, Offset 779106, Confidence: 0.6561
+Seq 2800, Address 25395911 [NEW OFFSET] Region 24, Offset 230087, Confidence: 0.6561
+Seq 2802, Address 25404671 [NEW OFFSET] Region 24, Offset 238847, Confidence: 0.6561
+Seq 2807, Address 9108523 [NEW OFFSET] Region 8, Offset 719915, Confidence: 0.9
+Seq 2808, Address 9108628 [NEW OFFSET] Region 8, Offset 720020, Confidence: 0.9
+Seq 2809, Address 9108660 [NEW OFFSET] Region 8, Offset 720052, Confidence: 0.9
+Seq 2810, Address 9108674 [NEW OFFSET] Region 8, Offset 720066, Confidence: 0.9
+Seq 2811, Address 9108788 [NEW OFFSET] Region 8, Offset 720180, Confidence: 0.9
+Seq 2812, Address 9108861 [NEW OFFSET] Region 8, Offset 720253, Confidence: 0.9
+Seq 2813, Address 9108942 [NEW OFFSET] Region 8, Offset 720334, Confidence: 0.9
+Seq 2814, Address 9108724 [NEW OFFSET] Region 8, Offset 720116, Confidence: 0.9
+Seq 2815, Address 9108756 [NEW OFFSET] Region 8, Offset 720148, Confidence: 0.9
+Seq 2816, Address 9109092 [NEW OFFSET] Region 8, Offset 720484, Confidence: 0.9
+Seq 2817, Address 9109167 [NEW OFFSET] Region 8, Offset 720559, Confidence: 0.9
+Seq 2818, Address 9109060 [NEW OFFSET] Region 8, Offset 720452, Confidence: 0.9
+Seq 2819, Address 9109135 [NEW OFFSET] Region 8, Offset 720527, Confidence: 0.9
+Seq 2820, Address 9109194 [NEW OFFSET] Region 8, Offset 720586, Confidence: 0.9
+Seq 2821, Address 9109226 [NEW OFFSET] Region 8, Offset 720618, Confidence: 0.9
+Seq 2822, Address 9109385 [NEW OFFSET] Region 8, Offset 720777, Confidence: 0.9
+Seq 2823, Address 9109257 [NEW OFFSET] Region 8, Offset 720649, Confidence: 0.9
+Seq 2824, Address 9109289 [NEW OFFSET] Region 8, Offset 720681, Confidence: 0.9
+Seq 2825, Address 9109321 [NEW OFFSET] Region 8, Offset 720713, Confidence: 0.9
+Seq 2826, Address 9109353 [NEW OFFSET] Region 8, Offset 720745, Confidence: 0.9
+Seq 2827, Address 9109440 [NEW OFFSET] Region 8, Offset 720832, Confidence: 0.9
+Seq 2828, Address 9109504 [NEW OFFSET] Region 8, Offset 720896, Confidence: 0.9
+Seq 2829, Address 9109472 [NEW OFFSET] Region 8, Offset 720864, Confidence: 0.9
+Seq 2830, Address 9109542 [NEW OFFSET] Region 8, Offset 720934, Confidence: 0.9
+Seq 2831, Address 9109508 [NEW OFFSET] Region 8, Offset 720900, Confidence: 0.9
+Seq 2832, Address 9109592 [NEW OFFSET] Region 8, Offset 720984, Confidence: 0.9
+Seq 2833, Address 9109560 [NEW OFFSET] Region 8, Offset 720952, Confidence: 0.9
+Seq 2835, Address 9109612 [NEW OFFSET] Region 8, Offset 721004, Confidence: 0.9
+Seq 2836, Address 9109631 [NEW OFFSET] Region 8, Offset 721023, Confidence: 0.9
+Seq 2837, Address 9109663 [NEW OFFSET] Region 8, Offset 721055, Confidence: 0.9
+Seq 2838, Address 9109635 [NEW OFFSET] Region 8, Offset 721027, Confidence: 0.9
+Seq 2839, Address 9109671 [NEW OFFSET] Region 8, Offset 721063, Confidence: 0.9
+Seq 2840, Address 9109770 [NEW OFFSET] Region 8, Offset 721162, Confidence: 0.9
+Seq 2841, Address 9109844 [NEW OFFSET] Region 8, Offset 721236, Confidence: 0.9
+Seq 2842, Address 9109706 [NEW OFFSET] Region 8, Offset 721098, Confidence: 0.9
+Seq 2843, Address 9109738 [NEW OFFSET] Region 8, Offset 721130, Confidence: 0.9
+Seq 2845, Address 9109866 [NEW OFFSET] Region 8, Offset 721258, Confidence: 0.9
+Seq 2846, Address 9109930 [NEW OFFSET] Region 8, Offset 721322, Confidence: 0.9
+Seq 2847, Address 9110073 [NEW OFFSET] Region 8, Offset 721465, Confidence: 0.9
+Seq 2848, Address 9110179 [NEW OFFSET] Region 8, Offset 721571, Confidence: 0.9
+Seq 2849, Address 9109966 [NEW OFFSET] Region 8, Offset 721358, Confidence: 0.9
+Seq 2850, Address 9109998 [NEW OFFSET] Region 8, Offset 721390, Confidence: 0.9
+Seq 2851, Address 9110244 [NEW OFFSET] Region 8, Offset 721636, Confidence: 0.9
+Seq 2852, Address 9110606 [NEW OFFSET] Region 8, Offset 721998, Confidence: 0.9
+Seq 2853, Address 9110533 [NEW OFFSET] Region 8, Offset 721925, Confidence: 0.9
+Seq 2854, Address 9110423 [NEW OFFSET] Region 8, Offset 721815, Confidence: 0.9
+Seq 2855, Address 9110639 [NEW OFFSET] Region 8, Offset 722031, Confidence: 0.9
+Seq 2856, Address 9110341 [NEW OFFSET] Region 8, Offset 721733, Confidence: 0.9
+Seq 2857, Address 9110309 [NEW OFFSET] Region 8, Offset 721701, Confidence: 0.9
+Seq 2858, Address 9110746 [NEW OFFSET] Region 8, Offset 722138, Confidence: 0.9
+Seq 2859, Address 26326694 [NEW OFFSET] Region 25, Offset 112294, Confidence: 0.81
+Seq 2862, Address 13327827 [NEW OFFSET] Region 12, Offset 744915, Confidence: 0.6561
+Seq 2864, Address 13310288 [NEW OFFSET] Region 12, Offset 727376, Confidence: 0.6561
+Seq 2866, Address 9110682 [NEW OFFSET] Region 8, Offset 722074, Confidence: 0.9
+Seq 2867, Address 9110714 [NEW OFFSET] Region 8, Offset 722106, Confidence: 0.9
+Seq 2873, Address 26652274 [NEW OFFSET] Region 25, Offset 437874, Confidence: 0.81
+Seq 2874, Address 9110859 [NEW OFFSET] Region 8, Offset 722251, Confidence: 0.9
+Seq 2875, Address 9111004 [NEW OFFSET] Region 8, Offset 722396, Confidence: 0.9
+Seq 2876, Address 9110948 [NEW OFFSET] Region 8, Offset 722340, Confidence: 0.9
+Seq 2877, Address 9110774 [NEW OFFSET] Region 8, Offset 722166, Confidence: 0.9
+Seq 2878, Address 26652275 [NEW OFFSET] Region 25, Offset 437875, Confidence: 0.81
+Seq 2879, Address 9111047 [NEW OFFSET] Region 8, Offset 722439, Confidence: 0.9
+Seq 2880, Address 9111171 [NEW OFFSET] Region 8, Offset 722563, Confidence: 0.9
+Seq 2881, Address 9111184 [NEW OFFSET] Region 8, Offset 722576, Confidence: 0.9
+Seq 2882, Address 9111152 [NEW OFFSET] Region 8, Offset 722544, Confidence: 0.9
+Seq 2883, Address 9111015 [NEW OFFSET] Region 8, Offset 722407, Confidence: 0.9
+Seq 2884, Address 9111230 [NEW OFFSET] Region 8, Offset 722622, Confidence: 0.9
+Seq 2885, Address 9111351 [NEW OFFSET] Region 8, Offset 722743, Confidence: 0.9
+Seq 2886, Address 9111383 [NEW OFFSET] Region 8, Offset 722775, Confidence: 0.9
+Seq 2888, Address 9111470 [NEW OFFSET] Region 8, Offset 722862, Confidence: 0.9
+Seq 2889, Address 9111406 [NEW OFFSET] Region 8, Offset 722798, Confidence: 0.9
+Seq 2890, Address 9111502 [NEW OFFSET] Region 8, Offset 722894, Confidence: 0.9
+Seq 2891, Address 9111438 [NEW OFFSET] Region 8, Offset 722830, Confidence: 0.9
+Seq 2892, Address 9111534 [NEW OFFSET] Region 8, Offset 722926, Confidence: 0.9
+Seq 2893, Address 9111716 [NEW OFFSET] Region 8, Offset 723108, Confidence: 0.9
+Seq 2894, Address 9111684 [NEW OFFSET] Region 8, Offset 723076, Confidence: 0.9
+Seq 2895, Address 11846714 [NEW OFFSET] Region 11, Offset 312378, Confidence: 0.729
+Seq 2896, Address 11846799 [NEW OFFSET] Region 11, Offset 312463, Confidence: 0.729
+Seq 2897, Address 11846735 [NEW OFFSET] Region 11, Offset 312399, Confidence: 0.729
+Seq 2898, Address 11846863 [NEW OFFSET] Region 11, Offset 312527, Confidence: 0.729
+Seq 2899, Address 11847018 [NEW OFFSET] Region 11, Offset 312682, Confidence: 0.729
+Seq 2900, Address 11846831 [NEW OFFSET] Region 11, Offset 312495, Confidence: 0.729
+Seq 2901, Address 11846986 [NEW OFFSET] Region 11, Offset 312650, Confidence: 0.729
+Seq 2902, Address 11846767 [NEW OFFSET] Region 11, Offset 312431, Confidence: 0.729
+Seq 2903, Address 11847321 [NEW OFFSET] Region 11, Offset 312985, Confidence: 0.729
+Seq 2904, Address 11847137 [NEW OFFSET] Region 11, Offset 312801, Confidence: 0.729
+Seq 2905, Address 11847239 [NEW OFFSET] Region 11, Offset 312903, Confidence: 0.729
+Seq 2906, Address 11847207 [NEW OFFSET] Region 11, Offset 312871, Confidence: 0.729
+Seq 2907, Address 26652280 [NEW OFFSET] Region 25, Offset 437880, Confidence: 0.81
+Seq 2908, Address 11847326 [NEW OFFSET] Region 11, Offset 312990, Confidence: 0.729
+Seq 2909, Address 11847328 [NEW OFFSET] Region 11, Offset 312992, Confidence: 0.729
+Seq 2910, Address 11847360 [NEW OFFSET] Region 11, Offset 313024, Confidence: 0.729
+Seq 2912, Address 11847379 [NEW OFFSET] Region 11, Offset 313043, Confidence: 0.729
+Seq 2913, Address 11847396 [NEW OFFSET] Region 11, Offset 313060, Confidence: 0.729
+Seq 2914, Address 11847413 [NEW OFFSET] Region 11, Offset 313077, Confidence: 0.729
+Seq 2915, Address 11847557 [NEW OFFSET] Region 11, Offset 313221, Confidence: 0.729
+Seq 2916, Address 11847525 [NEW OFFSET] Region 11, Offset 313189, Confidence: 0.729
+Seq 2917, Address 11847617 [NEW OFFSET] Region 11, Offset 313281, Confidence: 0.729
+Seq 2918, Address 11847831 [NEW OFFSET] Region 11, Offset 313495, Confidence: 0.729
+Seq 2919, Address 11848069 [NEW OFFSET] Region 11, Offset 313733, Confidence: 0.729
+Seq 2920, Address 11848117 [NEW OFFSET] Region 11, Offset 313781, Confidence: 0.729
+Seq 2921, Address 11848097 [NEW OFFSET] Region 11, Offset 313761, Confidence: 0.729
+Seq 2922, Address 11848123 [NEW OFFSET] Region 11, Offset 313787, Confidence: 0.729
+Seq 2923, Address 11848139 [NEW OFFSET] Region 11, Offset 313803, Confidence: 0.729
+Seq 2924, Address 11848155 [NEW OFFSET] Region 11, Offset 313819, Confidence: 0.729
+Seq 2925, Address 11848171 [NEW OFFSET] Region 11, Offset 313835, Confidence: 0.729
+Seq 2926, Address 11848187 [NEW OFFSET] Region 11, Offset 313851, Confidence: 0.729
+Seq 2927, Address 11848203 [NEW OFFSET] Region 11, Offset 313867, Confidence: 0.729
+Seq 2928, Address 11848219 [NEW OFFSET] Region 11, Offset 313883, Confidence: 0.729
+Seq 2929, Address 11848235 [NEW OFFSET] Region 11, Offset 313899, Confidence: 0.729
+Seq 2930, Address 11848251 [NEW OFFSET] Region 11, Offset 313915, Confidence: 0.729
+Seq 2931, Address 11848267 [NEW OFFSET] Region 11, Offset 313931, Confidence: 0.729
+Seq 2932, Address 11848283 [NEW OFFSET] Region 11, Offset 313947, Confidence: 0.729
+Seq 2935, Address 25971263 [NEW OFFSET] Region 24, Offset 805439, Confidence: 0.6561
+Seq 2959, Address 25971310 [NEW OFFSET] Region 24, Offset 805486, Confidence: 0.6561
+Seq 2965, Address 25971294 [NEW OFFSET] Region 24, Offset 805470, Confidence: 0.6561
+Seq 2973, Address 26840513 [NEW OFFSET] Region 25, Offset 626113, Confidence: 0.81
+Seq 2974, Address 26840598 [NEW OFFSET] Region 25, Offset 626198, Confidence: 0.81
+Seq 2975, Address 26840387 [NEW OFFSET] Region 25, Offset 625987, Confidence: 0.81
+Seq 2976, Address 26840791 [NEW OFFSET] Region 25, Offset 626391, Confidence: 0.81
+Seq 2977, Address 26840333 [NEW OFFSET] Region 25, Offset 625933, Confidence: 0.81
+Seq 2978, Address 22837105 [NEW OFFSET] Region 21, Offset 817009, Confidence: 0.9
+Seq 2982, Address 26840547 [NEW OFFSET] Region 25, Offset 626147, Confidence: 0.81
+Seq 2983, Address 26840125 [NEW OFFSET] Region 25, Offset 625725, Confidence: 0.81
+Seq 2984, Address 26840666 [NEW OFFSET] Region 25, Offset 626266, Confidence: 0.81
+Seq 2985, Address 26840815 [NEW OFFSET] Region 25, Offset 626415, Confidence: 0.81
+Seq 2986, Address 26841014 [NEW OFFSET] Region 25, Offset 626614, Confidence: 0.81
+Seq 2987, Address 26840848 [NEW OFFSET] Region 25, Offset 626448, Confidence: 0.81
+Seq 2988, Address 26841752 [NEW OFFSET] Region 25, Offset 627352, Confidence: 0.81
+Seq 2989, Address 26841353 [NEW OFFSET] Region 25, Offset 626953, Confidence: 0.81
+Seq 2990, Address 26841104 [NEW OFFSET] Region 25, Offset 626704, Confidence: 0.81
+Seq 2991, Address 26842015 [NEW OFFSET] Region 25, Offset 627615, Confidence: 0.81
+Seq 2992, Address 26842255 [NEW OFFSET] Region 25, Offset 627855, Confidence: 0.81
+Seq 2996, Address 26841070 [NEW OFFSET] Region 25, Offset 626670, Confidence: 0.81
+Seq 2997, Address 26841939 [NEW OFFSET] Region 25, Offset 627539, Confidence: 0.81
+Seq 2998, Address 26842848 [NEW OFFSET] Region 25, Offset 628448, Confidence: 0.81
+Seq 2999, Address 26843078 [NEW OFFSET] Region 25, Offset 628678, Confidence: 0.81
+Seq 3000, Address 26843253 [NEW OFFSET] Region 25, Offset 628853, Confidence: 0.81
+Seq 3001, Address 26842861 [NEW OFFSET] Region 25, Offset 628461, Confidence: 0.81
+Seq 3038, Address 6708656 [NEW OFFSET] Region 6, Offset 417200, Confidence: 1
+Seq 3057, Address 26806408 [NEW OFFSET] Region 25, Offset 592008, Confidence: 0.81
+Seq 3058, Address 26806429 [NEW OFFSET] Region 25, Offset 592029, Confidence: 0.81
+Seq 3059, Address 26835217 [NEW OFFSET] Region 25, Offset 620817, Confidence: 0.81
+Seq 3061, Address 25843523 [NEW OFFSET] Region 24, Offset 677699, Confidence: 0.6561
+Seq 3065, Address 26806368 [NEW OFFSET] Region 25, Offset 591968, Confidence: 0.81
+Seq 3066, Address 26806384 [NEW OFFSET] Region 25, Offset 591984, Confidence: 0.81
+Seq 3097, Address 7180337 [NEW OFFSET] Region 6, Offset 888881, Confidence: 1
+Seq 3104, Address 22376715 [NEW OFFSET] Region 21, Offset 356619, Confidence: 0.9
+Seq 3105, Address 20563299 MIS-PREDICTION (REUSE): Region 19, Offset 640355
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 3120, Address 18594278 [NEW OFFSET] Region 17, Offset 768486, Confidence: 1
+Seq 3121, Address 10653052 [NEW OFFSET] Region 10, Offset 167292, Confidence: 0.729
+Seq 3123, Address 22338796 [NEW OFFSET] Region 21, Offset 318700, Confidence: 0.9
+Seq 3124, Address 15782835 [NEW OFFSET] Region 15, Offset 54195, Confidence: 0.9
+Seq 3128, Address 12120262 [NEW OFFSET] Region 11, Offset 585926, Confidence: 0.729
+Seq 3129, Address 6717644 [NEW OFFSET] Region 6, Offset 426188, Confidence: 1
+Seq 3131, Address 18569148 [NEW OFFSET] Region 17, Offset 743356, Confidence: 1
+Seq 3133, Address 11829431 [NEW OFFSET] Region 11, Offset 295095, Confidence: 0.729
+Seq 3134, Address 12177548 [NEW OFFSET] Region 11, Offset 643212, Confidence: 0.729
+Seq 3135, Address 15730209 [NEW OFFSET] Region 15, Offset 1569, Confidence: 0.9
+Seq 3136, Address 16849814 [NEW OFFSET] Region 16, Offset 72598, Confidence: 0.729
+Seq 3137, Address 26466668 [NEW OFFSET] Region 25, Offset 252268, Confidence: 0.81
+Seq 3143, Address 14314602 [NEW OFFSET] Region 13, Offset 683114, Confidence: 0.9
+Seq 3151, Address 8513911 [NEW OFFSET] Region 8, Offset 125303, Confidence: 0.9
+Seq 3152, Address 9042793 [NEW OFFSET] Region 8, Offset 654185, Confidence: 0.9
+Seq 3154, Address 13302000 [NEW OFFSET] Region 12, Offset 719088, Confidence: 0.6561
+Seq 3155, Address 13294851 MIS-PREDICTION (REUSE): Region 12, Offset 711939
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 3157, Address 25607621 [NEW OFFSET] Region 24, Offset 441797, Confidence: 0.6561
+Seq 3158, Address 12138553 [NEW OFFSET] Region 11, Offset 604217, Confidence: 0.729
+Seq 3160, Address 9236088 [NEW OFFSET] Region 8, Offset 847480, Confidence: 0.9
+Seq 3161, Address 9283315 [NEW OFFSET] Region 8, Offset 894707, Confidence: 0.9
+Seq 3164, Address 15312049 [NEW OFFSET] Region 14, Offset 631985, Confidence: 1
+Seq 3165, Address 15312057 [NEW OFFSET] Region 14, Offset 631993, Confidence: 1
+Seq 3167, Address 23648899 MIS-PREDICTION (REUSE): Region 22, Offset 580227
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 22 declared LIVE due to 3 consecutive mispredictions.
+Seq 3169, Address 26339755 [NEW OFFSET] Region 25, Offset 125355, Confidence: 0.81
+Seq 3171, Address 19817508 MIS-PREDICTION (REUSE): Region 18, Offset 943140
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 3179, Address 20563300 MIS-PREDICTION (REUSE): Region 19, Offset 640356
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 3183, Address 20563299 MIS-PREDICTION (REUSE): Region 19, Offset 640355
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 3184, Address 22391059 [NEW OFFSET] Region 21, Offset 370963, Confidence: 0.9
+Seq 3185, Address 20563300 MIS-PREDICTION (REUSE): Region 19, Offset 640356
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 3199, Address 26546400 [NEW OFFSET] Region 25, Offset 332000, Confidence: 0.81
+Seq 3202, Address 26546400 MIS-PREDICTION (REUSE): Region 25, Offset 332000
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 3203, Address 19817508 MIS-PREDICTION (REUSE): Region 18, Offset 943140
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 3206, Address 22102164 [NEW OFFSET] Region 21, Offset 82068, Confidence: 0.9
+Seq 3207, Address 22730265 [NEW OFFSET] Region 21, Offset 710169, Confidence: 0.9
+Seq 3209, Address 6480636 [NEW OFFSET] Region 6, Offset 189180, Confidence: 1
+Seq 3211, Address 8066676 MIS-PREDICTION (REUSE): Region 7, Offset 726644
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 3214, Address 6482004 [NEW OFFSET] Region 6, Offset 190548, Confidence: 1
+Seq 3215, Address 6499092 [NEW OFFSET] Region 6, Offset 207636, Confidence: 1
+Seq 3216, Address 25495455 [NEW OFFSET] Region 24, Offset 329631, Confidence: 0.6561
+Seq 3217, Address 25433901 [NEW OFFSET] Region 24, Offset 268077, Confidence: 0.6561
+Seq 3219, Address 6516092 [NEW OFFSET] Region 6, Offset 224636, Confidence: 1
+Seq 3220, Address 6608337 [NEW OFFSET] Region 6, Offset 316881, Confidence: 1
+Seq 3230, Address 6513076 [NEW OFFSET] Region 6, Offset 221620, Confidence: 1
+Seq 3233, Address 19817508 MIS-PREDICTION (REUSE): Region 18, Offset 943140
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 18 declared LIVE due to 3 consecutive mispredictions.
+Seq 3236, Address 11545667 [NEW OFFSET] Region 11, Offset 11331, Confidence: 0.729
+Seq 3241, Address 11545666 [NEW OFFSET] Region 11, Offset 11330, Confidence: 0.729
+Seq 3251, Address 8689561 [NEW OFFSET] Region 8, Offset 300953, Confidence: 0.9
+Seq 3252, Address 8716839 [NEW OFFSET] Region 8, Offset 328231, Confidence: 0.9
+Seq 3301, Address 17148586 [NEW OFFSET] Region 16, Offset 371370, Confidence: 0.729
+Seq 3313, Address 11193995 [NEW OFFSET] Region 10, Offset 708235, Confidence: 0.729
+Seq 3331, Address 11734082 [NEW OFFSET] Region 11, Offset 199746, Confidence: 0.729
+Seq 3343, Address 8748078 [NEW OFFSET] Region 8, Offset 359470, Confidence: 0.9
+Seq 3344, Address 6840102 [NEW OFFSET] Region 6, Offset 548646, Confidence: 1
+Seq 3351, Address 24194756 MIS-PREDICTION (REUSE): Region 23, Offset 77508
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 3355, Address 22517497 [NEW OFFSET] Region 21, Offset 497401, Confidence: 0.9
+Seq 3356, Address 26018488 [NEW OFFSET] Region 24, Offset 852664, Confidence: 0.6561
+Seq 3357, Address 26019257 [NEW OFFSET] Region 24, Offset 853433, Confidence: 0.6561
+Seq 3361, Address 18125522 [NEW OFFSET] Region 17, Offset 299730, Confidence: 1
+Seq 3362, Address 18125522 MIS-PREDICTION (REUSE): Region 17, Offset 299730
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 3363, Address 18125528 [NEW OFFSET] Region 17, Offset 299736, Confidence: 0.9
+Seq 3364, Address 18125529 [NEW OFFSET] Region 17, Offset 299737, Confidence: 0.9
+Seq 3365, Address 18125530 [NEW OFFSET] Region 17, Offset 299738, Confidence: 0.9
+Seq 3366, Address 13910717 [NEW OFFSET] Region 13, Offset 279229, Confidence: 0.9
+Seq 3367, Address 13895972 MIS-PREDICTION (REUSE): Region 13, Offset 264484
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 3369, Address 18662451 [NEW OFFSET] Region 17, Offset 836659, Confidence: 0.9
+Seq 3370, Address 13895971 MIS-PREDICTION (REUSE): Region 13, Offset 264483
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 3371, Address 18662452 [NEW OFFSET] Region 17, Offset 836660, Confidence: 0.9
+Seq 3374, Address 13895972 MIS-PREDICTION (REUSE): Region 13, Offset 264484
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 3375, Address 18662451 MIS-PREDICTION (REUSE): Region 17, Offset 836659
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 3376, Address 13895971 MIS-PREDICTION (REUSE): Region 13, Offset 264483
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 3380, Address 4362404 MIS-PREDICTION (REUSE): Region 4, Offset 168100
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 3384, Address 25790194 [NEW OFFSET] Region 24, Offset 624370, Confidence: 0.6561
+Seq 3391, Address 22060855 [NEW OFFSET] Region 21, Offset 40759, Confidence: 0.9
+Seq 3392, Address 22111080 [NEW OFFSET] Region 21, Offset 90984, Confidence: 0.9
+Seq 3393, Address 22111112 [NEW OFFSET] Region 21, Offset 91016, Confidence: 0.9
+Seq 3395, Address 22111144 [NEW OFFSET] Region 21, Offset 91048, Confidence: 0.9
+Seq 3398, Address 6485007 [NEW OFFSET] Region 6, Offset 193551, Confidence: 1
+Seq 3400, Address 6485010 [NEW OFFSET] Region 6, Offset 193554, Confidence: 1
+Seq 3401, Address 6485021 [NEW OFFSET] Region 6, Offset 193565, Confidence: 1
+Seq 3408, Address 24715283 MIS-PREDICTION (REUSE): Region 23, Offset 598035
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 23 declared LIVE due to 3 consecutive mispredictions.
+Seq 3417, Address 26297501 [NEW OFFSET] Region 25, Offset 83101, Confidence: 0.729
+Seq 3421, Address 10967401 [NEW OFFSET] Region 10, Offset 481641, Confidence: 0.729
+Seq 3428, Address 2284387 MIS-PREDICTION (REUSE): Region 2, Offset 187235
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 3433, Address 26490780 [NEW OFFSET] Region 25, Offset 276380, Confidence: 0.729
+Seq 3460, Address 8048630 MIS-PREDICTION (REUSE): Region 7, Offset 708598
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 3474, Address 8048631 MIS-PREDICTION (REUSE): Region 7, Offset 708599
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 3475, Address 16392308 MIS-PREDICTION (REUSE): Region 15, Offset 663668
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 3476, Address 12831182 MIS-PREDICTION (REUSE): Region 12, Offset 248270
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 3478, Address 8048630 MIS-PREDICTION (REUSE): Region 7, Offset 708598
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 3510, Address 25165913 [NEW OFFSET] Region 24, Offset 89, Confidence: 0.6561
+Seq 3520, Address 17474788 [NEW OFFSET] Region 16, Offset 697572, Confidence: 0.729
+Seq 3521, Address 11372883 [NEW OFFSET] Region 10, Offset 887123, Confidence: 0.729
+Seq 3535, Address 15508185 [NEW OFFSET] Region 14, Offset 828121, Confidence: 1
+Seq 3536, Address 22102148 [NEW OFFSET] Region 21, Offset 82052, Confidence: 0.9
+Seq 3545, Address 6927893 [NEW OFFSET] Region 6, Offset 636437, Confidence: 1
+Seq 3547, Address 17456905 [NEW OFFSET] Region 16, Offset 679689, Confidence: 0.729
+Seq 3548, Address 22522638 [NEW OFFSET] Region 21, Offset 502542, Confidence: 0.9
+Seq 3549, Address 22522643 [NEW OFFSET] Region 21, Offset 502547, Confidence: 0.9
+Seq 3550, Address 22875544 [NEW OFFSET] Region 21, Offset 855448, Confidence: 0.9
+Seq 3553, Address 17474871 [NEW OFFSET] Region 16, Offset 697655, Confidence: 0.729
+Seq 3555, Address 22875555 [NEW OFFSET] Region 21, Offset 855459, Confidence: 0.9
+Seq 3556, Address 15511831 [NEW OFFSET] Region 14, Offset 831767, Confidence: 1
+Seq 3559, Address 17552722 [NEW OFFSET] Region 16, Offset 775506, Confidence: 0.729
+Seq 3562, Address 26549377 [NEW OFFSET] Region 25, Offset 334977, Confidence: 0.729
+Seq 3563, Address 17552725 [NEW OFFSET] Region 16, Offset 775509, Confidence: 0.729
+Seq 3566, Address 26549380 [NEW OFFSET] Region 25, Offset 334980, Confidence: 0.729
+Seq 3567, Address 26549384 [NEW OFFSET] Region 25, Offset 334984, Confidence: 0.729
+Seq 3568, Address 17473515 [NEW OFFSET] Region 16, Offset 696299, Confidence: 0.729
+Seq 3569, Address 26549386 [NEW OFFSET] Region 25, Offset 334986, Confidence: 0.729
+Seq 3570, Address 17948704 [NEW OFFSET] Region 17, Offset 122912, Confidence: 0.81
+Seq 3571, Address 17948709 [NEW OFFSET] Region 17, Offset 122917, Confidence: 0.81
+Seq 3572, Address 26549392 [NEW OFFSET] Region 25, Offset 334992, Confidence: 0.729
+Seq 3574, Address 26549401 [NEW OFFSET] Region 25, Offset 335001, Confidence: 0.729
+Seq 3575, Address 26549406 [NEW OFFSET] Region 25, Offset 335006, Confidence: 0.729
+Seq 3577, Address 14645125 MIS-PREDICTION (REUSE): Region 13, Offset 1013637
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 3579, Address 26535063 [NEW OFFSET] Region 25, Offset 320663, Confidence: 0.729
+Seq 3580, Address 10501239 MIS-PREDICTION (REUSE): Region 10, Offset 15479
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 3582, Address 26535072 [NEW OFFSET] Region 25, Offset 320672, Confidence: 0.729
+Seq 3584, Address 26535078 [NEW OFFSET] Region 25, Offset 320678, Confidence: 0.729
+Seq 3585, Address 8925392 [NEW OFFSET] Region 8, Offset 536784, Confidence: 0.9
+Seq 3588, Address 8991214 [NEW OFFSET] Region 8, Offset 602606, Confidence: 0.9
+Seq 3591, Address 10775682 [NEW OFFSET] Region 10, Offset 289922, Confidence: 0.6561
+Seq 3592, Address 10875547 [NEW OFFSET] Region 10, Offset 389787, Confidence: 0.6561
+Seq 3596, Address 12314797 [NEW OFFSET] Region 11, Offset 780461, Confidence: 0.729
+Seq 3597, Address 22723279 [NEW OFFSET] Region 21, Offset 703183, Confidence: 0.9
+Seq 3621, Address 17595002 [NEW OFFSET] Region 16, Offset 817786, Confidence: 0.729
+Seq 3623, Address 17623251 [NEW OFFSET] Region 16, Offset 846035, Confidence: 0.729
+Seq 3628, Address 15557817 [NEW OFFSET] Region 14, Offset 877753, Confidence: 1
+Seq 3629, Address 22675253 [NEW OFFSET] Region 21, Offset 655157, Confidence: 0.9
+Seq 3635, Address 18380117 [NEW OFFSET] Region 17, Offset 554325, Confidence: 0.81
+Seq 3637, Address 18380123 [NEW OFFSET] Region 17, Offset 554331, Confidence: 0.81
+Seq 3639, Address 18380127 [NEW OFFSET] Region 17, Offset 554335, Confidence: 0.81
+Seq 3640, Address 18380131 [NEW OFFSET] Region 17, Offset 554339, Confidence: 0.81
+Seq 3641, Address 18380143 [NEW OFFSET] Region 17, Offset 554351, Confidence: 0.81
+Seq 3642, Address 18380151 [NEW OFFSET] Region 17, Offset 554359, Confidence: 0.81
+Seq 3643, Address 18380157 [NEW OFFSET] Region 17, Offset 554365, Confidence: 0.81
+Seq 3644, Address 18380172 [NEW OFFSET] Region 17, Offset 554380, Confidence: 0.81
+Seq 3645, Address 18380176 [NEW OFFSET] Region 17, Offset 554384, Confidence: 0.81
+Seq 3646, Address 26587032 [NEW OFFSET] Region 25, Offset 372632, Confidence: 0.729
+Seq 3647, Address 26587035 [NEW OFFSET] Region 25, Offset 372635, Confidence: 0.729
+Seq 3648, Address 26587041 [NEW OFFSET] Region 25, Offset 372641, Confidence: 0.729
+Seq 3649, Address 26587059 [NEW OFFSET] Region 25, Offset 372659, Confidence: 0.729
+Seq 3650, Address 26587073 [NEW OFFSET] Region 25, Offset 372673, Confidence: 0.729
+Seq 3651, Address 26587080 [NEW OFFSET] Region 25, Offset 372680, Confidence: 0.729
+Seq 3652, Address 26587082 [NEW OFFSET] Region 25, Offset 372682, Confidence: 0.729
+Seq 3668, Address 9048320 MIS-PREDICTION (REUSE): Region 8, Offset 659712
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 3669, Address 10691242 MIS-PREDICTION (REUSE): Region 10, Offset 205482
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 3717, Address 21635571 MIS-PREDICTION (REUSE): Region 20, Offset 664051
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 3725, Address 17442513 [NEW OFFSET] Region 16, Offset 665297, Confidence: 0.729
+Seq 3726, Address 17365011 MIS-PREDICTION (REUSE): Region 16, Offset 587795
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 3727, Address 9138491 MIS-PREDICTION (REUSE): Region 8, Offset 749883
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 3728, Address 9138492 MIS-PREDICTION (REUSE): Region 8, Offset 749884
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 3731, Address 9138492 MIS-PREDICTION (REUSE): Region 8, Offset 749884
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 3732, Address 17365012 MIS-PREDICTION (REUSE): Region 16, Offset 587796
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 3733, Address 9138493 MIS-PREDICTION (REUSE): Region 8, Offset 749885
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 3734, Address 9138494 MIS-PREDICTION (REUSE): Region 8, Offset 749886
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 3735, Address 9138495 MIS-PREDICTION (REUSE): Region 8, Offset 749887
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 3736, Address 17442513 MIS-PREDICTION (REUSE): Region 16, Offset 665297
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 3737, Address 9138496 MIS-PREDICTION (REUSE): Region 8, Offset 749888
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 3738, Address 17365011 MIS-PREDICTION (REUSE): Region 16, Offset 587795
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 3739, Address 9138497 MIS-PREDICTION (REUSE): Region 8, Offset 749889
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 8 declared LIVE due to 3 consecutive mispredictions.
+Seq 3744, Address 17442513 MIS-PREDICTION (REUSE): Region 16, Offset 665297
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 3747, Address 17365012 MIS-PREDICTION (REUSE): Region 16, Offset 587796
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 3751, Address 17365011 MIS-PREDICTION (REUSE): Region 16, Offset 587795
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 16 declared LIVE due to 3 consecutive mispredictions.
+Seq 3752, Address 10736835 MIS-PREDICTION (REUSE): Region 10, Offset 251075
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 3757, Address 10736836 MIS-PREDICTION (REUSE): Region 10, Offset 251076
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 3758, Address 10736920 MIS-PREDICTION (REUSE): Region 10, Offset 251160
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 3759, Address 6506166 MIS-PREDICTION (REUSE): Region 6, Offset 214710
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 3760, Address 6506173 [NEW OFFSET] Region 6, Offset 214717, Confidence: 0.9
+Seq 3761, Address 6506204 [NEW OFFSET] Region 6, Offset 214748, Confidence: 0.9
+Seq 3763, Address 6506206 MIS-PREDICTION (REUSE): Region 6, Offset 214750
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 3765, Address 6370481 [NEW OFFSET] Region 6, Offset 79025, Confidence: 0.81
+Seq 3766, Address 13913725 MIS-PREDICTION (REUSE): Region 13, Offset 282237
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 3768, Address 13913749 MIS-PREDICTION (REUSE): Region 13, Offset 282261
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 3771, Address 10736835 MIS-PREDICTION (REUSE): Region 10, Offset 251075
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 3821, Address 20563299 MIS-PREDICTION (REUSE): Region 19, Offset 640355
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 19 declared LIVE due to 3 consecutive mispredictions.
+Seq 3822, Address 2379364 MIS-PREDICTION (REUSE): Region 2, Offset 282212
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 3841, Address 13895972 MIS-PREDICTION (REUSE): Region 13, Offset 264484
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 3844, Address 22041135 [NEW OFFSET] Region 21, Offset 21039, Confidence: 0.9
+Seq 3906, Address 14889388 [NEW OFFSET] Region 14, Offset 209324, Confidence: 1
+Seq 3911, Address 14889394 [NEW OFFSET] Region 14, Offset 209330, Confidence: 1
+Seq 3919, Address 14566195 MIS-PREDICTION (REUSE): Region 13, Offset 934707
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 13 declared LIVE due to 3 consecutive mispredictions.
+Seq 3929, Address 25704852 [NEW OFFSET] Region 24, Offset 539028, Confidence: 0.6561
+Seq 3932, Address 15627622 [NEW OFFSET] Region 14, Offset 947558, Confidence: 1
+Seq 3935, Address 15549535 [NEW OFFSET] Region 14, Offset 869471, Confidence: 1
+Seq 3937, Address 14888139 [NEW OFFSET] Region 14, Offset 208075, Confidence: 1
+Seq 3944, Address 15620545 [NEW OFFSET] Region 14, Offset 940481, Confidence: 1
+Seq 3963, Address 6275491 MIS-PREDICTION (REUSE): Region 5, Offset 1032611
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 3965, Address 10890995 MIS-PREDICTION (REUSE): Region 10, Offset 405235
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 10 declared LIVE due to 3 consecutive mispredictions.
+Seq 3989, Address 22617010 [NEW OFFSET] Region 21, Offset 596914, Confidence: 0.9
+Seq 3999, Address 12112696 [NEW OFFSET] Region 11, Offset 578360, Confidence: 0.729
+Seq 4000, Address 14695559 [NEW OFFSET] Region 14, Offset 15495, Confidence: 1
+Seq 4013, Address 6619300 [NEW OFFSET] Region 6, Offset 327844, Confidence: 0.81
+Seq 4014, Address 22192433 [NEW OFFSET] Region 21, Offset 172337, Confidence: 0.9
+Seq 4063, Address 25638252 [NEW OFFSET] Region 24, Offset 472428, Confidence: 0.6561
+Seq 4064, Address 22568154 [NEW OFFSET] Region 21, Offset 548058, Confidence: 0.9
+Seq 4069, Address 18356873 [NEW OFFSET] Region 17, Offset 531081, Confidence: 0.81
+Seq 4074, Address 11770094 [NEW OFFSET] Region 11, Offset 235758, Confidence: 0.729
+Seq 4075, Address 11770585 [NEW OFFSET] Region 11, Offset 236249, Confidence: 0.729
+Seq 4095, Address 6371691 [NEW OFFSET] Region 6, Offset 80235, Confidence: 0.81
+Seq 4100, Address 4738942 MIS-PREDICTION (REUSE): Region 4, Offset 544638
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 4102, Address 4638756 MIS-PREDICTION (REUSE): Region 4, Offset 444452
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 4111, Address 15815748 [NEW OFFSET] Region 15, Offset 87108, Confidence: 0.81
+Seq 4117, Address 16225483 [NEW OFFSET] Region 15, Offset 496843, Confidence: 0.81
+Seq 4118, Address 16332854 [NEW OFFSET] Region 15, Offset 604214, Confidence: 0.81
+Seq 4122, Address 6510987 [NEW OFFSET] Region 6, Offset 219531, Confidence: 0.81
+Seq 4125, Address 6347017 [NEW OFFSET] Region 6, Offset 55561, Confidence: 0.81
+Seq 4127, Address 14990457 [NEW OFFSET] Region 14, Offset 310393, Confidence: 1
+Seq 4128, Address 15768401 [NEW OFFSET] Region 15, Offset 39761, Confidence: 0.81
+Seq 4130, Address 22374286 [NEW OFFSET] Region 21, Offset 354190, Confidence: 0.9
+Seq 4160, Address 22110920 [NEW OFFSET] Region 21, Offset 90824, Confidence: 0.9
+Seq 4161, Address 22110952 [NEW OFFSET] Region 21, Offset 90856, Confidence: 0.9
+Seq 4162, Address 22110984 [NEW OFFSET] Region 21, Offset 90888, Confidence: 0.9
+Seq 4164, Address 22111016 [NEW OFFSET] Region 21, Offset 90920, Confidence: 0.9
+Seq 4229, Address 25350936 [NEW OFFSET] Region 24, Offset 185112, Confidence: 0.6561
+Seq 4231, Address 25350937 [NEW OFFSET] Region 24, Offset 185113, Confidence: 0.6561
+Seq 4232, Address 25350940 [NEW OFFSET] Region 24, Offset 185116, Confidence: 0.6561
+Seq 4234, Address 25350941 [NEW OFFSET] Region 24, Offset 185117, Confidence: 0.6561
+Seq 4235, Address 25350942 [NEW OFFSET] Region 24, Offset 185118, Confidence: 0.6561
+Seq 4236, Address 25350943 [NEW OFFSET] Region 24, Offset 185119, Confidence: 0.6561
+Seq 4317, Address 26440331 [NEW OFFSET] Region 25, Offset 225931, Confidence: 0.729
+Seq 4318, Address 26440363 [NEW OFFSET] Region 25, Offset 225963, Confidence: 0.729
+Seq 4353, Address 4515357 MIS-PREDICTION (REUSE): Region 4, Offset 321053
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 4 declared LIVE due to 3 consecutive mispredictions.
+Seq 4380, Address 7386900 MIS-PREDICTION (REUSE): Region 7, Offset 46868
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 7 declared LIVE due to 3 consecutive mispredictions.
+Seq 4400, Address 25753220 [NEW OFFSET] Region 24, Offset 587396, Confidence: 0.6561
+Seq 4401, Address 25912229 [NEW OFFSET] Region 24, Offset 746405, Confidence: 0.6561
+Seq 4412, Address 6199608 MIS-PREDICTION (REUSE): Region 5, Offset 956728
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 4424, Address 6199675 MIS-PREDICTION (REUSE): Region 5, Offset 956795
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 5 declared LIVE due to 3 consecutive mispredictions.
+Seq 4429, Address 3123404 MIS-PREDICTION (REUSE): Region 2, Offset 1026252
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 2 declared LIVE due to 3 consecutive mispredictions.
+Seq 4612, Address 12315335 [NEW OFFSET] Region 11, Offset 780999, Confidence: 0.729
+Seq 4614, Address 12315336 [NEW OFFSET] Region 11, Offset 781000, Confidence: 0.729
+Seq 4647, Address 6343470 [NEW OFFSET] Region 6, Offset 52014, Confidence: 0.81
+Seq 4648, Address 6587005 [NEW OFFSET] Region 6, Offset 295549, Confidence: 0.81
+Seq 4652, Address 6344956 [NEW OFFSET] Region 6, Offset 53500, Confidence: 0.81
+Seq 4658, Address 21465348 MIS-PREDICTION (REUSE): Region 20, Offset 493828
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 4670, Address 18378379 [NEW OFFSET] Region 17, Offset 552587, Confidence: 0.81
+Seq 4671, Address 18380115 [NEW OFFSET] Region 17, Offset 554323, Confidence: 0.81
+Seq 4672, Address 18381107 [NEW OFFSET] Region 17, Offset 555315, Confidence: 0.81
+Seq 4674, Address 26582997 [NEW OFFSET] Region 25, Offset 368597, Confidence: 0.729
+Seq 4675, Address 26583121 [NEW OFFSET] Region 25, Offset 368721, Confidence: 0.729
+Seq 4676, Address 26583679 [NEW OFFSET] Region 25, Offset 369279, Confidence: 0.729
+Seq 4677, Address 26584113 [NEW OFFSET] Region 25, Offset 369713, Confidence: 0.729
+Seq 4678, Address 26584609 [NEW OFFSET] Region 25, Offset 370209, Confidence: 0.729
+Seq 4679, Address 26585726 [NEW OFFSET] Region 25, Offset 371326, Confidence: 0.729
+Seq 4681, Address 26586718 [NEW OFFSET] Region 25, Offset 372318, Confidence: 0.729
+Seq 4682, Address 26587028 [NEW OFFSET] Region 25, Offset 372628, Confidence: 0.729
+Seq 4683, Address 26587276 [NEW OFFSET] Region 25, Offset 372876, Confidence: 0.729
+Seq 4684, Address 22303752 [NEW OFFSET] Region 21, Offset 283656, Confidence: 0.9
+Seq 4685, Address 22304931 [NEW OFFSET] Region 21, Offset 284835, Confidence: 0.9
+Seq 4686, Address 22307287 [NEW OFFSET] Region 21, Offset 287191, Confidence: 0.9
+Seq 4843, Address 21465348 MIS-PREDICTION (REUSE): Region 20, Offset 493828
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 4857, Address 26591605 [NEW OFFSET] Region 25, Offset 377205, Confidence: 0.729
+Seq 4859, Address 26633266 [NEW OFFSET] Region 25, Offset 418866, Confidence: 0.729
+Seq 4860, Address 22190428 MIS-PREDICTION (REUSE): Region 21, Offset 170332
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 4861, Address 21635572 MIS-PREDICTION (REUSE): Region 20, Offset 664052
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 20 declared LIVE due to 3 consecutive mispredictions.
+Seq 4872, Address 13294852 MIS-PREDICTION (REUSE): Region 12, Offset 711940
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 4873, Address 16121169 [NEW OFFSET] Region 15, Offset 392529, Confidence: 0.81
+Seq 4884, Address 16086262 [NEW OFFSET] Region 15, Offset 357622, Confidence: 0.81
+Seq 4885, Address 15639577 [NEW OFFSET] Region 14, Offset 959513, Confidence: 1
+Seq 4897, Address 6344363 [NEW OFFSET] Region 6, Offset 52907, Confidence: 0.81
+Seq 4915, Address 12484578 [NEW OFFSET] Region 11, Offset 950242, Confidence: 0.729
+Seq 4919, Address 18794433 [NEW OFFSET] Region 17, Offset 968641, Confidence: 0.81
+Seq 4920, Address 18266718 [NEW OFFSET] Region 17, Offset 440926, Confidence: 0.81
+Seq 4922, Address 26444431 [NEW OFFSET] Region 25, Offset 230031, Confidence: 0.729
+Seq 4930, Address 25597532 [NEW OFFSET] Region 24, Offset 431708, Confidence: 0.6561
+Seq 4931, Address 25984739 [NEW OFFSET] Region 24, Offset 818915, Confidence: 0.6561
+Seq 4932, Address 26444377 [NEW OFFSET] Region 25, Offset 229977, Confidence: 0.729
+Seq 4933, Address 22172617 [NEW OFFSET] Region 21, Offset 152521, Confidence: 0.81
+Seq 4942, Address 26661166 [NEW OFFSET] Region 25, Offset 446766, Confidence: 0.729
+Seq 4944, Address 532067 MIS-PREDICTION (REUSE): Region 0, Offset 532067
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 4959, Address 22129705 MIS-PREDICTION (REUSE): Region 21, Offset 109609
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 4960, Address 22135509 [NEW OFFSET] Region 21, Offset 115413, Confidence: 0.729
+Seq 4961, Address 22135687 MIS-PREDICTION (REUSE): Region 21, Offset 115591
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 4962, Address 22136671 [NEW OFFSET] Region 21, Offset 116575, Confidence: 0.6561
+Seq 4966, Address 531896 MIS-PREDICTION (REUSE): Region 0, Offset 531896
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 4970, Address 23017914 [NEW OFFSET] Region 21, Offset 997818, Confidence: 0.6561
+Seq 4972, Address 22400245 [NEW OFFSET] Region 21, Offset 380149, Confidence: 0.6561
+Seq 4973, Address 22400245 MIS-PREDICTION (REUSE): Region 21, Offset 380149
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 5004, Address 6382019 [NEW OFFSET] Region 6, Offset 90563, Confidence: 0.81
+Seq 5014, Address 14823574 [NEW OFFSET] Region 14, Offset 143510, Confidence: 1
+Seq 5025, Address 6371051 [NEW OFFSET] Region 6, Offset 79595, Confidence: 0.81
+Seq 5039, Address 25283669 [NEW OFFSET] Region 24, Offset 117845, Confidence: 0.6561
+Seq 5043, Address 6689668 [NEW OFFSET] Region 6, Offset 398212, Confidence: 0.81
+Seq 5046, Address 15969472 [NEW OFFSET] Region 15, Offset 240832, Confidence: 0.81
+Seq 5047, Address 6693002 [NEW OFFSET] Region 6, Offset 401546, Confidence: 0.81
+Seq 5051, Address 15720049 [NEW OFFSET] Region 14, Offset 1039985, Confidence: 1
+Seq 5052, Address 6689659 [NEW OFFSET] Region 6, Offset 398203, Confidence: 0.81
+Seq 5054, Address 15650431 [NEW OFFSET] Region 14, Offset 970367, Confidence: 1
+Seq 5060, Address 6930136 [NEW OFFSET] Region 6, Offset 638680, Confidence: 0.81
+Seq 5070, Address 25474418 [NEW OFFSET] Region 24, Offset 308594, Confidence: 0.6561
+Seq 5079, Address 13294851 MIS-PREDICTION (REUSE): Region 12, Offset 711939
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 5081, Address 13294852 MIS-PREDICTION (REUSE): Region 12, Offset 711940
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 5083, Address 13294851 MIS-PREDICTION (REUSE): Region 12, Offset 711939
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 12 declared LIVE due to 3 consecutive mispredictions.
+Seq 5128, Address 6506163 [NEW OFFSET] Region 6, Offset 214707, Confidence: 0.81
+Seq 5129, Address 6506204 MIS-PREDICTION (REUSE): Region 6, Offset 214748
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 5130, Address 6506166 MIS-PREDICTION (REUSE): Region 6, Offset 214710
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 5133, Address 6506206 MIS-PREDICTION (REUSE): Region 6, Offset 214750
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 5135, Address 6506173 MIS-PREDICTION (REUSE): Region 6, Offset 214717
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 5136, Address 6370481 MIS-PREDICTION (REUSE): Region 6, Offset 79025
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 5181, Address 22111048 MIS-PREDICTION (REUSE): Region 21, Offset 90952
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 5182, Address 22111080 MIS-PREDICTION (REUSE): Region 21, Offset 90984
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 5183, Address 22111112 MIS-PREDICTION (REUSE): Region 21, Offset 91016
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 5220, Address 15627624 [NEW OFFSET] Region 14, Offset 947560, Confidence: 1
+Seq 5221, Address 15620547 [NEW OFFSET] Region 14, Offset 940483, Confidence: 1
+Seq 5222, Address 15620546 MIS-PREDICTION (REUSE): Region 14, Offset 940482
+   >> Penalizing Region: new confidence = 0.9, misPredCount = 1
+Seq 5224, Address 1181156 MIS-PREDICTION (REUSE): Region 1, Offset 132580
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 5269, Address 17971499 [NEW OFFSET] Region 17, Offset 145707, Confidence: 0.81
+Seq 5270, Address 15614448 [NEW OFFSET] Region 14, Offset 934384, Confidence: 0.9
+Seq 5316, Address 25380015 [NEW OFFSET] Region 24, Offset 214191, Confidence: 0.6561
+Seq 5329, Address 25289241 [NEW OFFSET] Region 24, Offset 123417, Confidence: 0.6561
+Seq 5330, Address 26067185 [NEW OFFSET] Region 24, Offset 901361, Confidence: 0.6561
+Seq 5375, Address 25193338 [NEW OFFSET] Region 24, Offset 27514, Confidence: 0.6561
+Seq 5377, Address 25193349 [NEW OFFSET] Region 24, Offset 27525, Confidence: 0.6561
+Seq 5378, Address 25193138 [NEW OFFSET] Region 24, Offset 27314, Confidence: 0.6561
+Seq 5380, Address 25193211 [NEW OFFSET] Region 24, Offset 27387, Confidence: 0.6561
+Seq 5419, Address 25886857 [NEW OFFSET] Region 24, Offset 721033, Confidence: 0.6561
+Seq 5420, Address 25894750 [NEW OFFSET] Region 24, Offset 728926, Confidence: 0.6561
+Seq 5456, Address 26707673 MIS-PREDICTION (REUSE): Region 25, Offset 493273
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 5457, Address 26440392 [NEW OFFSET] Region 25, Offset 225992, Confidence: 0.6561
+Seq 5459, Address 26705476 MIS-PREDICTION (REUSE): Region 25, Offset 491076
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 5477, Address 15108154 [NEW OFFSET] Region 14, Offset 428090, Confidence: 0.9
+Seq 5480, Address 1181155 MIS-PREDICTION (REUSE): Region 1, Offset 132579
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 5529, Address 26018488 MIS-PREDICTION (REUSE): Region 24, Offset 852664
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 5612, Address 22111144 MIS-PREDICTION (REUSE): Region 21, Offset 91048
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 5639, Address 12579027 [NEW OFFSET] Region 11, Offset 1044691, Confidence: 0.729
+Seq 5654, Address 12578895 [NEW OFFSET] Region 11, Offset 1044559, Confidence: 0.729
+Seq 5656, Address 12579028 [NEW OFFSET] Region 11, Offset 1044692, Confidence: 0.729
+Seq 5663, Address 7098125 MIS-PREDICTION (REUSE): Region 6, Offset 806669
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 5666, Address 6431726 MIS-PREDICTION (REUSE): Region 6, Offset 140270
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 5672, Address 6350566 MIS-PREDICTION (REUSE): Region 6, Offset 59110
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 6 declared LIVE due to 3 consecutive mispredictions.
+Seq 5684, Address 25843523 MIS-PREDICTION (REUSE): Region 24, Offset 677699
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 5688, Address 15070348 MIS-PREDICTION (REUSE): Region 14, Offset 390284
+   >> Penalizing Region: new confidence = 0.81, misPredCount = 2
+Seq 5827, Address 15365749 [NEW OFFSET] Region 14, Offset 685685, Confidence: 0.81
+Seq 5837, Address 15485510 [NEW OFFSET] Region 14, Offset 805446, Confidence: 0.81
+Seq 5838, Address 15832121 [NEW OFFSET] Region 15, Offset 103481, Confidence: 0.81
+Seq 5842, Address 15365748 [NEW OFFSET] Region 14, Offset 685684, Confidence: 0.81
+Seq 5846, Address 12579971 [NEW OFFSET] Region 11, Offset 1045635, Confidence: 0.729
+Seq 5847, Address 18431797 [NEW OFFSET] Region 17, Offset 606005, Confidence: 0.81
+Seq 5848, Address 18431797 MIS-PREDICTION (REUSE): Region 17, Offset 606005
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 5849, Address 18431801 [NEW OFFSET] Region 17, Offset 606009, Confidence: 0.729
+Seq 5850, Address 18431802 [NEW OFFSET] Region 17, Offset 606010, Confidence: 0.729
+Seq 5851, Address 18431803 [NEW OFFSET] Region 17, Offset 606011, Confidence: 0.729
+Seq 5852, Address 15620548 MIS-PREDICTION (REUSE): Region 14, Offset 940484
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 5853, Address 18510149 [NEW OFFSET] Region 17, Offset 684357, Confidence: 0.729
+Seq 5854, Address 15620547 MIS-PREDICTION (REUSE): Region 14, Offset 940483
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 5855, Address 18510150 [NEW OFFSET] Region 17, Offset 684358, Confidence: 0.729
+Seq 5858, Address 15620548 MIS-PREDICTION (REUSE): Region 14, Offset 940484
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 5859, Address 18510149 MIS-PREDICTION (REUSE): Region 17, Offset 684357
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 5860, Address 15620547 MIS-PREDICTION (REUSE): Region 14, Offset 940483
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 5865, Address 12579967 [NEW OFFSET] Region 11, Offset 1045631, Confidence: 0.729
+Seq 5890, Address 16392308 MIS-PREDICTION (REUSE): Region 15, Offset 663668
+   >> Penalizing Region: new confidence = 0.729, misPredCount = 3
+Seq 5896, Address 22110920 MIS-PREDICTION (REUSE): Region 21, Offset 90824
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 21 declared LIVE due to 3 consecutive mispredictions.
+Seq 6008, Address 26440392 MIS-PREDICTION (REUSE): Region 25, Offset 225992
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 6043, Address 18671146 [NEW OFFSET] Region 17, Offset 845354, Confidence: 0.6561
+Seq 6096, Address 12102105 [NEW OFFSET] Region 11, Offset 567769, Confidence: 0.729
+Seq 6115, Address 18278969 [NEW OFFSET] Region 17, Offset 453177, Confidence: 0.6561
+Seq 6204, Address 16478824 [NEW OFFSET] Region 15, Offset 750184, Confidence: 0.729
+Seq 6213, Address 12177548 MIS-PREDICTION (REUSE): Region 11, Offset 643212
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 6258, Address 25843523 MIS-PREDICTION (REUSE): Region 24, Offset 677699
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 6329, Address 16264801 MIS-PREDICTION (REUSE): Region 15, Offset 536161
+   >> Penalizing Region: new confidence = 0.6561, misPredCount = 4
+Seq 6332, Address 16264802 MIS-PREDICTION (REUSE): Region 15, Offset 536162
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 6333, Address 16280295 MIS-PREDICTION (REUSE): Region 15, Offset 551655
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 6336, Address 16264801 MIS-PREDICTION (REUSE): Region 15, Offset 536161
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 6476, Address 18607067 [NEW OFFSET] Region 17, Offset 781275, Confidence: 0.6561
+Seq 6482, Address 1181156 MIS-PREDICTION (REUSE): Region 1, Offset 132580
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 1 declared LIVE due to 3 consecutive mispredictions.
+Seq 6508, Address 18526115 MIS-PREDICTION (REUSE): Region 17, Offset 700323
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 6523, Address 15620545 MIS-PREDICTION (REUSE): Region 14, Offset 940481
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 6541, Address 15782835 MIS-PREDICTION (REUSE): Region 15, Offset 54195
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 6572, Address 26705476 MIS-PREDICTION (REUSE): Region 25, Offset 491076
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 6608, Address 15070348 MIS-PREDICTION (REUSE): Region 14, Offset 390284
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 6612, Address 26068982 MIS-PREDICTION (REUSE): Region 24, Offset 903158
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 6658, Address 26466668 MIS-PREDICTION (REUSE): Region 25, Offset 252268
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 6929, Address 26237347 MIS-PREDICTION (REUSE): Region 25, Offset 22947
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 6977, Address 26084593 MIS-PREDICTION (REUSE): Region 24, Offset 918769
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 6980, Address 26084594 MIS-PREDICTION (REUSE): Region 24, Offset 918770
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 24 declared LIVE due to 3 consecutive mispredictions.
+Seq 7027, Address 15108267 MIS-PREDICTION (REUSE): Region 14, Offset 428203
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 7086, Address 12339989 MIS-PREDICTION (REUSE): Region 11, Offset 805653
+   >> Penalizing Region: new confidence = 0.59049, misPredCount = 5
+Seq 7089, Address 12339990 MIS-PREDICTION (REUSE): Region 11, Offset 805654
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 7090, Address 15922749 MIS-PREDICTION (REUSE): Region 15, Offset 194109
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 7091, Address 15922761 MIS-PREDICTION (REUSE): Region 15, Offset 194121
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 15 declared LIVE due to 3 consecutive mispredictions.
+Seq 7097, Address 12339989 MIS-PREDICTION (REUSE): Region 11, Offset 805653
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 7190, Address 26444377 MIS-PREDICTION (REUSE): Region 25, Offset 229977
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 25 declared LIVE due to 3 consecutive mispredictions.
+Seq 7552, Address 15620548 MIS-PREDICTION (REUSE): Region 14, Offset 940484
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 14 declared LIVE due to 3 consecutive mispredictions.
+Seq 8174, Address 12552971 MIS-PREDICTION (REUSE): Region 11, Offset 1018635
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 8605, Address 12484578 MIS-PREDICTION (REUSE): Region 11, Offset 950242
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 9569, Address 17971499 MIS-PREDICTION (REUSE): Region 17, Offset 145707
+   >> Penalizing Region: new confidence = 0.531441, misPredCount = 6
+Seq 9606, Address 18378379 MIS-PREDICTION (REUSE): Region 17, Offset 552587
+   >> Penalizing Region: new confidence = 0.478297, misPredCount = 7
+Seq 9665, Address 18380117 MIS-PREDICTION (REUSE): Region 17, Offset 554325
+   >> Penalizing Region: new confidence = 0.430467, misPredCount = 8
+Seq 10478, Address 531887 MIS-PREDICTION (REUSE): Region 0, Offset 531887
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 10480, Address 531896 MIS-PREDICTION (REUSE): Region 0, Offset 531896
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 0 declared LIVE due to 3 consecutive mispredictions.
+Seq 10789, Address 12102105 MIS-PREDICTION (REUSE): Region 11, Offset 567769
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 11 declared LIVE due to 3 consecutive mispredictions.
+Seq 11366, Address 18569148 MIS-PREDICTION (REUSE): Region 17, Offset 743356
+   >> Penalizing Region: new confidence = 0.38742, misPredCount = 9
+Seq 11550, Address 18607067 MIS-PREDICTION (REUSE): Region 17, Offset 781275
+   >> Penalizing Region: new confidence = 0.348678, misPredCount = 10
+   >>> Region 17 declared LIVE due to 3 consecutive mispredictions.
+
+--- Final Evaluation ---
+Total Requests: 1073405
+Dead Predictions Attempted: 1772
+Live Region Predictions Skipped: 1068552
+Total Mis-Predictions (Reused entries): 260
+Total Regions Declared LIVE: 26
+Regions Still Treated as DEAD: 0
+Final Victim Buffer Size: 1772
+Live Region IDs: 17 11 0 14 25 15 24 1 21 6 12 20 2 9 22 3 16 18 5 23 10 8 19 13 4 7 

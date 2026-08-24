@@ -1,0 +1,48 @@
+🔍 Cluster-wise label distribution:
+label         0        1
+cluster                 
+0        604212   943048
+1        148873  1150993
+2        171516  1261137
+3        696051  1250893
+4        153324  1483765
+
+📊 Percentage of Dead (label=1) in Each Cluster:
+label            0          1
+cluster                      
+0        39.050450  60.949550
+1        11.452950  88.547050
+2        11.971915  88.028085
+3        35.750951  64.249049
+4         9.365648  90.634352
+///// upper output is for mod 256
+
+🔍 Cluster-wise label distribution:
+label         0        1
+cluster
+0        237886  1969992
+1        194572  1728905
+2        716833  1316564
+3        624685  1074375
+
+📊 Percentage of Dead (label=1) in Each Cluster:   
+label            0          1
+cluster
+0        10.774418  89.225582
+1        10.115640  89.884360
+2        35.252978  64.747022
+3        36.766506  63.233494
+
+Classifier Accuracy: 0.9999
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00    441576
+           1       1.00      1.00      1.00    384695
+           2       1.00      1.00      1.00    406680
+           3       1.00      1.00      1.00    339812
+
+    accuracy                           1.00   1572763
+   macro avg       1.00      1.00      1.00   1572763
+weighted avg       1.00      1.00      1.00   1572763

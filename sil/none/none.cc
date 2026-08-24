@@ -18,7 +18,7 @@
  */
 
 #include "sil/none/none.hh"
-
+#include "simplessd/icl/global_point.hh"
 #include "simplessd/util/algorithm.hh"
 
 namespace SIL {
@@ -31,7 +31,7 @@ Driver::Driver(Engine &e, SimpleSSD::ConfigReader &conf)
 }
 
 Driver::~Driver() {
-  delete pHIL;
+  delete pHIL;;
 }
 
 void Driver::init(std::function<void()> &func) {
@@ -42,13 +42,13 @@ void Driver::init(std::function<void()> &func) {
 
   auto eid = engine.allocateEvent([this](uint64_t) { beginFunction(); });
   engine.scheduleEvent(eid, 0);
-
-  SimpleSSD::info("SIL::None::Driver: Total SSD capacity: %" PRIu64 " bytes",
-                  totalLogicalPages * logicalPageSize);
+   printf("SIL::None::Driver: Total SSD capacity: %" PRIu64 " GB\n",
+                  (((totalLogicalPages * logicalPageSize)/1024)/1024)/1024);
+  SimpleSSD::info("SIL::None::Driver: Total SSD capacity: %" PRIu64 " GB",
+                  (((totalLogicalPages * logicalPageSize)/1024)/1024)/1024);
   SimpleSSD::info("SIL::None::Driver: Logical Page Size: %" PRIu32 " bytes",
                   logicalPageSize);
 }
-
 void Driver::getInfo(uint64_t &bytesize, uint32_t &minbs) {
   bytesize = totalLogicalPages * logicalPageSize;
   minbs = 512;
@@ -57,14 +57,59 @@ void Driver::getInfo(uint64_t &bytesize, uint32_t &minbs) {
 void Driver::submitIO(BIL::BIO &bio) {
   SimpleSSD::HIL::Request req;
   auto *pFunc = new std::function<void(uint64_t)>(bio.callback);
-
+//printf("bits used to represent he size of ssd %lu\n",nlogicalpagesinSSD);
+//printf("RequestReached to none at submitted at %lu\n", bio.submittedAt);
   // Convert to request
+  entriesProcessed[0]++;
+  uint64_t incomingRequestAddress =bio.offset / logicalPageSize;
+    // uint64_t incomingRequestAddress =bio.offset ;
+ // uint64_t numBits = (uint64_t)(log2(incomingRequestAddress)) + 1;
+   uint64_t mask = (uint64_t)(log2(nlogicalpagesinSSD)) + 1;
+
+//printf("Number of bits needed: %lu mask %lu\n", numBits,mask);
+//std::exit(0);
+  if(incomingRequestAddress <= nlogicalpagesinSSD)
+  {
   req.reqID = bio.id;
-  req.range.slpn = bio.offset / logicalPageSize;
+  req.range.slpn = incomingRequestAddress; // which page the request belongs to 
   req.range.nlp = DIVCEIL(bio.length, logicalPageSize);
-  req.offset = bio.offset % logicalPageSize;
+  req.offset =bio.offset % logicalPageSize;
   req.length = bio.length;
   req.context = (void *)bio.id;
+  }
+  else{
+     
+
+   
+   uint64_t extractMask = (1ull << mask) - 1;  //this gives all the ones
+   
+    uint64_t extractedBits = incomingRequestAddress & (extractMask);// this is the actual request in the size of ssd
+    //uint64_t remainingBits = incomingRequestAddress & (~extractMask);
+    //printf(" incom %lu extrmask %lu extrBits %lu \t",incomingRequestAddress,extractMask,extractedBits);
+    //printf("IR %lu extractMask %lu extractedBits %lu \t ",incomingRequestAddress,extractMask,extractedBits);
+    //incomingRequestAddress &= extractMask;
+    extractedBits %= nlogicalpagesinSSD;
+    incomingRequestAddress=extractedBits;
+     mask = (int)(log2(incomingRequestAddress)) + 1;
+//printf("\toutgoing %lu bits %lu\n", incomingRequestAddress,mask);
+    // Display the modified outgoing request address
+   
+ //bio.offset =incomingRequestAddress;
+    req.reqID = bio.id;
+  req.range.slpn = incomingRequestAddress; // which page the request belongs to 
+  req.range.nlp = DIVCEIL(bio.length, logicalPageSize);
+  req.offset =0;
+  req.length = bio.length; 
+  req.context = (void *)bio.id;
+  if(req.range.slpn > nlogicalpagesinSSD)
+  {
+    printf("********************************slp %lu OUTSide Range %lu mask %lu\n", req.range.slpn,nlogicalpagesinSSD,mask);
+  }
+  }
+ // printf("incoming %lu bits %lu\n",incomingRequestAddress,numBits);
+  //printf("NONE.CC Req Id %lu Range SLPn %lu Range NLPn %lu offset %lu Length %lu\n",req.reqID,req.range.slpn,req.range.nlp,req.offset,req.length);
+  //printf("NONE Req Id: %lu Old offset: %lu SLPN: %lu Range N: %lu NewOffset: %lu\n",req.reqID,bio.offset,req.range.slpn,req.range.nlp,req.offset);
+  
   req.function = [pFunc](uint64_t, void *context) {
     pFunc->operator()((uint64_t)context);
     delete pFunc;
@@ -74,6 +119,7 @@ void Driver::submitIO(BIL::BIO &bio) {
   switch (bio.type) {
     case BIL::BIO_READ:
       pHIL->read(req);
+      //printf("this is function in SIL with read request.\n");
       break;
     case BIL::BIO_WRITE:
       pHIL->write(req);
@@ -93,6 +139,7 @@ void Driver::initStats(std::vector<SimpleSSD::Stats> &list) {
   pHIL->getStatList(list, "");
   SimpleSSD::getCPUStatList(list, "cpu");
 }
+
 
 void Driver::getStats(std::vector<double> &values) {
   pHIL->getStatValues(values);

@@ -1,0 +1,9 @@
+==================================================
+REGION PURITY ANALYSIS
+==================================================
+Trace File:  prn_0_reqids.txt
+Region Size: 256 LPNs
+Segments:    10
+Mapping:     Base-4 Exponential
+==================================================
+

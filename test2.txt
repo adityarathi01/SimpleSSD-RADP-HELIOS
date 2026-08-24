@@ -1,0 +1,10 @@
+
+--- Final Evaluation ---
+Total Requests: 4181323
+Total Prediction to Make For Live or dead : 1245592
+Dead Predictions Attempted: 383158
+Live Region Predictions Skipped: 674697
+Total Mis-Predictions (Reused entries): 187737
+Cache Insertions: 862434 Cache Hits: 2935731, Cache Misses: 1245592
+Total Regions Declared LIVE: 83
+Regions Still Treated as DEAD: 50

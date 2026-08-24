@@ -1,38 +1,142 @@
-# CMake Temporary Files
+# =====================================================================
+# Build Outputs
+# =====================================================================
 CMakeFiles/
 *.cmake
 CMakeCache.txt
-
-# SimpleSSD output
+cmake_install.cmake
+Makefile
+*.o
+*.s
 libsimplessd.a
 libmcpat.a
 simplessd-standalone
 
-# Visual Studio Specific
+# =====================================================================
+# Simulation Result Directories (date-named output folders)
+# =====================================================================
+*_20M/
+*_10M/
+*_results*/
+*_RADP*/
+*_gcefficiencytracker/
+*_Motivation*/
+*_Heterogeneity*/
+*_PHFTL*/
+*_Midas*/
+*_ML*/
+*_oracle*/
+*_logoracle*/
+sweep_results_RADP/
+finalRun/
+test_run/
+HELIOS/
+SepObservation/
+500/
+bil/
+igl/
+sil/
+
+# =====================================================================
+# Trace / Oracle / Data Files (too large for GitHub)
+# =====================================================================
+lpn_reqid_traces/
+timeintdiff_traces/
+oracle_traces/
+updated_oracle_traces/
+oracle_generator.py
+oracle_traces
+updated_oracle_traces*
+
+# Large standalone data/trace files
+*.csv
+offsetSize.txt
+deadStat.txt
+notsingleOffset.txt
+ad2.txt
+rsrch_0_msr.txt
+small_trace.txt
+st1PMbAJ
+stEFSjka
+stJW2xn2
+stk7BVqH
+newoffsetRegion.txt
+newfileWorkNewFe.csv
+newfileWorking1.csv
+newfileWorkingsrc1.csv
+hashmps.csv
+features_window.csv
+misclassified_addresses.csv
+output.csv
+prn_AccessCount.csv
+
+# =====================================================================
+# Compiled Binaries / Executables
+# =====================================================================
+a.out
+ad
+multiFileTest
+myprogram
+newPenn
+newVictimCache
+op
+opr
+optiPen
+optimalPenalize
+pen
+pen11
+pen2
+pen3
+pen4
+pen5
+pen6
+penn
+predictor
+profile
+profiles
+RAD
+re
+reg
+regVsHitrate
+regVsHitrate2
+tester
+trueReg
+victim
+
+# =====================================================================
+# IDE / Editor Specific
+# =====================================================================
 .vs/
 Debug/
 Release/
-Win32/
-MinSizeRel/
-RelWithDebInfo/
-SimpleSSD-Standalone.dir
+.vscode/
+*.code-workspace
 *.sdf
 *.db
 *.opendb
-*.filters
-*.vcxproj
-*.vcproj
-*.sln
+*.swp
+*.bak
+*.bak2
+*.save
+*.debug
+*.original
+*.ccq
 
-# Make Specific
-Makefile
-*.o
-*.s
+# =====================================================================
+# Python Cache
+# =====================================================================
+__pycache__/
+*.pyc
+*.pyo
 
-# Atom Specific
-.clang_complete
-compile_flags.txt
-
-# VSCode Specific
-.vscode/
-*.code-workspace
+# =====================================================================
+# Misc Large / Temp Files
+# =====================================================================
+*.txt.csv
+cout.txt
+ecout.txt
+outputtest.txt
+LOG_FILE_PATH
+datapoints.txt
+screenDetails.txt
+simpledata.txt

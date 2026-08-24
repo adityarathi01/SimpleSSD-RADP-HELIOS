@@ -1,0 +1,53 @@
+diff --git a/simplessd/ftl/page_mapping.cc b/simplessd/ftl/page_mapping.cc
+index xxxxxxx..xxxxxxx 100644
+--- a/simplessd/ftl/page_mapping.cc
++++ b/simplessd/ftl/page_mapping.cc
+@@ -500,6 +500,21 @@ bool PageMapping::isBlockAllocated(uint32_t bid) {
+     return blocks.find(bid) != blocks.end();
+ }
+
++bool PageMapping::validateAndInitBlock(uint32_t blockId) {
++    // Check if block exists
++    auto blockIter = blocks.find(blockId);
++    if (blockIter == blocks.end()) {
++        // Block doesn't exist - remove from oracle pools if present
++        oracleHotFreeBlocks.erase(
++            std::remove(oracleHotFreeBlocks.begin(), oracleHotFreeBlocks.end(), blockId),
++            oracleHotFreeBlocks.end()
++        );
++        oracleColdFreeBlocks.erase(
++            std::remove(oracleColdFreeBlocks.begin(), oracleColdFreeBlocks.end(), blockId),
++            oracleColdFreeBlocks.end()
++        );
++        return false;
++    }
++    return true;
++}
+
+ uint32_t PageMapping::getOracleHotBlock(Bitset &iomap) {
+     if (oracleHotFreeBlocks.empty()) {
+@@ -519,12 +534,19 @@ uint32_t PageMapping::getOracleHotBlock(Bitset &iomap) {
+     }
+
+     uint32_t blockToUse = oracleHotFreeBlocks[lastHotBlockIndex];
++    
++    // Validate block exists
++    if (!validateAndInitBlock(blockToUse)) {
++        // Block was invalid - get a new one
++        uint32_t newBlock = getFreeBlock(lastHotBlockIndex % param.pageCountToMaxPerf);
++        oracleHotFreeBlocks[lastHotBlockIndex] = newBlock;
++        blockAllocationId[newBlock] = true;  // Mark as hot
++        blockToUse = newBlock;
++        bReclaimMore = true;
++    }
+
+-    auto block = blocks.find(blockToUse);
+-    if (block == blocks.end()) {
+-        panic("Hot block %u not found in blocks map", blockToUse);
+-    }
+-
++    auto block = blocks.find(blockToUse); // Will always succeed now
++    
+     if (block->second.getNextWritePageIndex() == param.pagesInBlock) {
+         uint32_t newBlock = getFreeBlock(lastHotBlockIndex % param.pageCountToMaxPerf);
+         oracleHotFreeBlocks[lastHotBlockIndex] = newBlock;

@@ -103,7 +103,7 @@ PageMapping::PageMapping(ConfigReader &c, Parameter &p, PAL::PAL *l,
   for (uint32_t i = 0; i < param.totalPhysicalBlocks; i++) {
     freeBlocks.emplace_back(
         Block(i, param.pagesInBlock,
-              param.ioUnitInPage));  // free block list with the defualt values
+              param.ioUnitInPage));  // free block list with the default values
   }
 
   nFreeBlocks = param.totalPhysicalBlocks;
@@ -232,6 +232,16 @@ PageMapping::PageMapping(ConfigReader &c, Parameter &p, PAL::PAL *l,
     printf("[RADP] Predictor initialized (Knob: %s)\n", ::enableRADP ? "ON" : "OFF");
   }
 
+  if (::enableHELIOS) {
+    // HELIOS is self-contained: it owns its own RADP lifetime engine. Enable
+    // the workload-level cold-start prior for that engine (global read only by
+    // the predictor; has no effect on any other mode in a HELIOS run).
+    ::enableRADPGlobalConsensus = true;
+    heliosManager = new HeliosManager();
+    printf("[HELIOS] Manager initialized (Knob: ON) | K=%u regionShiftBit=%d\n",
+           ::numLogSegments, ::regionShiftBit);
+  }
+
   bRandomTweak = conf.readBoolean(CONFIG_FTL, FTL_USE_RANDOM_IO_TWEAK);
   bitsetSize = bRandomTweak ? param.ioUnitInPage : 1;
   pFTL->getInfo();
@@ -259,6 +269,16 @@ PageMapping::~PageMapping() {
       printf("[RADP_SUMMARY] Total ERST Hits: %lu\n", radpPredictor->ERSTHitCount());
       printf("[RADP_SUMMARY] Total RST Evictions: %lu\n", radpPredictor->EvictionCount());
       delete radpPredictor;
+  }
+
+  if (heliosManager) {
+      printf("[HELIOS_SUMMARY] HostWrites: %lu | Overwrites: %lu | GCMoves: %lu | ColdReinf: %lu\n",
+             heliosManager->hostWrites(), heliosManager->overwrites(),
+             heliosManager->gcMoves(), heliosManager->coldReinforcements());
+      printf("[HELIOS_SUMMARY] RST Size: %u | RST Evictions: %lu\n",
+             heliosManager->rstSize(), heliosManager->rstEvictions());
+      delete heliosManager;
+      heliosManager = nullptr;
   }
   
   if (::enableMotivationTracker && motivationTracker) {
@@ -1382,6 +1402,101 @@ uint32_t PageMapping::getLogSegmentBlock(uint32_t segmentNumber, Bitset &iomap) 
     }
     
     return blockToUse;
+}
+
+// ---------- getHeliosSegmentBlock (sequential "death-time cohesive" fill) ----------
+//
+// Unlike getLogSegmentBlock, which round-robins writes across ALL blocks in a
+// segment pool (so every block accumulates writes spread across the whole
+// trace -> wide death-time spread), HELIOS fills ONE active block to
+// completion before rolling to the next. Each sealed block therefore holds a
+// contiguous run of writes from a narrow time window; combined with the
+// lifetime-class separation from the predictor, co-located pages die in a
+// narrow window -> victim blocks invalidate together -> lower WA.
+uint32_t PageMapping::getHeliosSegmentBlock(uint32_t segmentNumber, Bitset &iomap) {
+    if (segmentNumber >= numLogSegments) {
+        printf("[HELIOS][WARN] Invalid segment number %u, using segment 0\n", segmentNumber);
+        segmentNumber = 0;
+    }
+    if (logSegmentBlocks[segmentNumber].empty()) {
+        panic("HELIOS log segment %u is empty", segmentNumber);
+    }
+    if (iomap.size() != lastLogSegmentIOMap[segmentNumber].size()) {
+        panic("HELIOS IOMap size mismatch in log segment %u", segmentNumber);
+    }
+
+    // Stripe bookkeeping (for parallelism modelling only). HELIOS does NOT use
+    // it to advance the pool slot — the active block is only rolled on full.
+    if (!bRandomTweak || (lastLogSegmentIOMap[segmentNumber] & iomap).any()) {
+        lastLogSegmentIOMap[segmentNumber] = iomap;
+    } else {
+        lastLogSegmentIOMap[segmentNumber] |= iomap;
+    }
+
+    const uint32_t poolSize =
+        static_cast<uint32_t>(logSegmentBlocks[segmentNumber].size());
+    uint32_t idx = lastLogSegmentIndex[segmentNumber];
+
+    // Walk pool slots starting at the active one. Reuse the current block until
+    // it is full; on full, seal and advance to the next slot (epoch boundary).
+    for (uint32_t guard = 0; guard <= poolSize; ++guard) {
+        uint32_t bid = logSegmentBlocks[segmentNumber][idx];
+        auto it = blocks.find(bid);
+
+        const bool valid = (it != blocks.end()) &&
+                           blockAllocationId.count(bid) &&
+                           blockAllocationId[bid] == segmentNumber;
+
+        if (valid) {
+            if (it->second.getNextWritePageIndex() != param.pagesInBlock) {
+                // Active, segment-owned, not full -> keep filling here.
+                lastLogSegmentIndex[segmentNumber] = idx;
+                return bid;
+            }
+            // Full -> seal this block, roll to the next slot (death-time epoch).
+            idx = (idx + 1) % poolSize;
+            bReclaimMore = true;
+            continue;
+        }
+
+        // Slot block is missing/erased/re-tagged -> pull a fresh free block with
+        // segment affinity and pin it to this slot.
+        uint32_t replacement = 0;
+        bool found = false;
+        for (uint32_t attempt = 0;
+             attempt < param.pageCountToMaxPerf && !found; ++attempt) {
+            uint32_t cand = getFreeBlock((idx + attempt) % param.pageCountToMaxPerf);
+            if (!blockAllocationId.count(cand) ||
+                blockAllocationId[cand] == segmentNumber) {
+                replacement = cand;
+                found = true;
+            }
+        }
+        if (!found) {
+            replacement = getFreeBlock(idx % param.pageCountToMaxPerf);
+        }
+        auto repIt = blocks.find(replacement);
+        if (repIt == blocks.end()) {
+            panic("HELIOS replacement block %u missing in blocks map", replacement);
+        }
+        logSegmentBlocks[segmentNumber][idx] = replacement;
+        blockAllocationId[replacement] = segmentNumber;
+        lastLogSegmentIndex[segmentNumber] = idx;
+        return replacement;
+    }
+
+    // Fallback: every slot was full -> allocate a fresh block into the active
+    // slot so the write can proceed (GC will reclaim space shortly).
+    uint32_t replacement = getFreeBlock(idx % param.pageCountToMaxPerf);
+    auto repIt = blocks.find(replacement);
+    if (repIt == blocks.end()) {
+        panic("HELIOS fallback replacement block %u missing in blocks map", replacement);
+    }
+    logSegmentBlocks[segmentNumber][idx] = replacement;
+    blockAllocationId[replacement] = segmentNumber;
+    lastLogSegmentIndex[segmentNumber] = idx;
+    bReclaimMore = true;
+    return replacement;
 }
 
 // // ---------- getOracleHotBlock ----------
@@ -2818,6 +2933,48 @@ void PageMapping::selectVictimBlock(
     bReclaimMore = false;
   }
 
+  // ===== HELIOS: segment-aware cost-benefit victim selection =====
+  // Overrides the default global-greedy policy when the HELIOS knob is on.
+  // Cheap low-valid hot blocks are reclaimed first; expensive high-valid cold
+  // blocks are deferred until free space is tight (see HeliosManager::victimScore).
+  if (::enableHELIOS && ::enableHeliosSegAwareGC && heliosManager) {
+    std::vector<std::pair<uint32_t, double>> hweight;
+    hweight.reserve(blocks.size());
+    const double fr = freeBlockRatio();
+
+    for (auto &iter : blocks) {
+      // Only fully-written blocks are GC candidates.
+      if (iter.second.getNextWritePageIndex() != param.pagesInBlock) {
+        continue;
+      }
+      uint32_t seg = numLogSegments - 1;
+      auto ai = blockAllocationId.find(iter.first);
+      if (ai != blockAllocationId.end()) {
+        seg = ai->second;
+      }
+      const uint64_t la = iter.second.getLastAccessedTime();
+      const double age = (tick > la) ? static_cast<double>(tick - la) : 1.0;
+      const double score = heliosManager->victimScore(
+          iter.second.getValidPageCountRaw(), param.pagesInBlock, age, seg,
+          numLogSegments, fr);
+      hweight.push_back({iter.first, score});
+    }
+
+    // Higher score = better victim. Sort descending, take nBlocks.
+    std::sort(hweight.begin(), hweight.end(),
+              [](const std::pair<uint32_t, double> &a,
+                 const std::pair<uint32_t, double> &b) -> bool {
+                return a.second > b.second;
+              });
+
+    nBlocks = MIN(nBlocks, hweight.size());
+    for (uint64_t i = 0; i < nBlocks; i++) {
+      list.push_back(hweight.at(i).first);
+    }
+    tick += applyLatency(CPU::FTL__PAGE_MAPPING, CPU::SELECT_VICTIM_BLOCK);
+    return;
+  }
+
   // Calculate weights of all blocks
   //   // sending the weight vector, policy and the time
 
@@ -3327,6 +3484,9 @@ if (policy == CACHED_GC)  //@CachedGC
                       if (::enableRADP) {
                           radpPredictor->NotifyGCMove(lpns.at(idx));
                       }
+                      if (::enableHELIOS) {
+                          heliosManager->onGcMove(lpns.at(idx));
+                      }
                       // Issue Write
                       req.blockIndex = newBlockIdx;
                       req.pageIndex = newPageIdx;
@@ -3390,6 +3550,9 @@ if (policy == CACHED_GC)  //@CachedGC
                     stat.victimToFreeMovements++;
                     if (::enableRADP) {
                         radpPredictor->NotifyGCMove(lpns.at(idx));
+                    }
+                    if (::enableHELIOS) {
+                        heliosManager->onGcMove(lpns.at(idx));
                     }
                     // Issue Write
                     req.blockIndex = newBlockIdx;
@@ -3631,6 +3794,29 @@ if (::oracleRun) {
         }
         // Passive GC learning: only updates existing RST entries
         radpPredictor->NotifyGCMove(lpn);
+      }
+      else if (::enableHELIOS) {
+        uint64_t lpn = lpns[0];
+        // Read-only lifetime lookup for the migrated page (no RST churn),
+        // then sequential death-time-cohesive placement in that segment.
+        uint32_t segment = heliosManager->peekSegment(lpn);
+        blockToUse = ::enableHeliosDeathTime
+                         ? getHeliosSegmentBlock(segment, bit)
+                         : getLogSegmentBlock(segment, bit);
+        freeBlock = blocks.find(blockToUse);
+        if (freeBlock == blocks.end()) {
+            blockToUse = getLastFreeBlock(bit);
+            freeBlock = blocks.find(blockToUse);
+        }
+        if (segment < 32) {
+            ftlStats.gcSegmentMoves[segment]++;
+            uint32_t sourceSeg = 0;
+            auto itAlloc = blockAllocationId.find(iter);
+            if (itAlloc != blockAllocationId.end()) sourceSeg = itAlloc->second;
+            if (sourceSeg < 32) ftlStats.migrationMatrix[sourceSeg][segment]++;
+        }
+        // Note: cold reinforcement (onGcMove) is invoked at the actual page
+        // relocation sites, matching RADP's NotifyGCMove placement.
       }
 
     // ------------------------
@@ -4313,16 +4499,18 @@ void PageMapping::writeInternal(Request &req, uint64_t &tick, bool sendToPAL) {
         (::enableLogOracle && ::enableRegionML) ||
         (::enableLogOracle && ::enableRADP) ||
         (::enableRegionML && ::enableRADP) ||
+        (::enableHELIOS && (oracleRun || ::enableLogOracle || ::enableRegionML || ::enableRADP || ::enableMiDAS || ::enablePHFTL || useHistoryBasedPrediction)) ||
         (::enablePHFTL && (oracleRun || ::enableLogOracle || ::enableRegionML || ::enableRADP || useHistoryBasedPrediction))) {
-        panic("Enable only ONE of: oracleRun, ::enableLogOracle, ::enableRegionML, ::enableRADP, useHistoryBasedPrediction, ::enablePHFTL.");
+        panic("Enable only ONE of: oracleRun, ::enableLogOracle, ::enableRegionML, ::enableRADP, ::enableHELIOS, useHistoryBasedPrediction, ::enablePHFTL.");
     }
 
-    enum class Mode { Baseline, OracleTemp, LogOracle, ML, History, PHFTL, MiDAS, RADP };
+    enum class Mode { Baseline, OracleTemp, LogOracle, ML, History, PHFTL, MiDAS, RADP, HELIOS };
 
     Mode mode = Mode::Baseline;
 
     if (sendToPAL) {
-    if (::enablePHFTL)               mode = Mode::PHFTL;
+    if (::enableHELIOS)              mode = Mode::HELIOS; // ✅ HELIOS (checked first; self-contained)
+    else if (::enablePHFTL)          mode = Mode::PHFTL;
     else if (::enableMiDAS)          mode = Mode::MiDAS;  // ✅ NEW: MiDAS mode
     else if (useHistoryBasedPrediction) mode = Mode::History;
     else if (::enableLogOracle)      mode = Mode::LogOracle;  // ✅ UPDATED: Use global knob
@@ -4392,6 +4580,15 @@ void PageMapping::writeInternal(Request &req, uint64_t &tick, bool sendToPAL) {
                 }
                 break;
 
+            case Mode::HELIOS:
+                if (!logSegmentsInitialized) {
+                    blockAllocationId.clear();
+                    populateLogSegments();   // reuse the K weighted log-segment pools
+                    logSegmentsInitialized = true;
+                    printf("HELIOS: %u log segments initialized\n", ::numLogSegments);
+                }
+                break;
+
             default: break;
         }
     }
@@ -4424,6 +4621,11 @@ void PageMapping::writeInternal(Request &req, uint64_t &tick, bool sendToPAL) {
     if (::enableRADP && sendToPAL) {
         mlSegment = radpPredictor->PredictSegment(lpn);
         printf("[RADP_PREDICT] %lu,%lu,%u\n", lpn, ::myIoCount, mlSegment);
+    }
+    if (::enableHELIOS && sendToPAL) {
+        // Single prediction per write (no per-write log spam); reused for both
+        // placement and the accuracy check in the HELIOS update below.
+        mlSegment = heliosManager->predictSegment(lpn);
     }
 
     /* Trial ML code commented out
@@ -4600,6 +4802,17 @@ void PageMapping::writeInternal(Request &req, uint64_t &tick, bool sendToPAL) {
                 if (mlSegment < 32) ftlStats.segmentWrites[mlSegment]++;
                 break;
 
+            case Mode::HELIOS: {
+                // mlSegment already holds the HELIOS lifetime prediction.
+                // Death-time-cohesive sequential fill, unless ablated to the
+                // RADP-style round-robin getter.
+                blockToUse = ::enableHeliosDeathTime
+                                 ? getHeliosSegmentBlock(mlSegment, req.ioFlag)
+                                 : getLogSegmentBlock(mlSegment, req.ioFlag);
+                if (mlSegment < 32) ftlStats.segmentWrites[mlSegment]++;
+                break;
+            }
+
             case Mode::Baseline:
                 blockToUse = getLastFreeBlock(req.ioFlag);
                 break;
@@ -4654,13 +4867,24 @@ if (lpnLastWrite == 0) {
 
     // ====== RADP Update ======
     if (::enableRADP && sendToPAL) {
+        // Advance the write-only sequence counter. Δ (rewrite distance) must be
+        // measured in host *write* events, not total I/O — ::myIoCount increments
+        // on reads too (hil.cc), which would inflate Δ on read-heavy traces.
+        ++radpWriteSeq;
         if (hadExistingMapping) {
-            uint64_t dist = ::myIoCount - radpLastWriteIdx[lpn];
+            uint64_t dist = radpWriteSeq - radpLastWriteIdx[lpn];
             uint32_t label = radpPredictor->MapDistanceToSegment(dist);
             uint32_t region = static_cast<uint32_t>(lpn >> ::regionShiftBit);
             radpPredictor->UpdateRegion(region, label);
         }
-        radpLastWriteIdx[lpn] = ::myIoCount;
+        radpLastWriteIdx[lpn] = radpWriteSeq;
+    }
+
+    // ====== HELIOS Update ======
+    if (::enableHELIOS && sendToPAL) {
+        // Self-contained: advances write-only Δ counter, scores prediction
+        // accuracy, and feeds the model. mlSegment is the placement segment.
+        heliosManager->onHostWrite(lpn, hadExistingMapping, mlSegment);
     }
 
 
@@ -5824,7 +6048,118 @@ void PageMapping::printFtlStats() {
 
   printf("---------------------------------------------------------------------"
          "-----------------------------------------------\n");
+
+  if (::enableHELIOS && heliosManager) {
+    dumpHeliosStats();
+  }
 }
+
+// ---------------------------------------------------------------------------
+// dumpHeliosStats — end-of-run report that answers the ICCD reviewer asks:
+//   - segment prediction accuracy (R3, R4)
+//   - per-segment occupancy / write volume (R2a)
+//   - per-segment erase counts + wear imbalance (R2c)
+//   - honest per-LPN metadata footprint (R4)
+//   - RST hit / eviction rates (R4)
+// ---------------------------------------------------------------------------
+void PageMapping::dumpHeliosStats() {
+  const uint32_t K = numLogSegments;
+
+  printf("\n================================ HELIOS STATS "
+         "================================\n");
+
+  // ---- Prediction accuracy ------------------------------------------------
+  const uint64_t scored = heliosManager->predScored();
+  printf("[HELIOS] Prediction accuracy (placement segment vs realized lifetime):\n");
+  if (scored > 0) {
+    printf("  scored overwrites : %lu\n", scored);
+    printf("  exact-segment     : %lu (%.2f%%)\n", heliosManager->predExact(),
+           100.0 * heliosManager->predExact() / scored);
+    printf("  within +/-1 seg   : %lu (%.2f%%)\n", heliosManager->predWithin1(),
+           100.0 * heliosManager->predWithin1() / scored);
+    printf("  mean abs seg error: %.3f\n", heliosManager->predMeanAbsErr());
+  } else {
+    printf("  (no overwrite pairs observed)\n");
+  }
+
+  // ---- RST behaviour ------------------------------------------------------
+  const uint64_t hits = heliosManager->rstHits();
+  const uint64_t misses = heliosManager->rstMisses();
+  const uint64_t lookups = hits + misses;
+  printf("[HELIOS] RST: size=%u  hits=%lu  misses=%lu  hitRate=%.2f%%  evictions=%lu\n",
+         heliosManager->rstSize(), hits, misses,
+         lookups ? 100.0 * hits / lookups : 0.0, heliosManager->rstEvictions());
+
+  // ---- Per-segment occupancy + erase counts (single pass over blocks) -----
+  std::vector<uint64_t> segBlocks(K, 0), segValid(K, 0), segErases(K, 0);
+  uint64_t totalErases = 0, totalBlocks = 0;
+  double sumErase = 0.0, sumEraseSq = 0.0;
+  uint32_t minErase = 0xFFFFFFFFu, maxErase = 0;
+
+  for (auto &it : blocks) {
+    uint32_t seg = K - 1;
+    auto ai = blockAllocationId.find(it.first);
+    if (ai != blockAllocationId.end() && ai->second < K) seg = ai->second;
+
+    const uint32_t ec = it.second.getEraseCount();
+    segBlocks[seg]++;
+    segValid[seg] += it.second.getValidPageCount();
+    segErases[seg] += ec;
+
+    totalErases += ec;
+    totalBlocks++;
+    sumErase += ec;
+    sumEraseSq += static_cast<double>(ec) * ec;
+    if (ec < minErase) minErase = ec;
+    if (ec > maxErase) maxErase = ec;
+  }
+
+  printf("[HELIOS] Per-segment occupancy (0=hottest .. %u=coldest):\n", K - 1);
+  printf("  seg | hostWrites |   gcInMoves |   blocks | validPages |  erases\n");
+  uint64_t totWrites = 0;
+  for (uint32_t s = 0; s < K && s < 32; s++) totWrites += ftlStats.segmentWrites[s];
+  for (uint32_t s = 0; s < K && s < 32; s++) {
+    printf("  %3u | %10lu | %11lu | %8lu | %10lu | %7lu\n", s,
+           ftlStats.segmentWrites[s], ftlStats.gcSegmentMoves[s], segBlocks[s],
+           segValid[s], segErases[s]);
+  }
+  if (totWrites > 0 && K > 0) {
+    printf("  coldest-segment host-write share: %.2f%% (skew-collapse check)\n",
+           100.0 * ftlStats.segmentWrites[K - 1] / totWrites);
+  }
+
+  // ---- Wear imbalance -----------------------------------------------------
+  if (totalBlocks > 0) {
+    const double mean = sumErase / totalBlocks;
+    const double var = (sumEraseSq / totalBlocks) - (mean * mean);
+    const double stdev = var > 0.0 ? std::sqrt(var) : 0.0;
+    const double cov = mean > 0.0 ? stdev / mean : 0.0;
+    printf("[HELIOS] Wear imbalance: erases min=%u max=%u mean=%.2f stdev=%.2f "
+           "CoV=%.4f (max/min=%.2f)\n",
+           minErase, maxErase, mean, stdev, cov,
+           minErase > 0 ? static_cast<double>(maxErase) / minErase : 0.0);
+  }
+
+  // ---- Honest metadata footprint (R4) -------------------------------------
+  const uint64_t wi = heliosManager->writeIdxEntries();
+  const uint64_t gc = heliosManager->gcCountEntries();
+  const uint64_t pm = heliosManager->predMapEntries();
+  printf("[HELIOS] Metadata footprint (measured, live entries at end):\n");
+  printf("  RST fixed budget         : %u entries (bounded, ~76KB @2048)\n",
+         heliosManager->rstSize());
+  printf("  per-LPN writeIdx map     : %lu entries (~%.2f MB @8B/entry)\n", wi,
+         wi * 8.0 / (1024.0 * 1024.0));
+  printf("  per-LPN gcCount map      : %lu entries (~%.2f MB @4B/entry)\n", gc,
+         gc * 4.0 / (1024.0 * 1024.0));
+  printf("  per-LPN predMap (measure): %lu entries (instrumentation only)\n", pm);
+
+  printf("[HELIOS] Ablation knobs: deathTime=%d segAwareGC=%d gcLearn=%d\n",
+         ::enableHeliosDeathTime ? 1 : 0, ::enableHeliosSegAwareGC ? 1 : 0,
+         ::enableHeliosGCLearn ? 1 : 0);
+  printf("=================================================================="
+         "==============\n");
+}
+
 void PageMapping::getStatValues(std::vector<double> &values) {
   values.push_back(stat.gcCount);
   values.push_back(stat.reclaimedBlocks);

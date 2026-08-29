@@ -40,6 +40,7 @@
 #include "ftl/region_ml_manager.hh"
 #include "ftl/midas_manager.hh" // ✅ NEW: MiDAS header
 #include "ftl/radp_predictor.hh" // ✅ RADP header
+#include "ftl/helios_manager.hh" // ✅ HELIOS header
 #include "ftl/motivation_tracker.hh"
 #include "ftl/heterogeneity_tracker.hh"
 #include "ftl/migration_efficiency_tracker.hh"
@@ -120,6 +121,8 @@ RegionMLManager *regionMLManager;
 MiDASManager *midasManager; // ✅ NEW: MiDAS manager
 RADPPredictor *radpPredictor; // ✅ RADP predictor
 std::unordered_map<uint64_t, uint64_t> radpLastWriteIdx; // ✅ RADP write index tracking
+uint64_t radpWriteSeq = 0; // RADP: write-only sequence counter for Δ (excludes reads)
+HeliosManager *heliosManager = nullptr; // ✅ HELIOS manager (self-contained)
 MotivationTracker *motivationTracker;
 HeterogeneityTracker *heterogeneityTracker;
 MigrationEfficiencyTracker *migrationEfficiencyTracker;
@@ -375,6 +378,8 @@ std::vector<Bitset> lastLogSegmentIOMap;
 uint32_t classifyForLogOracle(uint64_t lpn);
 void populateLogSegments();
 uint32_t getLogSegmentBlock(uint32_t segmentNumber , Bitset &iomap);
+// HELIOS: sequential ("death-time cohesive") fill within a segment pool.
+uint32_t getHeliosSegmentBlock(uint32_t segmentNumber, Bitset &iomap);
 
 
  public:
@@ -401,6 +406,7 @@ uint32_t getLogSegmentBlock(uint32_t segmentNumber , Bitset &iomap);
   void trim(Request &, uint64_t &) override;
   void undoCached(uint64_t ) override;
   void printFtlStats() override;
+  void dumpHeliosStats(); // ✅ HELIOS: end-of-run accuracy / wear / occupancy / metadata report
   void format(LPNRange &, uint64_t &) override;
 
   Status *getStatus(uint64_t, uint64_t) override;

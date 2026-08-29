@@ -35,7 +35,8 @@ namespace FTL {
 // =========================================================================
 
 RADPPredictor::RADPPredictor()
-    : evictionCount_(0), erstHitCount_(0), globalDominantSegment_(RADP_NUM_SEGMENTS - 1) {
+    : evictionCount_(0), erstHitCount_(0), rstHitCount_(0), rstMissCount_(0),
+      globalDominantSegment_(RADP_NUM_SEGMENTS - 1) {
     std::memset(globalHistogram_, 0, sizeof(globalHistogram_));
 }
 
@@ -186,6 +187,13 @@ uint32_t RADPPredictor::PredictSegment(uint64_t lpn) {
     // Uses regionShiftBit from global_point.hh (same as RegionMLManager)
     const uint32_t region = static_cast<uint32_t>(
         lpn >> static_cast<uint32_t>(regionShiftBit));
+
+    // RST hit/miss accounting (measured before touchRegion may insert).
+    if (rst_.find(region) != rst_.end()) {
+        ++rstHitCount_;
+    } else {
+        ++rstMissCount_;
+    }
 
     // Step 2: Lookup (or create) region entry and refresh LRU stamp
     RadpRegionEntry &entry = touchRegion(region);
@@ -356,6 +364,31 @@ void RADPPredictor::NotifyEndOfTrace(
             lpn >> static_cast<uint32_t>(regionShiftBit));
 
         UpdateRegion(region, coldLabel);
+    }
+}
+
+// =========================================================================
+// ReinforceColdPassive — HELIOS reuse hook (passive, no insert/evict)
+// =========================================================================
+
+void RADPPredictor::ReinforceColdPassive(uint32_t region) {
+    const uint32_t K = numSegments();
+    const uint32_t coldLabel = K - 1;
+
+    // PASSIVE: only update if the region is already tracked in the RST.
+    auto it = rst_.find(region);
+    if (it == rst_.end()) {
+        return;  // no insert, no eviction
+    }
+
+    if (it->second.data.histogram[coldLabel] < 0xFFFFu) {
+        it->second.data.histogram[coldLabel]++;
+    }
+
+    const uint8_t new_mode = it->second.data.argmaxSegment(K);
+    if (new_mode != it->second.data.dominant_segment) {
+        it->second.data.dominant_segment = new_mode;
+        it->second.data.confidence = RADP_CONFIDENCE_RESET;
     }
 }
 

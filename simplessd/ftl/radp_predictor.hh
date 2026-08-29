@@ -88,6 +88,20 @@ class RADPPredictor {
   void NotifyEndOfTrace(
       const std::unordered_map<uint64_t, uint64_t> &liveWriteIdx);
 
+  /**
+   * @brief Passive cold reinforcement for a region (HELIOS reuse hook).
+   *
+   *        Additive helper: reinforces the coldest label for @p region ONLY
+   *        if the region is already resident in the RST — it never inserts a
+   *        new entry and never evicts, exactly like NotifyGCMove's passive
+   *        core, but decoupled from the RADP global knobs and the per-LPN GC
+   *        counter (the caller owns thresholding). Does not change any
+   *        existing RADP behaviour.
+   *
+   * @param region  Region ID (= LPN >> regionShiftBit).
+   */
+  void ReinforceColdPassive(uint32_t region);
+
   // ------------------------------------------------------------------
   // Statistics helpers
   // ------------------------------------------------------------------
@@ -103,6 +117,12 @@ class RADPPredictor {
 
   /** Number of times a returning region was bootstrapped from ERST. */
   uint64_t ERSTHitCount() const { return erstHitCount_; }
+
+  /** PredictSegment calls where the region was resident in the RST. */
+  uint64_t RSTHitCount() const { return rstHitCount_; }
+
+  /** PredictSegment calls where the region was NOT resident (cold lookup). */
+  uint64_t RSTMissCount() const { return rstMissCount_; }
 
  private:
   // ------------------------------------------------------------------
@@ -147,6 +167,8 @@ class RADPPredictor {
 
   uint64_t  evictionCount_;  // Diagnostic counter
   uint64_t  erstHitCount_;   // Number of bootstraps from ERST
+  uint64_t  rstHitCount_;    // PredictSegment RST-resident lookups
+  uint64_t  rstMissCount_;   // PredictSegment RST-miss lookups
 
   // ------------------------------------------------------------------
   // Feature: Global Consensus (Workload-level Default)

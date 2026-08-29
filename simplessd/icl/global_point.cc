@@ -152,6 +152,13 @@ bool enableRADPERST = false;    // ✅ RADP: use evicted summary table
 bool enableRADPInfiniteRST = false;     // ✅ RADP: no size limit on RST
 bool enableRADPGlobalConsensus = false;
 
+bool enableHELIOS = false;      // ✅ HELIOS: death-time placement + segment-aware GC (self-contained; owns its own RADP engine)
+// HELIOS ablation sub-knobs (only meaningful when enableHELIOS). Default ON so
+// enabling HELIOS runs the full method; flip individually for ablation studies.
+bool enableHeliosDeathTime = true;   // sequential death-time-cohesive block fill (vs RADP round-robin)
+bool enableHeliosSegAwareGC = true;  // segment-aware cost-benefit GC (vs global greedy)
+bool enableHeliosGCLearn = true;     // passive GC-derived coldness reinforcement
+
 bool enableMotivationTracker = false;
 bool enableHeterogeneityTracker = false;
 bool enableMigrationEfficiencyTracker = true;

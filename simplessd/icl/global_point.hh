@@ -284,6 +284,10 @@ extern bool enableRADPGCAware; // ✅ RADP: use GC logic
 extern bool enableRADPERST;    // ✅ RADP: use evicted summary table
 extern bool enableRADPInfiniteRST;      // ✅ RADP: no size limit on RST
 extern bool enableRADPGlobalConsensus;  // ✅ RADP: use workload-level defaults
+extern bool enableHELIOS;       // ✅ HELIOS global knob (self-contained; death-time placement + segment-aware GC)
+extern bool enableHeliosDeathTime;   // HELIOS ablation: sequential death-time fill
+extern bool enableHeliosSegAwareGC;  // HELIOS ablation: segment-aware cost-benefit GC
+extern bool enableHeliosGCLearn;     // HELIOS ablation: passive GC coldness learning
 extern uint32_t numLogSegments; // ✅ NEW: Global knob for number of segments
 
 extern bool enableMotivationTracker; // Motivation tracking knob

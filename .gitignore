@@ -11,6 +11,9 @@ Makefile
 libsimplessd.a
 libmcpat.a
 simplessd-standalone
+build_helios/
+helios_results/
+*.orchbak
 
 # =====================================================================
 # Simulation Result Directories (date-named output folders)

@@ -122,6 +122,7 @@ set(SRC_FTL
   ftl/region_ml_manager.cc
   ftl/midas_manager.cc
   ftl/radp_predictor.cc
+  ftl/helios_manager.cc
   ftl/motivation_tracker.cc
   ftl/heterogeneity_tracker.cc
   ftl/migration_efficiency_tracker.cc

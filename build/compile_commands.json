@@ -206,6 +206,61 @@
 },
 {
   "directory": "/home/aditya/WaqarsCopy/build/simplessd",
+  "command": "/usr/bin/g++  -I/home/aditya/WaqarsCopy/simplessd -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat/cacti -I/home/aditya/WaqarsCopy/simplessd/lib/inih -I/home/aditya/WaqarsCopy/lib/drampower/src -isystem /usr/include/python3.10 -O2 -g -rdynamic -Wall -Wextra -Werror  -g -fopenmp -std=gnu++11 -o CMakeFiles/simplessd.dir/ftl/phftl_model.cc.o -c /home/aditya/WaqarsCopy/simplessd/ftl/phftl_model.cc",
+  "file": "/home/aditya/WaqarsCopy/simplessd/ftl/phftl_model.cc"
+},
+{
+  "directory": "/home/aditya/WaqarsCopy/build/simplessd",
+  "command": "/usr/bin/g++  -I/home/aditya/WaqarsCopy/simplessd -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat/cacti -I/home/aditya/WaqarsCopy/simplessd/lib/inih -I/home/aditya/WaqarsCopy/lib/drampower/src -isystem /usr/include/python3.10 -O2 -g -rdynamic -Wall -Wextra -Werror  -g -fopenmp -std=gnu++11 -o CMakeFiles/simplessd.dir/ftl/phftl_trainer.cc.o -c /home/aditya/WaqarsCopy/simplessd/ftl/phftl_trainer.cc",
+  "file": "/home/aditya/WaqarsCopy/simplessd/ftl/phftl_trainer.cc"
+},
+{
+  "directory": "/home/aditya/WaqarsCopy/build/simplessd",
+  "command": "/usr/bin/g++  -I/home/aditya/WaqarsCopy/simplessd -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat/cacti -I/home/aditya/WaqarsCopy/simplessd/lib/inih -I/home/aditya/WaqarsCopy/lib/drampower/src -isystem /usr/include/python3.10 -O2 -g -rdynamic -Wall -Wextra -Werror  -g -fopenmp -std=gnu++11 -o CMakeFiles/simplessd.dir/ftl/phftl_threshold.cc.o -c /home/aditya/WaqarsCopy/simplessd/ftl/phftl_threshold.cc",
+  "file": "/home/aditya/WaqarsCopy/simplessd/ftl/phftl_threshold.cc"
+},
+{
+  "directory": "/home/aditya/WaqarsCopy/build/simplessd",
+  "command": "/usr/bin/g++  -I/home/aditya/WaqarsCopy/simplessd -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat/cacti -I/home/aditya/WaqarsCopy/simplessd/lib/inih -I/home/aditya/WaqarsCopy/lib/drampower/src -isystem /usr/include/python3.10 -O2 -g -rdynamic -Wall -Wextra -Werror  -g -fopenmp -std=gnu++11 -o CMakeFiles/simplessd.dir/ftl/region_ml_model.cc.o -c /home/aditya/WaqarsCopy/simplessd/ftl/region_ml_model.cc",
+  "file": "/home/aditya/WaqarsCopy/simplessd/ftl/region_ml_model.cc"
+},
+{
+  "directory": "/home/aditya/WaqarsCopy/build/simplessd",
+  "command": "/usr/bin/g++  -I/home/aditya/WaqarsCopy/simplessd -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat/cacti -I/home/aditya/WaqarsCopy/simplessd/lib/inih -I/home/aditya/WaqarsCopy/lib/drampower/src -isystem /usr/include/python3.10 -O2 -g -rdynamic -Wall -Wextra -Werror  -g -fopenmp -std=gnu++11 -o CMakeFiles/simplessd.dir/ftl/region_ml_manager.cc.o -c /home/aditya/WaqarsCopy/simplessd/ftl/region_ml_manager.cc",
+  "file": "/home/aditya/WaqarsCopy/simplessd/ftl/region_ml_manager.cc"
+},
+{
+  "directory": "/home/aditya/WaqarsCopy/build/simplessd",
+  "command": "/usr/bin/g++  -I/home/aditya/WaqarsCopy/simplessd -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat/cacti -I/home/aditya/WaqarsCopy/simplessd/lib/inih -I/home/aditya/WaqarsCopy/lib/drampower/src -isystem /usr/include/python3.10 -O2 -g -rdynamic -Wall -Wextra -Werror  -g -fopenmp -std=gnu++11 -o CMakeFiles/simplessd.dir/ftl/midas_manager.cc.o -c /home/aditya/WaqarsCopy/simplessd/ftl/midas_manager.cc",
+  "file": "/home/aditya/WaqarsCopy/simplessd/ftl/midas_manager.cc"
+},
+{
+  "directory": "/home/aditya/WaqarsCopy/build/simplessd",
+  "command": "/usr/bin/g++  -I/home/aditya/WaqarsCopy/simplessd -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat/cacti -I/home/aditya/WaqarsCopy/simplessd/lib/inih -I/home/aditya/WaqarsCopy/lib/drampower/src -isystem /usr/include/python3.10 -O2 -g -rdynamic -Wall -Wextra -Werror  -g -fopenmp -std=gnu++11 -o CMakeFiles/simplessd.dir/ftl/radp_predictor.cc.o -c /home/aditya/WaqarsCopy/simplessd/ftl/radp_predictor.cc",
+  "file": "/home/aditya/WaqarsCopy/simplessd/ftl/radp_predictor.cc"
+},
+{
+  "directory": "/home/aditya/WaqarsCopy/build/simplessd",
+  "command": "/usr/bin/g++  -I/home/aditya/WaqarsCopy/simplessd -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat/cacti -I/home/aditya/WaqarsCopy/simplessd/lib/inih -I/home/aditya/WaqarsCopy/lib/drampower/src -isystem /usr/include/python3.10 -O2 -g -rdynamic -Wall -Wextra -Werror  -g -fopenmp -std=gnu++11 -o CMakeFiles/simplessd.dir/ftl/helios_manager.cc.o -c /home/aditya/WaqarsCopy/simplessd/ftl/helios_manager.cc",
+  "file": "/home/aditya/WaqarsCopy/simplessd/ftl/helios_manager.cc"
+},
+{
+  "directory": "/home/aditya/WaqarsCopy/build/simplessd",
+  "command": "/usr/bin/g++  -I/home/aditya/WaqarsCopy/simplessd -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat/cacti -I/home/aditya/WaqarsCopy/simplessd/lib/inih -I/home/aditya/WaqarsCopy/lib/drampower/src -isystem /usr/include/python3.10 -O2 -g -rdynamic -Wall -Wextra -Werror  -g -fopenmp -std=gnu++11 -o CMakeFiles/simplessd.dir/ftl/motivation_tracker.cc.o -c /home/aditya/WaqarsCopy/simplessd/ftl/motivation_tracker.cc",
+  "file": "/home/aditya/WaqarsCopy/simplessd/ftl/motivation_tracker.cc"
+},
+{
+  "directory": "/home/aditya/WaqarsCopy/build/simplessd",
+  "command": "/usr/bin/g++  -I/home/aditya/WaqarsCopy/simplessd -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat/cacti -I/home/aditya/WaqarsCopy/simplessd/lib/inih -I/home/aditya/WaqarsCopy/lib/drampower/src -isystem /usr/include/python3.10 -O2 -g -rdynamic -Wall -Wextra -Werror  -g -fopenmp -std=gnu++11 -o CMakeFiles/simplessd.dir/ftl/heterogeneity_tracker.cc.o -c /home/aditya/WaqarsCopy/simplessd/ftl/heterogeneity_tracker.cc",
+  "file": "/home/aditya/WaqarsCopy/simplessd/ftl/heterogeneity_tracker.cc"
+},
+{
+  "directory": "/home/aditya/WaqarsCopy/build/simplessd",
+  "command": "/usr/bin/g++  -I/home/aditya/WaqarsCopy/simplessd -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat/cacti -I/home/aditya/WaqarsCopy/simplessd/lib/inih -I/home/aditya/WaqarsCopy/lib/drampower/src -isystem /usr/include/python3.10 -O2 -g -rdynamic -Wall -Wextra -Werror  -g -fopenmp -std=gnu++11 -o CMakeFiles/simplessd.dir/ftl/migration_efficiency_tracker.cc.o -c /home/aditya/WaqarsCopy/simplessd/ftl/migration_efficiency_tracker.cc",
+  "file": "/home/aditya/WaqarsCopy/simplessd/ftl/migration_efficiency_tracker.cc"
+},
+{
+  "directory": "/home/aditya/WaqarsCopy/build/simplessd",
   "command": "/usr/bin/g++  -I/home/aditya/WaqarsCopy/simplessd -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat -I/home/aditya/WaqarsCopy/simplessd/lib/mcpat/cacti -I/home/aditya/WaqarsCopy/simplessd/lib/inih -I/home/aditya/WaqarsCopy/lib/drampower/src -isystem /usr/include/python3.10 -O2 -g -rdynamic -Wall -Wextra -Werror  -g -fopenmp -std=gnu++11 -o CMakeFiles/simplessd.dir/ftl/common/block.cc.o -c /home/aditya/WaqarsCopy/simplessd/ftl/common/block.cc",
   "file": "/home/aditya/WaqarsCopy/simplessd/ftl/common/block.cc"
 },
